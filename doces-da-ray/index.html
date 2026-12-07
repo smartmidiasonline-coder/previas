@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Doces da Ray · Confeitaria artesanal em Belo Horizonte</title>
 <meta name="description" content="Doces finos e tradicionais, bem-casados, pão de mel, brownies, bombons e bolos feitos à mão em Belo Horizonte. Encomendas pelo WhatsApp.">
-<meta name="theme-color" content="#f6f1ea">
+<meta name="theme-color" content="#f7ece4">
+<link rel="icon" href="img/favicon.png">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Doces da Ray · prévia do novo site">
@@ -16,12 +17,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Great+Vibes&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f6f1ea;--paper:#fbf8f4;--ink:#2a1e19;--ink-2:#5b4a42;--muted:#8a7a70;
-  --line:rgba(42,30,25,.12);--rose:#b07d6a;--rose-soft:#ead9cf;--gold:#b8996a;
-  --noite:#231915;--r:24px;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Manrope",system-ui,sans-serif;
+  --bg:#f7ece4;--paper:#fdf6f1;--ink:#3e2115;--ink-2:#6b4636;--muted:#9a7a68;
+  --line:rgba(62,33,21,.13);--rose:#b0703f;--rose-soft:#efd9ca;--gold:#d4a27a;
+  --noite:#3a1c10;--script:"Great Vibes",cursive;--r:24px;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Manrope",system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -34,7 +35,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .eyebrow{font:500 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--rose)}
 h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.05;letter-spacing:-.01em}
 h2{font-size:clamp(38px,6vw,64px)}
-h2 em,h1 em{font-style:italic;color:var(--rose)}
+h2 em,h1 em{font:400 1.18em/0.9 var(--script);color:var(--rose);letter-spacing:0}
 .lead{color:var(--ink-2);font-size:17px;max-width:52ch}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;font:500 14px/1 var(--sans);letter-spacing:.06em;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:.35s ease}
 .btn-dark{background:var(--ink);color:var(--paper)}
@@ -50,15 +51,17 @@ h2 em,h1 em{font-style:italic;color:var(--rose)}
 
 /* header */
 header.top{position:sticky;top:0;z-index:50;transition:.4s ease;border-bottom:1px solid transparent}
-header.top.scrolled{background:rgba(246,241,234,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+header.top.scrolled{background:rgba(247,236,228,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
-.logo{font:400 28px/1 var(--serif);text-decoration:none;letter-spacing:.01em}
-.logo i{color:var(--rose)}
+.logo{display:flex;align-items:center;gap:12px;font:400 34px/1 var(--script);text-decoration:none;color:var(--ink)}
+.logo img{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 1px var(--rose-soft)}
 .nav ul{display:flex;gap:34px;list-style:none}
 .nav ul a{text-decoration:none;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
 .nav ul a:hover{color:var(--ink)}
 .nav .btn{min-height:44px;padding:0 20px;font-size:13px}
 @media(max-width:860px){.nav ul{display:none}}
+.logo{white-space:nowrap}
+@media(max-width:520px){.logo{font-size:28px}.logo img{width:38px;height:38px}.nav>.btn{display:none}}
 
 /* hero */
 .hero{padding:56px 0 90px}
@@ -78,20 +81,20 @@ header.top.scrolled{background:rgba(246,241,234,.78);backdrop-filter:blur(14px);
 .chip b{display:block;font:400 22px/1.1 var(--serif)}
 .chip span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .chip.c1{left:-34px;bottom:18%}
-.chip.c2{right:-18px;top:12%;animation-delay:-3s}
+.seal{position:absolute;right:-40px;top:-28px;width:clamp(130px,17vw,200px);height:auto;border-radius:50%;box-shadow:0 22px 50px -22px rgba(62,33,21,.55);animation:float 7s ease-in-out infinite -3s}
 @keyframes float{50%{transform:translateY(-10px)}}
 @media(max-width:900px){
   .hero{padding:28px 0 64px}
   .hero-grid{grid-template-columns:1fr;gap:56px}
   .arch{justify-self:center;max-width:360px}
-  .chip.c1{left:-8px}.chip.c2{right:-4px}
+  .chip.c1{left:-8px}.seal{right:-10px;top:-36px}
 }
 
 /* ticker */
 .ticker{background:var(--noite);color:#e9ddd2;overflow:hidden;padding:22px 0}
 .ticker-track{display:flex;gap:48px;width:max-content;animation:run 38s linear infinite}
 .ticker span{font:300 italic 26px/1 var(--serif);white-space:nowrap;display:flex;align-items:center;gap:48px}
-.ticker span::after{content:"✦";font:normal 12px/1 var(--sans);color:var(--gold)}
+.ticker span::after{content:"♥";font:normal 13px/1 var(--sans);color:var(--gold)}
 @keyframes run{to{transform:translateX(-50%)}}
 
 /* section */
@@ -199,7 +202,7 @@ input[type=range]{flex:1;accent-color:var(--rose);height:44px}
 @media(max-width:860px){.visit{grid-template-columns:1fr}.v-card{padding:30px 24px}}
 
 /* cta */
-.cta{background:var(--rose);color:#fff;border-radius:calc(var(--r) + 12px);padding:clamp(48px,8vw,96px) clamp(24px,6vw,80px);text-align:center}
+.cta{background:linear-gradient(135deg,var(--noite),#6a3820);color:#fff;border-radius:calc(var(--r) + 12px);padding:clamp(48px,8vw,96px) clamp(24px,6vw,80px);text-align:center}
 .cta h2{color:#fff;max-width:16ch;margin:18px auto 22px}
 .cta h2 em{color:#fbe9df}
 .cta p{max-width:46ch;margin:0 auto 34px;color:#fbeee7}
@@ -209,7 +212,7 @@ input[type=range]{flex:1;accent-color:var(--rose);height:44px}
 
 /* footer */
 footer{padding:96px 0 120px;overflow:hidden}
-.f-name{font:300 22vw/0.85 var(--serif);letter-spacing:-.03em;white-space:nowrap;background:linear-gradient(180deg,var(--ink) 30%,rgba(176,125,106,.35));-webkit-background-clip:text;background-clip:text;color:transparent;text-align:center;margin-bottom:56px}
+.f-name{font:400 19vw/1.1 var(--script);white-space:nowrap;background:linear-gradient(180deg,var(--ink) 35%,var(--rose));-webkit-background-clip:text;background-clip:text;color:transparent;text-align:center;margin-bottom:56px}
 .f-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;padding-top:36px;border-top:1px solid var(--line);font-size:14.5px;color:var(--ink-2)}
 .f-cols h4{font:500 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
 .f-cols a{text-decoration:none}
@@ -236,7 +239,7 @@ footer{padding:96px 0 120px;overflow:hidden}
 
 <header class="top" id="top">
   <nav class="wrap nav" aria-label="Principal">
-    <a href="#inicio" class="logo">Doces da <i>Ray</i></a>
+    <a href="#inicio" class="logo"><img src="img/icone.webp" alt="" width="44" height="44">Doces da Ray</a>
     <ul>
       <li><a href="#doces">Doces</a></li>
       <li><a href="#galeria">Galeria</a></li>
@@ -251,7 +254,7 @@ footer{padding:96px 0 120px;overflow:hidden}
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="rv">
-        <span class="eyebrow">Confeitaria artesanal · Belo Horizonte</span>
+        <span class="eyebrow">Alegrando seus momentos · BH</span>
         <h1>Doces que tornam o momento <em>inesquecível</em></h1>
         <p class="lead">Doces finos e tradicionais, bem-casados, bombons e bolos feitos à mão, com ingredientes frescos, para casamentos, aniversários e os presentes que dizem tudo.</p>
         <div class="hero-ctas">
@@ -270,7 +273,7 @@ footer{padding:96px 0 120px;overflow:hidden}
       <div class="arch rv">
         <div class="arch-img"><img src="https://cdn0.casamentos.com.br/vendor/1611/3_2/960/jpg/brigadeiro-ninho-e-casadinho_13_411611-169897159740132.jpeg" alt="Brigadeiro de ninho e casadinho da Doces da Ray" fetchpriority="high" referrerpolicy="no-referrer"></div>
         <div class="chip c1"><b>Bem-casados</b><span>Para casamentos</span></div>
-        <div class="chip c2"><b>Sob encomenda</b><span>Pelo WhatsApp</span></div>
+        <img class="seal" src="img/selo.webp" alt="Logo Doces da Ray" width="210" height="210">
       </div>
     </div>
   </section>
@@ -449,10 +452,11 @@ footer{padding:96px 0 120px;overflow:hidden}
   <div class="f-name" aria-hidden="true">Doces da Ray</div>
   <div class="wrap">
     <div class="f-cols">
-      <div><h4>Doces da Ray</h4><p>Confeitaria artesanal em Belo Horizonte. Doces finos, tradicionais e bolos sob encomenda.</p></div>
+      <div><h4>Doces da Ray</h4><p>Alegrando seus momentos com doces finos, tradicionais e bolos sob encomenda em Belo Horizonte.</p></div>
       <div><h4>Encomendas</h4><p><a href="https://wa.me/553191409853" target="_blank" rel="noopener">WhatsApp (31) 9140-9853</a><br>Região Norte de BH</p></div>
       <div><h4>Siga</h4><p><a href="https://instagram.com/raydocesdaray" target="_blank" rel="noopener">Instagram @raydocesdaray</a></p></div>
     </div>
+    <img src="img/selo.webp" alt="" width="120" height="120" style="width:120px;margin:48px auto 0;border-radius:50%">
     <p class="credit">© <span id="yr"></span> Doces da Ray · Site e anúncios por <a href="https://wa.me/553198363853" target="_blank" rel="noopener">Smart Mídias</a></p>
   </div>
 </footer>
