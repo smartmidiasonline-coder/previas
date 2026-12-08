@@ -193,8 +193,8 @@ footer a:hover{color:var(--g)}
 @keyframes pl{to{transform:scale(1.6);opacity:0}}
 
 /* revelar ao rolar */
-.rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
-.rv.on{opacity:1;transform:none}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .rv.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -407,6 +407,9 @@ footer a:hover{color:var(--g)}
 
 <script>
 (function(){
+  if(!('IntersectionObserver' in window))return;
+  document.documentElement.classList.add('js');
+  setTimeout(function(){document.querySelectorAll('.rv').forEach(function(el){el.classList.add('on')})},2500);
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
   document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
   var cn=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target,to=+el.dataset.c,t0=null,tn=el.firstChild;cn.unobserve(el);
