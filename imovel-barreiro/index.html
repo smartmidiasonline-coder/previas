@@ -332,7 +332,7 @@ footer{background:#150f33;color:#a29cc4;padding:70px 0 120px;overflow:hidden}
       <button class="chip" data-f="todos" aria-pressed="true">Todos</button>
       <button class="chip" data-f="piscina" aria-pressed="false">Com piscina</button>
       <button class="chip" data-f="gourmet" aria-pressed="false">Área gourmet</button>
-      <button class="chip" data-f="moderna" aria-pressed="false">Arquitetura moderna</button>
+      <button class="chip" data-f="jardim" aria-pressed="false">Com jardim</button>
     </div>
     <div class="grade" id="grade" aria-live="polite"></div>
   </div>
@@ -497,9 +497,9 @@ const WHATS = "5531973400756";
 
 /* Vitrine: posts fixados do Instagram. Trocar/adicionar conforme os imóveis forem entrando e saindo. */
 const IMOVEIS = [
-  {cod:"IB01", tags:["moderna"], tipo:"Casa", titulo:"Casa moderna com fachada contemporânea", local:"BH e Grande BH", foto:"img/casa-moderna.webp", desc:"Casa de arquitetura moderna, com fachada em concreto e madeira e jardim na entrada. Chame o Diogo no WhatsApp para receber o vídeo completo, o valor e a localização."},
-  {cod:"IB02", tags:["piscina","gourmet"], tipo:"Casa", titulo:"Casa com piscina e área gourmet", local:"BH e Grande BH", foto:"img/piscina-gourmet.webp", desc:"Casa com piscina, área gourmet coberta e jardim. Ideal pra quem recebe família e amigos. Peça fotos, vídeo e o valor pelo WhatsApp."},
-  {cod:"IB03", tags:["piscina"], tipo:"Casa", titulo:"Casa colonial com piscina", local:"BH e Grande BH", foto:"img/casa-colonial.webp", desc:"Casa em estilo colonial com piscina e área externa ampla. Chame o Diogo para saber a localização e agendar a visita."}
+  {cod:"IB01", tags:["piscina","jardim"], tipo:"Casa", titulo:"Casa térrea com jardim e piscina", local:"BH e Grande BH", foto:"img/casa-jardim.webp", desc:"Casa térrea com varanda ampla, gramado, árvores e piscina com cascata. Espaço de sobra pra família. Chame o Diogo no WhatsApp para receber o vídeo completo, o valor e a localização."},
+  {cod:"IB02", tags:["piscina","gourmet"], tipo:"Casa", titulo:"Casa com piscina e espaço gourmet com vista", local:"BH e Grande BH", foto:"img/piscina-gourmet.webp", desc:"Piscina com cascata, espaço gourmet envidraçado e uma vista aberta pro verde. Ideal pra quem recebe família e amigos. Peça fotos, vídeo e o valor pelo WhatsApp."},
+  {cod:"IB03", tags:["piscina"], tipo:"Casa", titulo:"Casa colonial com piscina", local:"BH e Grande BH", foto:"img/casa-colonial.webp", desc:"Casa em estilo colonial com varanda em madeira, jardim e área externa ampla. Chame o Diogo para saber a localização e agendar a visita."}
 ];
 
 const FAQ = [
@@ -515,7 +515,7 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const zap = msg => `https://wa.me/${WHATS}?text=${encodeURIComponent(msg)}`;
 document.querySelectorAll(".js-zap").forEach(a => a.href = zap(a.dataset.msg));
 const pin = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>';
-const rot = {piscina:"Piscina", gourmet:"Área gourmet", moderna:"Moderna"};
+const rot = {piscina:"Piscina", gourmet:"Área gourmet", jardim:"Jardim"};
 const fotoHTML = (i, lazy=true) => `<img src="${esc(i.foto)}" alt="${esc(i.titulo)}"${lazy?' loading="lazy"':''}><span class="badge">À venda</span>`;
 const tagsHTML = i => `<div class="specs">${i.tags.map(t=>`<span><b style="color:var(--ouro3)">◆</b> ${esc(rot[t])}</span>`).join("")}</div>`;
 
