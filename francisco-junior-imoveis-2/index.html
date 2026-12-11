@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Francisco Júnior Imóveis · prévia do novo site</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="Francisco Júnior, corretor de imóveis em Belo Horizonte. Busque imóveis, simule o financiamento e fale direto pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Francisco Júnior Imóveis · prévia do novo site">
+<meta property="og:description" content="Busque imóveis em BH, simule o financiamento e fale direto com o corretor pelo WhatsApp.">
+<meta property="og:image" content="https://smartmidiasonline-coder.github.io/previas/francisco-junior-imoveis-2/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="img/marca.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --preto:#141312; --preto2:#24211e; --mel:#c48d45; --mel2:#e2b877; --mel3:#9a6a2c;
+  --fundo:#ffffff; --suave:#f5f2ed; --tinta:#1b1916; --cinza:#6c665d; --linha:#e7e1d7;
+  --r:20px; --sombra:0 22px 50px -26px rgba(20,19,18,.35);
+  --tit:"Outfit",system-ui,sans-serif; --sans:"Manrope",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--sans);color:var(--tinta);background:var(--fundo);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--mel);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--tit);line-height:1.08;letter-spacing:-.02em}
+h2{font-size:clamp(1.9rem,4vw,2.9rem);font-weight:400}
+h2 b{font-weight:600;color:var(--mel3)}
+.tag{display:inline-block;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--mel3);margin-bottom:10px}
+.sub{color:var(--cinza);max-width:58ch;margin-top:10px}
+.cab{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:12px;font-weight:700;text-decoration:none;border:0;transition:transform .2s,background .2s,box-shadow .2s;font-size:.95rem}
+.btn:hover{transform:translateY(-2px)}
+.btn-mel{background:var(--mel);color:#fff;box-shadow:0 12px 26px -14px rgba(154,106,44,.9)}
+.btn-mel:hover{background:var(--mel3)}
+.btn-preto{background:var(--preto);color:#fff}
+.btn-zap{background:#1f9d55;color:#fff}
+.btn-borda{border:1px solid var(--linha);background:#fff;color:var(--tinta)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* faixa prévia */
+.previa{background:#0b0a09;color:#d8d2c8;font-size:.82rem;padding:9px 48px 9px 16px;text-align:center;position:relative;z-index:70}
+.previa a{color:var(--mel2);font-weight:700;text-decoration:none;white-space:nowrap;margin-left:6px}
+.previa button{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;color:#d8d2c8;width:40px;height:40px;font-size:1.3rem}
+
+/* barra superior */
+.sup{background:var(--preto);color:#cfc8bc;font-size:.82rem}
+.sup .wrap{display:flex;justify-content:space-between;align-items:center;min-height:40px;gap:16px}
+.sup a{text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:40px}
+.sup a:hover{color:var(--mel2)}
+.sup svg{width:15px;height:15px}
+.sup .dir{display:flex;gap:20px}
+@media(max-width:620px){.sup .loc{display:none}.sup .wrap{justify-content:center}}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.topo.sombra{border-color:var(--linha);box-shadow:0 10px 30px -24px rgba(0,0,0,.4)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.logo img{height:66px;width:auto}
+.menu{display:flex;gap:26px;align-items:center}
+.menu a{text-decoration:none;font-weight:600;font-size:.92rem;color:#3b3732}
+.menu a:hover{color:var(--mel3)}
+.fav{position:relative;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--linha);border-radius:12px;padding:0 14px;min-height:44px;background:#fff;font-weight:600;font-size:.9rem}
+.fav svg{width:18px;height:18px;stroke:var(--mel3)}
+.fav b{background:var(--mel);color:#fff;border-radius:999px;font-size:.72rem;min-width:20px;height:20px;display:grid;place-items:center;padding:0 5px}
+.hamb{display:none;width:46px;height:46px;border:1px solid var(--linha);border-radius:12px;background:#fff}
+.hamb svg{width:22px;height:22px;margin:auto}
+@media(max-width:980px){.menu{display:none}.hamb{display:grid}.logo img{height:48px}}
+.gaveta{position:fixed;inset:0;z-index:80;background:rgba(20,19,18,.5);display:none}
+.gaveta.on{display:block}
+.gaveta nav{position:absolute;right:0;top:0;bottom:0;width:min(320px,86%);background:#fff;padding:24px;display:flex;flex-direction:column;gap:6px}
+.gaveta nav a{text-decoration:none;font-weight:600;padding:12px 4px;border-bottom:1px solid var(--linha)}
+.gaveta .x{align-self:flex-end;width:44px;height:44px;border:0;background:none;font-size:1.6rem}
+
+/* hero */
+.hero{position:relative;min-height:640px;display:flex;align-items:center;color:#fff;padding:70px 0 90px;overflow:hidden;background:var(--preto)}
+.hero>img{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;object-position:70% 40%}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(14,13,12,.92) 0%,rgba(14,13,12,.75) 42%,rgba(14,13,12,.15) 100%)}
+.hero .wrap{position:relative;z-index:2}
+.hero .tag{color:var(--mel2)}
+.hero h1{font-size:clamp(2.4rem,5.6vw,4.4rem);font-weight:300;max-width:16ch}
+.hero h1 b{font-weight:600;color:var(--mel2)}
+.hero p{color:#d5cec3;max-width:48ch;margin-top:14px;font-size:1.05rem}
+@media(max-width:780px){.hero::before{background:linear-gradient(180deg,rgba(14,13,12,.6),rgba(14,13,12,.92) 60%)}.hero>img{object-position:72% 30%}}
+
+/* busca */
+.busca{position:relative;z-index:5;margin-top:-64px}
+.bcard{background:#fff;border-radius:var(--r);box-shadow:0 30px 70px -30px rgba(20,19,18,.45);padding:18px;border:1px solid var(--linha)}
+.abas{display:flex;gap:6px;margin-bottom:14px}
+.abas button{border:0;background:var(--suave);border-radius:10px;min-height:42px;padding:0 18px;font-weight:700;font-size:.9rem;color:#4a453f}
+.abas button[aria-pressed=true]{background:var(--preto);color:#fff}
+.bgrid{display:grid;grid-template-columns:.8fr 1.1fr 1.4fr 1fr 1fr auto;gap:10px;align-items:end}
+.bgrid label{display:block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--cinza);margin:0 0 6px 4px}
+.bgrid input,.bgrid select,.form select{width:100%;min-height:50px;border:1px solid var(--linha);border-radius:12px;padding:0 14px;background:var(--suave);appearance:none;-webkit-appearance:none}
+.bgrid select,.form select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236c665d' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:18px;padding-right:38px}
+.bgrid .btn{min-height:50px}
+@media(max-width:980px){.bgrid{grid-template-columns:1fr 1fr}.bgrid .full{grid-column:1/-1}}
+@media(max-width:480px){.bgrid{grid-template-columns:1fr}}
+
+section{padding:90px 0}
+
+/* imóveis */
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fff;border:1px solid var(--linha);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--sombra)}
+.foto{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--suave)}
+.foto img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .foto img{transform:scale(1.05)}
+.selos{position:absolute;top:12px;left:12px;display:flex;gap:6px}
+.selos span{background:#fff;color:var(--tinta);font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:6px 10px;border-radius:8px}
+.selos span.v{background:var(--mel);color:#fff}
+.coracao{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);display:grid;place-items:center}
+.coracao svg{width:20px;height:20px;stroke:var(--preto);fill:none;transition:.2s}
+.coracao[aria-pressed=true] svg{fill:#d64545;stroke:#d64545}
+.corpo{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cod{font-size:.75rem;color:var(--cinza);font-weight:600;letter-spacing:.04em}
+.corpo h3{font-size:1.3rem;font-weight:500}
+.corpo .loc{font-size:.88rem;color:var(--cinza);display:flex;align-items:center;gap:6px}
+.corpo .loc svg{width:15px;height:15px;stroke:var(--mel3);flex:none}
+.corpo p{font-size:.9rem;color:var(--cinza)}
+.pe{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:14px;border-top:1px solid var(--linha)}
+.pe .val{font-family:var(--tit);font-weight:600;font-size:1.05rem}
+.pe .val small{display:block;font-family:var(--sans);font-weight:500;font-size:.72rem;color:var(--cinza)}
+.pe a{font-size:.85rem;font-weight:700;color:#1f9d55;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.vazio{grid-column:1/-1;text-align:center;background:var(--suave);border-radius:var(--r);padding:40px 20px}
+.vazio p{color:var(--cinza);margin:6px 0 18px}
+@media(max-width:980px){.grade{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.grade{grid-template-columns:1fr}}
+
+/* tipos */
+.tipos{background:var(--suave)}
+.tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tp{background:#fff;border:1px solid var(--linha);border-radius:var(--r);padding:24px;text-align:left;transition:.25s;display:flex;flex-direction:column;gap:10px;min-height:170px}
+.tp:hover{border-color:var(--mel);transform:translateY(-4px)}
+.tp svg{width:38px;height:38px;stroke:var(--mel3)}
+.tp b{font-family:var(--tit);font-size:1.25rem;font-weight:500}
+.tp span{font-size:.86rem;color:var(--cinza)}
+@media(max-width:880px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:400px){.tgrid{grid-template-columns:1fr}}
+
+/* sobre */
+.sobre .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}
+.retrato{border-radius:var(--r);overflow:hidden;aspect-ratio:4/4.7;background:#9c9aa0;position:relative}
+.retrato img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.retrato .sel{position:absolute;right:16px;bottom:16px;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:var(--sombra);font-size:.82rem;line-height:1.3}
+.retrato .sel b{display:block;font-family:var(--tit);font-size:1.5rem;color:var(--mel3)}
+.cit{font-family:var(--tit);font-size:clamp(1.35rem,2.4vw,1.8rem);font-weight:300;border-left:3px solid var(--mel);padding-left:20px;margin:22px 0}
+.lista{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:24px 0 28px}
+.lista li{display:flex;gap:10px;align-items:flex-start;font-size:.93rem}
+.lista svg{width:20px;height:20px;stroke:var(--mel3);flex:none;margin-top:2px}
+@media(max-width:880px){.sobre .wrap{grid-template-columns:1fr;gap:34px}.retrato{max-width:420px}.lista{grid-template-columns:1fr}}
+
+/* financie */
+.fin{background:var(--preto);color:#fff;border-radius:calc(var(--r) + 8px);padding:clamp(26px,5vw,56px);display:grid;grid-template-columns:1.1fr .9fr;gap:44px;background-image:radial-gradient(700px 380px at 100% 0,#3a2a17,transparent)}
+.fin .tag{color:var(--mel2)}
+.fin h2 b{color:var(--mel2)}
+.fin .sub{color:#bfb7aa}
+.rng{margin-top:24px}
+.rng .l{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;font-size:.9rem;color:#cfc8bc}
+.rng .l output{font-family:var(--tit);font-size:1.25rem;font-weight:600;color:#fff}
+.rng input[type=range]{width:100%;accent-color:var(--mel);height:32px}
+.res{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);padding:28px;align-self:start}
+.res small{color:#a39b8f;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+.res .parc{font-family:var(--tit);font-size:clamp(2.4rem,5vw,3.3rem);font-weight:600;color:var(--mel2);line-height:1.1;margin:6px 0 4px}
+.res ul{list-style:none;display:grid;gap:10px;margin:18px 0 20px}
+.res li{display:flex;justify-content:space-between;gap:10px;font-size:.92rem;border-bottom:1px dashed rgba(255,255,255,.14);padding-bottom:8px}
+.res li span{color:#a39b8f}
+.res .aviso{font-size:.78rem;color:#a39b8f;margin-bottom:16px}
+.res .btn{width:100%}
+@media(max-width:880px){.fin{grid-template-columns:1fr}}
+
+/* negocie */
+.neg{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.passos{display:grid;gap:14px;margin-top:26px}
+.passos div{display:flex;gap:16px;align-items:flex-start;background:var(--suave);border-radius:16px;padding:18px 20px}
+.passos i{font-style:normal;font-family:var(--tit);font-weight:600;font-size:1.3rem;color:var(--mel3);min-width:30px}
+.passos b{display:block}
+.passos span{font-size:.9rem;color:var(--cinza)}
+.form{background:#fff;border:1px solid var(--linha);border-radius:var(--r);padding:28px;box-shadow:var(--sombra);display:grid;gap:14px}
+.form h3{font-size:1.5rem;font-weight:500}
+.form label{display:block;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--cinza);margin-bottom:6px}
+.form input,.form select{width:100%;min-height:50px;border:1px solid var(--linha);border-radius:12px;padding:0 14px;background:var(--suave)}
+.form .duas{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:880px){.neg{grid-template-columns:1fr}}
+@media(max-width:420px){.form .duas{grid-template-columns:1fr}}
+
+/* faq */
+.faq{background:var(--suave)}
+.chat{max-width:720px;margin:0 auto;display:grid;gap:12px}
+.q{justify-self:end;background:var(--preto);color:#fff;border:0;border-radius:20px 20px 6px 20px;padding:14px 20px;text-align:left;max-width:88%;min-height:48px;font-weight:500}
+.a{justify-self:start;max-width:88%;background:#fff;border:1px solid var(--linha);border-radius:20px 20px 20px 6px;padding:14px 20px;display:none}
+.a.on{display:block;animation:sobe .35s ease}
+.digit{display:inline-flex;gap:5px;padding:4px 0}
+.digit i{width:8px;height:8px;border-radius:50%;background:var(--mel3);animation:pula 1s infinite}
+.digit i:nth-child(2){animation-delay:.15s}.digit i:nth-child(3){animation-delay:.3s}
+@keyframes pula{50%{transform:translateY(-5px);opacity:.4}}
+@keyframes sobe{from{opacity:0;transform:translateY(8px)}}
+
+/* contato */
+.contato{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px}
+.cc{border:1px solid var(--linha);border-radius:var(--r);padding:30px;display:grid;gap:18px;align-content:start}
+.cc .lin{display:flex;gap:14px;align-items:flex-start}
+.cc svg{width:22px;height:22px;stroke:var(--mel3);flex:none;margin-top:2px}
+.cc small{display:block;color:var(--cinza);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.cc a{text-decoration:none;font-weight:600}
+.mapa{border-radius:var(--r);overflow:hidden;min-height:340px;background:var(--suave)}
+.mapa iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+@media(max-width:880px){.contato{grid-template-columns:1fr}}
+
+/* rodapé */
+footer{background:var(--preto);color:#a39b8f;padding:64px 0 120px;overflow:hidden}
+.gigante{font-family:var(--tit);font-weight:600;line-height:.95;text-align:center;white-space:nowrap;background:linear-gradient(180deg,var(--mel2),rgba(196,141,69,.06));-webkit-background-clip:text;background-clip:text;color:transparent;font-size:10vw}
+.cols{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px;margin-top:40px;padding-top:32px;border-top:1px solid rgba(255,255,255,.08);font-size:.9rem}
+.cols img{height:64px;width:auto;margin-bottom:12px}
+.cols h4{color:#fff;font-weight:600;margin-bottom:8px}
+.cols a{text-decoration:none;display:inline-block;padding:3px 0}.cols a:hover{color:var(--mel2)}
+.cred{margin-top:36px;text-align:center;font-size:.8rem}
+.cred a{color:var(--mel2);text-decoration:none}
+@media(max-width:700px){.cols{grid-template-columns:1fr}footer{padding-bottom:130px}}
+
+/* barra celular */
+.barra{display:none}
+@media(max-width:700px){.barra{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:10px;right:10px;bottom:10px;z-index:55;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:8px;border-radius:18px;border:1px solid var(--linha);box-shadow:0 12px 30px -12px rgba(0,0,0,.4)}.barra .btn{padding:0 10px;font-size:.9rem}}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="previa">
+  Prévia do novo site de Francisco Júnior Imóveis, feita pela <b>Smart Mídias</b>. Ainda não é o site oficial.
+  <a href="https://wa.me/5531983638538?text=Oi%20Matheus!%20Vi%20a%20pr%C3%A9via%20do%20site%20de%20Francisco%20J%C3%BAnior%20Im%C3%B3veis%20e%20quero%20saber%20mais." target="_blank" rel="noopener">Quero este site →</a>
+  <button type="button" aria-label="Fechar aviso" onclick="this.parentElement.remove()">×</button>
+</div>
+
+<div class="sup">
+  <div class="wrap">
+    <span class="loc">Corretor de imóveis em Belo Horizonte · MG</span>
+    <div class="dir">
+      <a class="js-zap" data-msg="Oi, Francisco! Vim pelo site." href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg>(31) 97178-9932</a>
+      <a href="https://www.instagram.com/franciscojuniorimoveis/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>@franciscojuniorimoveis</a>
+    </div>
+  </div>
+</div>
+
+<header class="topo" id="topo">
+  <div class="wrap">
+    <a href="#inicio" class="logo" aria-label="Francisco Júnior Imóveis, início"><img src="img/logo-escura.webp" alt="Francisco Júnior Imóveis" width="600" height="443"></a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#imoveis">Imóveis</a><a href="#sobre">Sobre</a><a href="#financie">Financie</a><a href="#venda">Venda seu imóvel</a><a href="#contato">Contato</a>
+      <a href="#imoveis" class="fav" data-fav-link><svg viewBox="0 0 24 24" stroke-width="2" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>Favoritos <b class="nfav">0</b></a>
+    </nav>
+    <button class="hamb" type="button" aria-label="Abrir menu" aria-expanded="false" id="abrir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<div class="gaveta" id="gaveta">
+  <nav aria-label="Menu">
+    <button class="x" type="button" aria-label="Fechar menu" id="fechar">×</button>
+    <a href="#imoveis">Imóveis</a><a href="#sobre">Sobre</a><a href="#financie">Financie</a><a href="#venda">Venda seu imóvel</a><a href="#contato">Contato</a>
+    <a href="#imoveis" data-fav-link>Favoritos (<span class="nfav">0</span>)</a>
+  </nav>
+</div>
+
+<main id="inicio">
+<section class="hero">
+  <img src="img/hero-lounge.webp" alt="" fetchpriority="high">
+  <div class="wrap">
+    <span class="tag">Francisco Júnior · Corretor de imóveis</span>
+    <h1>Encontre o imóvel que combina com <b>o seu momento.</b></h1>
+    <p>Apartamentos, coberturas e casas em Belo Horizonte, com atendimento direto do corretor, do primeiro contato à entrega das chaves.</p>
+  </div>
+</section>
+
+<div class="busca">
+  <div class="wrap">
+    <form class="bcard" id="busca" role="search" aria-label="Buscar imóveis">
+      <div class="abas" role="group" aria-label="Negócio">
+        <button type="button" aria-pressed="true" data-neg="Comprar">Comprar</button>
+        <button type="button" aria-pressed="false" data-neg="Alugar">Alugar</button>
+      </div>
+      <div class="bgrid">
+        <div><label for="b-cod">Código</label><input id="b-cod" placeholder="Ex.: FJ01" maxlength="10"></div>
+        <div><label for="b-tipo">Tipo</label>
+          <select id="b-tipo"><option value="">Todos</option><option>Apartamento</option><option>Cobertura</option><option>Casa</option><option>Lote</option></select></div>
+        <div class="full"><label for="b-bairro">Cidade ou bairro</label><input id="b-bairro" placeholder="Ex.: Buritis, Cinquentenário" maxlength="60"></div>
+        <div><label for="b-min">Valor mínimo</label>
+          <select id="b-min"><option value="0">Sem mínimo</option><option value="300000">R$ 300 mil</option><option value="500000">R$ 500 mil</option><option value="800000">R$ 800 mil</option><option value="1200000">R$ 1,2 mi</option></select></div>
+        <div><label for="b-max">Valor máximo</label>
+          <select id="b-max"><option value="0">Sem máximo</option><option value="500000">R$ 500 mil</option><option value="800000">R$ 800 mil</option><option value="1200000">R$ 1,2 mi</option><option value="2000000">R$ 2 mi</option></select></div>
+        <button class="btn btn-mel full" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Buscar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<section id="imoveis">
+  <div class="wrap">
+    <div class="cab rv">
+      <div>
+        <span class="tag" id="vit-tag">Destaques</span>
+        <h2 id="vit-tit">Imóveis em <b>destaque</b></h2>
+        <p class="sub" id="vit-sub">Toque no coração para salvar nos favoritos e peça fotos, valor e visita pelo WhatsApp.</p>
+      </div>
+      <button class="btn btn-borda" type="button" id="limpar" hidden>Limpar busca</button>
+    </div>
+    <div class="grade" id="grade" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="tipos">
+  <div class="wrap">
+    <div class="cab rv"><div><span class="tag">Navegue por tipo</span><h2>O que você <b>está procurando?</b></h2></div></div>
+    <div class="tgrid">
+      <button class="tp rv" type="button" data-tipo="Apartamento"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2M11 21v-3h2v3"/></svg><b>Apartamentos</b><span>Do primeiro imóvel ao maior espaço para a família.</span></button>
+      <button class="tp rv" type="button" data-tipo="Cobertura"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18M6 9V5h12v4M5 9v12h14V9"/><path d="M9 13h2M13 13h2M9 17h6"/></svg><b>Coberturas</b><span>Área externa, vista e espaço para receber.</span></button>
+      <button class="tp rv" type="button" data-tipo="Casa"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg><b>Casas</b><span>Quintal, privacidade e mais metros quadrados.</span></button>
+      <button class="tp rv" type="button" data-tipo="Lote"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M5 20V9l7-4 7 4v11" stroke-dasharray="2 2"/><path d="M12 13v3"/></svg><b>Lotes</b><span>Para construir do seu jeito.</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div class="wrap">
+    <div class="retrato rv">
+      <img src="img/francisco-retrato.webp" alt="Francisco Júnior, corretor de imóveis" loading="lazy">
+      <div class="sel"><b>10,9 mil</b>seguidores no Instagram</div>
+    </div>
+    <div class="rv">
+      <span class="tag">Sobre</span>
+      <h2>Prazer, <b>Francisco Júnior</b></h2>
+      <p class="cit">“Estarei sempre disposto na realização do seu sonho.”</p>
+      <p class="sub">Comprar ou vender um imóvel é uma das decisões mais importantes da vida. Por isso o Francisco acompanha cada cliente de perto: entende o que você precisa, apresenta opções com sinceridade e conduz a negociação até a chave na mão.</p>
+      <ul class="lista">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Venda com segurança e agilidade</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>O imóvel ideal para o seu estilo de vida</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Atendimento personalizado do início ao fim</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Negociação segura e transparente</li>
+      </ul>
+      <a class="btn btn-preto js-zap" data-msg="Oi, Francisco! Vim pelo site e quero conversar." href="#" target="_blank" rel="noopener">Conversar com o Francisco</a>
+    </div>
+  </div>
+</section>
+
+<section id="financie" style="padding-top:0">
+  <div class="wrap">
+    <div class="fin rv">
+      <div>
+        <span class="tag">Financie</span>
+        <h2>Quanto fica a <b>parcela do seu imóvel?</b></h2>
+        <p class="sub">Arraste e veja uma estimativa na hora. Depois o Francisco te ajuda a simular com o banco.</p>
+        <div class="rng"><div class="l"><label for="f-val">Valor do imóvel</label><output id="o-val"></output></div><input type="range" id="f-val" min="200000" max="3000000" step="10000" value="600000"></div>
+        <div class="rng"><div class="l"><label for="f-ent">Entrada</label><output id="o-ent"></output></div><input type="range" id="f-ent" min="20" max="80" step="5" value="20"></div>
+        <div class="rng"><div class="l"><label for="f-prz">Prazo</label><output id="o-prz"></output></div><input type="range" id="f-prz" min="10" max="35" step="1" value="30"></div>
+        <div class="rng"><div class="l"><label for="f-tx">Juros ao ano (estimado)</label><output id="o-tx"></output></div><input type="range" id="f-tx" min="8" max="14" step="0.25" value="11.5"></div>
+      </div>
+      <aside class="res" aria-live="polite">
+        <small>Primeira parcela estimada</small>
+        <div class="parc" id="r-parc"></div>
+        <ul>
+          <li><span>Valor financiado</span><b id="r-fin"></b></li>
+          <li><span>Entrada</span><b id="r-ent"></b></li>
+          <li><span>Prazo</span><b id="r-prz"></b></li>
+          <li><span>Última parcela</span><b id="r-ult"></b></li>
+        </ul>
+        <p class="aviso">Cálculo aproximado pela tabela SAC, sem seguros e taxas. As condições reais dependem do banco e da análise de crédito.</p>
+        <a class="btn btn-mel" id="f-zap" href="#" target="_blank" rel="noopener">Quero simular com o Francisco</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="venda" style="padding-top:0">
+  <div class="wrap neg">
+    <div class="rv">
+      <span class="tag">Negocie seu imóvel</span>
+      <h2>Quer vender seu imóvel <b>com segurança?</b></h2>
+      <p class="sub">Conte sobre o imóvel e o Francisco te retorna pelo WhatsApp com o próximo passo.</p>
+      <div class="passos">
+        <div><i>01</i><p><b>Você conta sobre o imóvel</b><span>Tipo, bairro e o que ele tem de melhor.</span></p></div>
+        <div><i>02</i><p><b>Avaliação e divulgação</b><span>Valor certo, boas fotos e anúncio para o público certo.</span></p></div>
+        <div><i>03</i><p><b>Negociação até a assinatura</b><span>Visitas, propostas e documentação acompanhadas de perto.</span></p></div>
+      </div>
+    </div>
+    <form class="form rv" id="fvenda">
+      <h3>Cadastre seu imóvel</h3>
+      <div><label for="v-nome">Seu nome</label><input id="v-nome" required maxlength="60" autocomplete="name"></div>
+      <div class="duas">
+        <div><label for="v-tipo">Tipo</label><select id="v-tipo"><option>Apartamento</option><option>Cobertura</option><option>Casa</option><option>Lote</option><option>Comercial</option></select></div>
+        <div><label for="v-qto">Quartos</label><select id="v-qto"><option>1</option><option selected>2</option><option>3</option><option>4 ou mais</option><option>Não se aplica</option></select></div>
+      </div>
+      <div><label for="v-bairro">Bairro e cidade</label><input id="v-bairro" required maxlength="80" placeholder="Ex.: Buritis, BH"></div>
+      <div><label for="v-val">Valor pretendido (opcional)</label><input id="v-val" maxlength="30" placeholder="Ex.: R$ 750 mil" inputmode="text"></div>
+      <button class="btn btn-zap" type="submit">Enviar pelo WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="faq" id="duvidas">
+  <div class="wrap">
+    <div class="cab rv" style="justify-content:center;text-align:center"><div><span class="tag">Dúvidas</span><h2>Pergunte <b>à vontade</b></h2></div></div>
+    <div class="chat" id="chat"></div>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="wrap">
+    <div class="cab rv"><div><span class="tag">Contato</span><h2>Vamos <b>conversar?</b></h2></div></div>
+    <div class="contato">
+      <div class="cc rv">
+        <div class="lin"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><div><small>Atuação</small>Belo Horizonte e região metropolitana</div></div>
+        <div class="lin"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><small>Atendimento</small>WhatsApp e visitas com hora marcada</div></div>
+        <div class="lin"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg><div><small>WhatsApp</small><a class="js-zap" data-msg="Oi, Francisco! Vim pelo site." href="#" target="_blank" rel="noopener">(31) 97178-9932</a></div></div>
+        <div class="lin"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg><div><small>Instagram</small><a href="https://www.instagram.com/franciscojuniorimoveis/" target="_blank" rel="noopener">@franciscojuniorimoveis</a></div></div>
+        <a class="btn btn-mel js-zap" data-msg="Oi, Francisco! Quero agendar uma visita." href="#" target="_blank" rel="noopener">Agendar uma visita</a>
+      </div>
+      <div class="mapa rv"><iframe title="Mapa de Belo Horizonte" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?output=embed&amp;q=Belo%20Horizonte%2C%20MG"></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="gigante" id="gigante" aria-hidden="true">FRANCISCO JÚNIOR</div>
+    <div class="cols">
+      <div><img src="img/logo-branca.webp" alt="Francisco Júnior Imóveis" loading="lazy" width="600" height="443">Corretor de imóveis · Belo Horizonte · MG</div>
+      <div><h4>Navegue</h4><a href="#imoveis">Imóveis</a><br><a href="#financie">Financie</a><br><a href="#venda">Venda seu imóvel</a></div>
+      <div><h4>Contato</h4><a class="js-zap" data-msg="Oi, Francisco! Vim pelo site." href="#" target="_blank" rel="noopener">WhatsApp (31) 97178-9932</a><br><a href="https://www.instagram.com/franciscojuniorimoveis/" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+    <p class="cred">© 2026 Francisco Júnior Imóveis · Site e anúncios por <a href="https://wa.me/5531983638538" target="_blank" rel="noopener">Smart Mídias</a></p>
+  </div>
+</footer>
+
+<div class="barra">
+  <a href="#imoveis" class="btn btn-preto">Ver imóveis</a>
+  <a class="btn btn-zap js-zap" data-msg="Oi, Francisco! Vim pelo site." href="#" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<script>
+const WHATS = "5531971789932";
+
+/* Imóveis (posts do Instagram). val: valor em reais (0 = sob consulta). Trocar pelos anúncios oficiais. */
+const IMOVEIS = [
+  {cod:"FJ01", neg:"Comprar", tipo:"Cobertura", titulo:"Cobertura no Buritis", bairro:"Buritis, Belo Horizonte", val:0, foto:"img/imovel-cobertura-buritis.webp", desc:"Área externa ampla com vista aberta para o bairro."},
+  {cod:"FJ02", neg:"Comprar", tipo:"Apartamento", titulo:"Apartamento no Cinquentenário", bairro:"Cinquentenário, Belo Horizonte", val:0, foto:"img/imovel-cinquentenario.webp", desc:"Mobiliado, com marcenaria planejada e acabamento moderno."},
+  {cod:"FJ03", neg:"Comprar", tipo:"Apartamento", titulo:"Apto no Condomínio Vesper", bairro:"Buritis, Belo Horizonte", val:0, foto:"img/imovel-vesper-buritis.webp", desc:"Condomínio com área de lazer completa e piscina."}
+];
+const FAQ = [
+  ["Como peço o valor e as fotos de um imóvel?","Toque em “Pedir valor” no imóvel. A mensagem já vai com o código e o Francisco te responde pelo WhatsApp com fotos, vídeo e valores."],
+  ["Não achei o que procuro. E agora?","Faça a busca com o que você quer. Se não aparecer nada, um botão manda sua procura direto pro Francisco, que tem outras opções fora do site."],
+  ["Ele ajuda com financiamento?","Sim. Use o simulador para ter uma ideia da parcela e depois o Francisco acompanha a simulação real com o banco."],
+  ["Como funciona para vender meu imóvel?","Preencha o cadastro em “Venda seu imóvel”. O Francisco avalia, divulga e conduz a negociação até a assinatura."]
+];
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const zap = m => `https://wa.me/${WHATS}?text=${encodeURIComponent(m)}`;
+const brl = v => v.toLocaleString("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:0});
+const curto = v => v>=1e6 ? `R$ ${(v/1e6).toLocaleString("pt-BR",{maximumFractionDigits:2})} mi` : `R$ ${Math.round(v/1000)} mil`;
+document.querySelectorAll(".js-zap").forEach(a => a.href = zap(a.dataset.msg));
+const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* favoritos (guardados só neste navegador) */
+let favs = [];
+try { favs = JSON.parse(localStorage.getItem("fj-favs") || "[]"); } catch(e) {}
+const salvaFavs = () => { try { localStorage.setItem("fj-favs", JSON.stringify(favs)); } catch(e) {} document.querySelectorAll(".nfav").forEach(n => n.textContent = favs.length); };
+salvaFavs();
+
+/* vitrine e busca */
+let filtro = {neg:"Comprar", cod:"", tipo:"", bairro:"", min:0, max:0, so:false};
+const pinI = '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>';
+const corI = '<svg viewBox="0 0 24 24" stroke-width="2" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>';
+const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+function render(){
+  const f = filtro;
+  const lista = IMOVEIS.filter(i =>
+    (!f.so || favs.includes(i.cod)) &&
+    i.neg===f.neg && (!f.cod || norm(i.cod).includes(norm(f.cod))) && (!f.tipo || i.tipo===f.tipo) &&
+    (!f.bairro || norm(i.bairro+" "+i.titulo).includes(norm(f.bairro))) &&
+    (!f.min || !i.val || i.val>=f.min) && (!f.max || !i.val || i.val<=f.max));
+  const g = document.getElementById("grade");
+  if(!lista.length){
+    const pedido = f.so ? "Oi, Francisco! Vim pelo site e queria ajuda pra encontrar um imóvel." :
+      `Oi, Francisco! Vim pelo site e procuro:\n• ${f.neg}${f.tipo?`\n• Tipo: ${f.tipo}`:""}${f.bairro?`\n• Região: ${f.bairro}`:""}${f.min?`\n• A partir de ${curto(f.min)}`:""}${f.max?`\n• Até ${curto(f.max)}`:""}`;
+    g.innerHTML = `<div class="vazio"><h3>${f.so?"Você ainda não salvou favoritos":"Nenhum imóvel com esse filtro no site agora"}</h3><p>${f.so?"Toque no coração dos imóveis para salvar aqui.":"O Francisco tem outras opções fora do site. Mande sua procura que ele te responde."}</p><a class="btn btn-zap" target="_blank" rel="noopener" href="${zap(pedido)}">${f.so?"Falar com o Francisco":"Mandar minha procura no WhatsApp"}</a></div>`;
+    return;
+  }
+  g.innerHTML = lista.map(i => {
+    const fav = favs.includes(i.cod);
+    return `<article class="card">
+      <div class="foto"><img src="${esc(i.foto)}" alt="${esc(i.titulo)}" loading="lazy">
+        <div class="selos"><span class="v">${i.neg==="Comprar"?"Venda":"Aluguel"}</span><span>${esc(i.tipo)}</span></div>
+        <button class="coracao" type="button" data-cod="${esc(i.cod)}" aria-pressed="${fav}" aria-label="${fav?"Remover dos":"Salvar nos"} favoritos: ${esc(i.titulo)}">${corI}</button></div>
+      <div class="corpo">
+        <span class="cod">CÓD. ${esc(i.cod)}</span>
+        <h3>${esc(i.titulo)}</h3>
+        <span class="loc">${pinI}${esc(i.bairro)}</span>
+        <p>${esc(i.desc)}</p>
+        <div class="pe"><span class="val"><small>Valor</small>${i.val?esc(brl(i.val)):"Sob consulta"}</span>
+          <a target="_blank" rel="noopener" href="${zap(`Oi, Francisco! Vi no site o imóvel ${i.cod} (${i.titulo}) e quero o valor, fotos e agendar uma visita.`)}">Pedir valor →</a></div>
+      </div></article>`;
+  }).join("");
+}
+function titulo(){
+  const busca = filtro.so || filtro.cod || filtro.tipo || filtro.bairro || filtro.min || filtro.max;
+  document.getElementById("vit-tag").textContent = filtro.so ? "Favoritos" : busca ? "Resultado da busca" : "Destaques";
+  document.getElementById("vit-tit").innerHTML = filtro.so ? "Seus <b>favoritos</b>" : busca ? "Imóveis <b>encontrados</b>" : "Imóveis em <b>destaque</b>";
+  document.getElementById("limpar").hidden = !busca;
+}
+document.getElementById("grade").addEventListener("click", e => {
+  const b = e.target.closest(".coracao"); if(!b) return;
+  const c = b.dataset.cod; favs = favs.includes(c) ? favs.filter(x => x!==c) : [...favs, c];
+  salvaFavs(); render(); titulo();
+});
+document.querySelectorAll(".abas button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".abas button").forEach(x => x.setAttribute("aria-pressed","false"));
+  b.setAttribute("aria-pressed","true"); filtro.neg = b.dataset.neg;
+}));
+const vai = () => { titulo(); render(); document.getElementById("imoveis").scrollIntoView(); };
+document.getElementById("busca").addEventListener("submit", e => {
+  e.preventDefault();
+  Object.assign(filtro, {so:false, cod:document.getElementById("b-cod").value.trim(), tipo:document.getElementById("b-tipo").value,
+    bairro:document.getElementById("b-bairro").value.trim(), min:+document.getElementById("b-min").value, max:+document.getElementById("b-max").value});
+  vai();
+});
+document.querySelectorAll(".tp").forEach(b => b.addEventListener("click", () => {
+  filtro = {neg:"Comprar", cod:"", tipo:b.dataset.tipo, bairro:"", min:0, max:0, so:false};
+  document.getElementById("b-tipo").value = b.dataset.tipo; vai();
+}));
+document.querySelectorAll("[data-fav-link]").forEach(a => a.addEventListener("click", () => { filtro.so = true; fechaG(); titulo(); render(); }));
+document.getElementById("limpar").addEventListener("click", () => {
+  filtro = {neg:filtro.neg, cod:"", tipo:"", bairro:"", min:0, max:0, so:false};
+  document.getElementById("busca").reset(); document.querySelector(`.abas [data-neg="${filtro.neg}"]`).click(); titulo(); render();
+});
+render();
+
+/* simulador SAC */
+const $ = id => document.getElementById(id);
+function simula(){
+  const V = +$("f-val").value, e = +$("f-ent").value, n = +$("f-prz").value*12, tx = +$("f-tx").value;
+  const ent = V*e/100, F = V-ent, i = Math.pow(1+tx/100,1/12)-1, amort = F/n;
+  const p1 = amort + F*i, pn = amort + amort*i;
+  $("o-val").textContent = brl(V); $("o-ent").textContent = `${e}% · ${brl(ent)}`; $("o-prz").textContent = `${n/12} anos`; $("o-tx").textContent = `${tx.toLocaleString("pt-BR")}% a.a.`;
+  $("r-parc").textContent = brl(p1); $("r-fin").textContent = brl(F); $("r-ent").textContent = brl(ent); $("r-prz").textContent = `${n} meses`; $("r-ult").textContent = brl(pn);
+  $("f-zap").href = zap(`Oi, Francisco! Fiz a simulação no site:\n• Imóvel de ${brl(V)}\n• Entrada de ${brl(ent)} (${e}%)\n• Prazo de ${n/12} anos\n• Parcela estimada de ${brl(p1)}\nPode me ajudar a simular com o banco?`);
+}
+["f-val","f-ent","f-prz","f-tx"].forEach(id => $(id).addEventListener("input", simula)); simula();
+
+/* venda */
+$("fvenda").addEventListener("submit", e => {
+  e.preventDefault();
+  const v = $("v-val").value.trim();
+  const msg = `Oi, Francisco! Sou ${$("v-nome").value.trim()} e quero vender meu imóvel:\n• Tipo: ${$("v-tipo").value}\n• Quartos: ${$("v-qto").value}\n• Local: ${$("v-bairro").value.trim()}` + (v?`\n• Valor pretendido: ${v}`:"");
+  window.open(zap(msg), "_blank", "noopener");
+});
+
+/* FAQ chat */
+const chat = $("chat");
+chat.innerHTML = FAQ.map(([q,a],n) => `<button class="q" type="button" aria-expanded="false" aria-controls="a${n}">${esc(q)}</button><div class="a" id="a${n}" data-txt="${esc(a)}"></div>`).join("");
+chat.addEventListener("click", e => {
+  const q = e.target.closest(".q"); if(!q) return;
+  const a = $(q.getAttribute("aria-controls"));
+  if(q.getAttribute("aria-expanded")==="true"){ q.setAttribute("aria-expanded","false"); a.classList.remove("on"); return; }
+  q.setAttribute("aria-expanded","true"); a.classList.add("on");
+  a.innerHTML = '<span class="digit" aria-label="digitando"><i></i><i></i><i></i></span>';
+  setTimeout(() => a.textContent = a.dataset.txt, reduz ? 0 : 900);
+});
+
+/* menu celular */
+const gav = $("gaveta");
+const fechaG = () => { gav.classList.remove("on"); $("abrir").setAttribute("aria-expanded","false"); };
+$("abrir").addEventListener("click", () => { gav.classList.add("on"); $("abrir").setAttribute("aria-expanded","true"); $("fechar").focus(); });
+$("fechar").addEventListener("click", fechaG);
+gav.addEventListener("click", e => { if(e.target===gav || e.target.tagName==="A") fechaG(); });
+addEventListener("keydown", e => { if(e.key==="Escape") fechaG(); });
+
+/* topo, reveal, nome gigante */
+addEventListener("scroll", () => $("topo").classList.toggle("sombra", scrollY > 20), {passive:true});
+const io = new IntersectionObserver(es => es.forEach(en => { if(en.isIntersecting){ en.target.classList.add("on"); io.unobserve(en.target); } }), {threshold:.12});
+document.querySelectorAll(".rv").forEach(el => io.observe(el));
+const gig = $("gigante");
+function ajusta(){ gig.style.fontSize = "100px"; gig.style.fontSize = Math.min(220, 100 * gig.parentElement.clientWidth / gig.scrollWidth) + "px"; }
+ajusta(); addEventListener("resize", ajusta); document.fonts?.ready.then(ajusta);
+</script>
+</body>
+</html>
