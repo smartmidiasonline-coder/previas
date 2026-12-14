@@ -96,7 +96,7 @@ body{font-family:Urbanist,system-ui,sans-serif;background:var(--creme);color:#1A
 .dots span:nth-child(2){animation-delay:.15s}.dots span:nth-child(3){animation-delay:.3s}
 @keyframes pula{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-5px);opacity:1}}
 /* rodapé */
-.gigante{font-weight:800;line-height:.85;letter-spacing:-.04em;background:linear-gradient(90deg,#F7DD00,#E2B85A 55%,#FFF7B3);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;font-size:clamp(40px,13.2vw,210px)}
+.gigante{display:inline-block;font-weight:800;line-height:.85;letter-spacing:-.04em;background:linear-gradient(90deg,#F7DD00,#E2B85A 55%,#FFF7B3);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;font-size:clamp(40px,13.2vw,210px)}
 /* reveal */
 .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
 .rv.in{opacity:1;transform:none}
@@ -434,6 +434,9 @@ fl.querySelectorAll('.q').forEach((b,i)=>b.addEventListener('click',()=>{
   r.innerHTML=`<div class="flex items-end gap-2"><img src="img/logo.webp" alt="" class="w-8 h-8 rounded-full shrink-0"><div class="a dots" aria-label="digitando"><span></span><span></span><span></span></div></div>`;
   setTimeout(()=>{if(b.getAttribute('aria-expanded')==='true')r.innerHTML=resp},850);
 }));
+
+// rodapé ajustado à largura
+const gig=document.querySelector('.gigante');const fit=()=>{gig.style.fontSize='100px';const w=gig.parentElement.clientWidth;gig.style.fontSize=Math.floor(100*w/gig.scrollWidth*.98)+'px'};fit();addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit);
 
 // contadores
 const conta=el=>{const alvo=parseFloat(el.dataset.conta),dec=+(el.dataset.dec||0);const fmt=v=>v.toFixed(dec).replace('.',',');
