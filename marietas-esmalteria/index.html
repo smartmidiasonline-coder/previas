@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marieta's Esmalteria · Unhas, cabelo e estética no João Pinheiro, BH</title>
+<meta name="description" content="Unhas em gel, alongamento, loiros, sobrancelhas, cílios, estética e podologia no João Pinheiro, BH. Nota 4,8 no Google. Agende pelo WhatsApp.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Marieta's Esmalteria · prévia do novo site">
+<meta property="og:description" content="Unhas, cabelo, sobrancelhas, cílios e estética no João Pinheiro, BH. Agende pelo WhatsApp.">
+<meta property="og:image" content="https://smartmidiasonline-coder.github.io/previas/marietas-esmalteria/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{
+  sol:{50:'#FFFCE0',100:'#FFF7B3',200:'#FFF070',300:'#FFE930',400:'#F7DD00',500:'#E3C900',600:'#B89F00',700:'#8A7700'},
+  ouro:{300:'#EFD08A',400:'#E2B85A',500:'#C99A3A',600:'#9E7426'},
+  noite:{700:'#2A2A2A',800:'#1A1A1A',900:'#111111',950:'#0A0A0A'},
+  creme:'#FBF8EF'},
+  fontFamily:{sans:['Urbanist','system-ui','sans-serif'],serif:['Cormorant Garamond','serif']}}}}
+</script>
+<link href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" rel="stylesheet">
+<style>
+:root{--sol:#F7DD00;--sol-claro:#FFF7B3;--ouro:#E2B85A;--noite:#111;--creme:#FBF8EF;--r:24px}
+html{scroll-behavior:smooth}
+body{font-family:Urbanist,system-ui,sans-serif;background:var(--creme);color:#1A1A1A;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.serif{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600}
+:focus-visible{outline:3px solid #111;outline-offset:3px;border-radius:10px}
+.dark-sec :focus-visible{outline-color:var(--sol)}
+/* faixa prévia */
+#faixa{background:#0A0A0A;color:#eee;font-size:13px}
+#faixa a{color:var(--sol);font-weight:700}
+/* topo */
+#topo{position:sticky;top:0;z-index:50;transition:background .3s,box-shadow .3s,backdrop-filter .3s}
+#topo.vidro{background:rgba(251,248,239,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:0 1.4rem;border-radius:999px;font-weight:700;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-sol{background:var(--sol);color:#111;box-shadow:0 10px 30px -10px rgba(227,201,0,.8)}
+.btn-sol:hover{background:#FFE930}
+.btn-noite{background:#111;color:#fff}
+.btn-linha{border:1.5px solid rgba(17,17,17,.18);background:#fff}
+/* hero arco */
+.arco{border-radius:999px 999px var(--r) var(--r);overflow:hidden;aspect-ratio:3/4;box-shadow:0 40px 80px -30px rgba(0,0,0,.45)}
+.arco img{width:100%;height:100%;object-fit:cover}
+.selo{position:absolute;background:rgba(255,255,255,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.8);border-radius:18px;padding:.7rem 1rem;box-shadow:0 18px 40px -18px rgba(0,0,0,.35);animation:flutua 5s ease-in-out infinite}
+.selo.b{animation-delay:-2.5s}
+@keyframes flutua{50%{transform:translateY(-10px)}}
+.halo{position:absolute;inset:auto;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(247,221,0,.45),rgba(247,221,0,0) 65%);filter:blur(10px);z-index:-1}
+.marca-destaque{background:linear-gradient(transparent 62%,var(--sol) 62%,var(--sol) 92%,transparent 92%);padding:0 .1em}
+/* ticker */
+.ticker{overflow:hidden;background:#111;color:#fff}
+.ticker-track{display:flex;width:max-content;animation:corre 38s linear infinite}
+.ticker span{display:inline-flex;align-items:center;gap:1.4rem;padding:1.1rem .7rem;font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.ticker i{width:8px;height:8px;border-radius:50%;background:var(--sol);display:inline-block}
+@keyframes corre{to{transform:translateX(-50%)}}
+/* bento */
+.card{border-radius:var(--r);background:#fff;border:1px solid rgba(0,0,0,.06);padding:1.6rem;transition:transform .3s,box-shadow .3s,border-color .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 50px -28px rgba(0,0,0,.35);border-color:var(--sol)}
+.card:hover .ico{background:var(--sol);color:#111}
+.ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--sol-claro);color:#8A7700;transition:.3s}
+.card-top{background:#111;color:#fff;position:relative;overflow:hidden}
+.card-top .ico{background:var(--sol);color:#111}
+.card-top::after{content:"";position:absolute;right:-80px;bottom:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(247,221,0,.35),transparent 70%)}
+/* sanfona */
+.sanfona{display:flex;gap:10px;height:520px}
+.sanfona .p{position:relative;flex:1;border-radius:var(--r);overflow:hidden;cursor:pointer;transition:flex .6s cubic-bezier(.2,.8,.2,1);min-width:0}
+.sanfona .p.on{flex:4.2}
+.sanfona img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sanfona .leg{position:absolute;left:0;right:0;bottom:0;padding:1.2rem;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65));font-weight:700;opacity:0;transform:translateY(8px);transition:.4s}
+.sanfona .p.on .leg{opacity:1;transform:none}
+.sanfona button{all:unset;position:absolute;inset:0;cursor:pointer}
+.sanfona button:focus-visible{outline:3px solid var(--sol);outline-offset:-6px;border-radius:var(--r)}
+@media(max-width:767px){.sanfona{flex-direction:column;height:auto}.sanfona .p{flex:none;height:150px}.sanfona .p.on{height:380px}}
+/* agendador */
+.chip{min-height:44px;padding:.55rem 1rem;border-radius:999px;border:1.5px solid rgba(0,0,0,.12);background:#fff;font-weight:600;transition:.2s;cursor:pointer}
+.chip[aria-pressed="true"]{background:#111;color:#fff;border-color:#111}
+.chip[aria-pressed="true"] .d{background:var(--sol)}
+.chip .d{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ddd;margin-right:.45rem;vertical-align:middle}
+.chip:disabled{opacity:.38;cursor:not-allowed;text-decoration:line-through}
+.resumo{background:#111;color:#fff;border-radius:var(--r);position:relative;overflow:hidden}
+.resumo::before{content:"";position:absolute;top:-60px;right:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(247,221,0,.4),transparent 70%)}
+.balao-wa{background:#DCF8C6;color:#111;border-radius:16px 16px 4px 16px;padding:.9rem 1rem;font-size:14px;line-height:1.5;white-space:pre-line}
+/* avaliações */
+.barra{height:10px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}
+.barra>i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--ouro),var(--sol));transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+/* faq chat */
+.q{background:#111;color:#fff;border-radius:20px 20px 4px 20px;padding:.85rem 1.15rem;font-weight:600;text-align:left;min-height:48px;max-width:92%;margin-left:auto;display:block}
+.q[aria-expanded="true"]{background:var(--sol);color:#111}
+.a{background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:20px 20px 20px 4px;padding:.85rem 1.15rem;max-width:92%;line-height:1.55}
+.dots span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:#999;animation:pula 1s infinite}
+.dots span:nth-child(2){animation-delay:.15s}.dots span:nth-child(3){animation-delay:.3s}
+@keyframes pula{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-5px);opacity:1}}
+/* rodapé */
+.gigante{font-weight:800;line-height:.85;letter-spacing:-.04em;background:linear-gradient(90deg,#F7DD00,#E2B85A 55%,#FFF7B3);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;font-size:clamp(40px,13.2vw,210px)}
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+/* barra mobile */
+#barraMob{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,248,239,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid rgba(0,0,0,.07)}
+@media(min-width:768px){#barraMob{display:none}}
+@media(max-width:767px){body{padding-bottom:78px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- Faixa de prévia -->
+<div id="faixa" role="region" aria-label="Aviso de prévia">
+  <div class="max-w-7xl mx-auto px-4 py-2.5 flex items-center gap-3">
+    <p class="flex-1 leading-snug">Prévia do novo site da <strong>Marieta's Esmalteria</strong>, feita pela Smart Mídias. Ainda não é o site oficial.
+      <a class="ml-1 whitespace-nowrap underline-offset-4 hover:underline" href="https://wa.me/5531983638538?text=Oi%20Matheus!%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20Marieta's%20Esmalteria%20e%20quero%20saber%20como%20colocar%20no%20ar." target="_blank" rel="noopener">Quero este site →</a></p>
+    <button id="fechaFaixa" class="w-11 h-11 grid place-items-center rounded-full hover:bg-white/10 text-xl" aria-label="Fechar aviso">×</button>
+  </div>
+</div>
+
+<!-- Topo -->
+<header id="topo">
+  <nav class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4" aria-label="Principal">
+    <a href="#inicio" class="flex items-center gap-3 min-h-[44px]">
+      <img src="img/logo.webp" alt="" width="44" height="44" class="w-11 h-11 rounded-full ring-2 ring-sol-400">
+      <span class="leading-tight"><span class="block font-extrabold tracking-tight text-lg">Marieta's</span><span class="block text-[11px] uppercase tracking-[.28em] text-noite-700/70 -mt-0.5">Esmalteria</span></span>
+    </a>
+    <ul class="hidden lg:flex items-center gap-8 font-semibold text-[15px]">
+      <li><a class="hover:text-ouro-600 py-3" href="#servicos">Serviços</a></li>
+      <li><a class="hover:text-ouro-600 py-3" href="#trabalhos">Trabalhos</a></li>
+      <li><a class="hover:text-ouro-600 py-3" href="#agendar">Agendar</a></li>
+      <li><a class="hover:text-ouro-600 py-3" href="#avaliacoes">Avaliações</a></li>
+      <li><a class="hover:text-ouro-600 py-3" href="#contato">Como chegar</a></li>
+    </ul>
+    <a href="#agendar" class="btn btn-noite text-sm">Agendar horário</a>
+  </nav>
+</header>
+
+<main id="inicio">
+<!-- Hero -->
+<section class="relative max-w-7xl mx-auto px-4 sm:px-6 pt-8 pb-20 lg:pt-14 grid lg:grid-cols-[1.08fr_.92fr] gap-14 items-center">
+  <div class="rv">
+    <span class="inline-flex items-center gap-2 rounded-full bg-white border border-black/5 px-4 py-2 text-sm font-semibold shadow-sm"><i class="w-2 h-2 rounded-full bg-sol-400"></i> Salão de beleza · João Pinheiro, BH</span>
+    <h1 class="mt-6 text-[42px] leading-[1.02] sm:text-6xl lg:text-[76px] font-light tracking-tight">
+      Unhas, cabelo e autoestima <span class="font-extrabold marca-destaque">no capricho</span><span class="serif text-ouro-500"> ✦</span>
+    </h1>
+    <p class="mt-6 text-lg sm:text-xl text-noite-700/80 max-w-xl leading-relaxed">Unha em gel que dura, loiros iluminados, sobrancelha e cílios no ponto, estética e podologia. Tudo num só lugar, com aquele atendimento que faz você voltar.</p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="#agendar" class="btn btn-sol text-base">Montar meu agendamento
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="https://wa.me/5531996354719?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" class="btn btn-linha text-base">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1a16 16 0 0 1-1.6-.6 12.6 12.6 0 0 1-4.8-4.3c-.6-.8-1-1.8-1-2.7 0-1 .5-1.6.8-1.9.2-.2.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.4-.4.5c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
+        Chamar no WhatsApp</a>
+    </div>
+    <div class="mt-9 flex items-center gap-4">
+      <div class="flex -space-x-1 text-sol-400 text-xl" aria-hidden="true">★★★★★</div>
+      <p class="text-[15px]"><strong class="text-2xl font-extrabold tabular-nums" data-conta="4.8" data-dec="1">0</strong> no Google · <span data-conta="62">0</span> avaliações</p>
+    </div>
+  </div>
+  <div class="relative rv mx-auto w-full max-w-[460px]">
+    <div class="halo -top-16 -right-24"></div>
+    <div class="arco"><img src="img/salao.webp" alt="Salão da Marieta's Esmalteria com espelhos iluminados e cadeiras pretas" width="694" height="926" fetchpriority="high"></div>
+    <div class="selo -left-4 sm:-left-10 top-16">
+      <p class="text-xs font-semibold text-noite-700/70">No Instagram</p>
+      <p class="text-xl font-extrabold">+5,3 mil <span class="text-sm font-semibold">seguidoras</span></p>
+    </div>
+    <div class="selo b -right-3 sm:-right-8 bottom-16 flex items-center gap-3">
+      <span class="w-10 h-10 rounded-full bg-sol-400 grid place-items-center font-extrabold">4,8</span>
+      <p class="text-sm font-semibold leading-tight">Clientes fiéis<br><span class="text-noite-700/70 font-medium">há anos no salão</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- Ticker -->
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+
+<!-- Serviços -->
+<section id="servicos" class="max-w-7xl mx-auto px-4 sm:px-6 py-24">
+  <div class="rv max-w-2xl">
+    <p class="font-bold uppercase tracking-[.22em] text-xs text-ouro-600">Serviços</p>
+    <h2 class="mt-3 text-4xl sm:text-5xl font-light tracking-tight">Do pé ao cabelo, <span class="font-extrabold">resolve tudo</span> <span class="serif text-ouro-500">de uma vez</span></h2>
+  </div>
+  <div class="mt-12 grid md:grid-cols-3 gap-5">
+    <article class="card card-top md:col-span-2 md:row-span-2 rv flex flex-col justify-between min-h-[320px]">
+      <div>
+        <span class="inline-block rounded-full bg-sol-400 text-noite-900 text-xs font-extrabold uppercase tracking-wider px-3 py-1.5">Mais procurado</span>
+        <h3 class="mt-6 text-3xl sm:text-4xl font-extrabold tracking-tight">Unhas em gel &amp; alongamento</h3>
+        <p class="mt-4 text-white/75 text-lg max-w-lg leading-relaxed">Gel, banho em gel, alongamento, esmaltação e nail art com acabamento delicado. É o serviço mais citado pelas clientes no Google.</p>
+      </div>
+      <div class="relative z-10 mt-8 flex flex-wrap gap-2">
+        <span class="rounded-full border border-white/20 px-3 py-1.5 text-sm">Gel</span><span class="rounded-full border border-white/20 px-3 py-1.5 text-sm">Banho em gel</span><span class="rounded-full border border-white/20 px-3 py-1.5 text-sm">Alongamento</span><span class="rounded-full border border-white/20 px-3 py-1.5 text-sm">Nail art</span><span class="rounded-full border border-white/20 px-3 py-1.5 text-sm">Cutilagem</span>
+      </div>
+    </article>
+    <article class="card rv"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 21c-1-4-1-9 1-13 1.5-3 6.5-3 8 0 2 4 2 9 1 13"/><path d="M10 8c0 4 0 9-1 13M14 8c0 4 0 9 1 13"/></svg></div>
+      <h3 class="mt-5 text-xl font-extrabold">Cabelo &amp; loiros</h3><p class="mt-2 text-noite-700/75">Corte, mechas, morena iluminada e hidratação com ozônio pra devolver brilho.</p></article>
+    <article class="card rv"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 10c4-4 14-4 18 0"/><path d="M2 15s4-5 10-5 10 5 10 5-4 5-10 5S2 15 2 15Z"/><circle cx="12" cy="15" r="2.5"/></svg></div>
+      <h3 class="mt-5 text-xl font-extrabold">Sobrancelhas &amp; cílios</h3><p class="mt-2 text-noite-700/75">Design de sobrancelha, brow lamination, lash lifting e volume.</p></article>
+    <article class="card rv"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="11" r="7"/><path d="M9 10h.01M15 10h.01M9.5 14c1.5 1.2 3.5 1.2 5 0"/><path d="M18 3l1 2 2 1-2 1-1 2-1-2-2-1 2-1Z"/></svg></div>
+      <h3 class="mt-5 text-xl font-extrabold">Estética</h3><p class="mt-2 text-noite-700/75">Limpeza de pele, peeling e depilação pra pele leve e radiante.</p></article>
+    <article class="card rv"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M8 3c-2 3-2 8 0 11 1 2 1 4 0 6h6c1-3 3-4 3-7 0-4-3-5-4-10"/><path d="M8 3h5"/></svg></div>
+      <h3 class="mt-5 text-xl font-extrabold">Podologia &amp; pés</h3><p class="mt-2 text-noite-700/75">Cuidado com os pés feito por podóloga, sem dor e com carinho.</p></article>
+    <article class="card rv"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10Z"/></svg></div>
+      <h3 class="mt-5 text-xl font-extrabold">Bem-estar</h3><p class="mt-2 text-noite-700/75">Ambiente alto astral pra você desligar enquanto se cuida.</p></article>
+  </div>
+</section>
+
+<!-- Galeria -->
+<section id="trabalhos" class="max-w-7xl mx-auto px-4 sm:px-6 pb-24">
+  <div class="rv flex flex-wrap items-end justify-between gap-4">
+    <div><p class="font-bold uppercase tracking-[.22em] text-xs text-ouro-600">Trabalhos reais</p>
+    <h2 class="mt-3 text-4xl sm:text-5xl font-light tracking-tight">Feito aqui, <span class="font-extrabold">no salão</span></h2></div>
+    <a href="https://www.instagram.com/marietasesmalteria/" target="_blank" rel="noopener" class="btn btn-linha text-sm">Ver mais no Instagram</a>
+  </div>
+  <div class="sanfona mt-10 rv" id="sanfona"></div>
+</section>
+
+<!-- Agendador -->
+<section id="agendar" class="bg-white border-y border-black/5">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-24 grid lg:grid-cols-[1.15fr_.85fr] gap-10">
+    <div class="rv">
+      <p class="font-bold uppercase tracking-[.22em] text-xs text-ouro-600">Agendamento rápido</p>
+      <h2 class="mt-3 text-4xl sm:text-5xl font-light tracking-tight">Monte seu horário <span class="font-extrabold">em 20 segundos</span></h2>
+      <p class="mt-4 text-noite-700/75 text-lg">Escolha o que quer fazer e a gente já abre o WhatsApp com a mensagem pronta.</p>
+
+      <fieldset class="mt-10"><legend class="font-extrabold text-lg">1. O que você quer fazer?</legend>
+        <p class="text-sm text-noite-700/60">Pode escolher mais de um</p>
+        <div class="mt-4 flex flex-wrap gap-2" id="fServ"></div></fieldset>
+
+      <fieldset class="mt-8"><legend class="font-extrabold text-lg">2. Melhor dia</legend>
+        <div class="mt-4 flex flex-wrap gap-2" id="fDia"></div></fieldset>
+
+      <fieldset class="mt-8"><legend class="font-extrabold text-lg">3. Turno</legend>
+        <div class="mt-4 flex flex-wrap gap-2" id="fTurno"></div></fieldset>
+
+      <div class="mt-8 grid sm:grid-cols-2 gap-4">
+        <label class="block"><span class="font-extrabold">Seu nome</span>
+          <input id="fNome" type="text" autocomplete="given-name" maxlength="40" class="mt-2 w-full rounded-2xl border-black/15 bg-creme focus:border-noite-900 focus:ring-sol-400 min-h-[48px]" placeholder="Como podemos te chamar?"></label>
+        <label class="block"><span class="font-extrabold">Profissional de preferência</span>
+          <input id="fProf" type="text" maxlength="40" class="mt-2 w-full rounded-2xl border-black/15 bg-creme focus:border-noite-900 focus:ring-sol-400 min-h-[48px]" placeholder="Opcional"></label>
+      </div>
+    </div>
+
+    <aside class="lg:sticky lg:top-28 self-start rv">
+      <div class="resumo p-6 sm:p-8">
+        <p class="relative text-xs uppercase tracking-[.22em] font-bold text-sol-300">Resumo ao vivo</p>
+        <ul class="relative mt-5 space-y-3 text-[15px]" id="resumoLista"></ul>
+        <div id="alerta" class="relative hidden mt-5 rounded-2xl bg-sol-400 text-noite-900 px-4 py-3 text-sm font-semibold"></div>
+        <p class="relative mt-6 text-xs uppercase tracking-[.22em] font-bold text-white/50">Mensagem que vai no WhatsApp</p>
+        <div class="relative mt-3 balao-wa" id="previaMsg"></div>
+        <a id="btnWa" href="#" target="_blank" rel="noopener" class="relative btn btn-sol w-full mt-6 text-base">Enviar no WhatsApp</a>
+        <p id="avisoWa" class="relative mt-3 text-center text-xs text-white/60">Escolha pelo menos um serviço</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- Avaliações -->
+<section id="avaliacoes" class="bg-noite-900 text-white dark-sec">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-24 grid lg:grid-cols-[.8fr_1.2fr] gap-14 items-center">
+    <div class="rv">
+      <p class="font-bold uppercase tracking-[.22em] text-xs text-sol-300">Avaliações no Google</p>
+      <p class="mt-4 text-[110px] sm:text-[150px] font-extrabold leading-none tracking-tighter text-sol-400 tabular-nums" data-conta="4.8" data-dec="1">0</p>
+      <p class="text-sol-400 text-3xl tracking-widest" aria-label="5 estrelas">★★★★★</p>
+      <p class="mt-3 text-white/70 text-lg"><span data-conta="62">0</span> avaliações de clientes reais</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Marieta's%20Esmalteria%20Jo%C3%A3o%20Pinheiro%20Belo%20Horizonte" target="_blank" rel="noopener" class="btn btn-sol mt-8">Ler avaliações no Google</a>
+    </div>
+    <div class="rv">
+      <h3 class="font-extrabold text-2xl">O que mais aparece nas avaliações</h3>
+      <div class="mt-6 space-y-4" id="temas"></div>
+      <div class="mt-10 grid sm:grid-cols-2 gap-4">
+        <figure class="rounded-3xl bg-white/5 border border-white/10 p-6"><blockquote class="text-white/90 leading-relaxed">“A unha da Bia é tão perfeita que me fez querer voltar pro gel.”</blockquote><figcaption class="mt-4 text-sm text-white/55">Maria Clara · Google</figcaption></figure>
+        <figure class="rounded-3xl bg-white/5 border border-white/10 p-6"><blockquote class="text-white/90 leading-relaxed">“Cabelo, unha, podologia, massagem, sobrancelha! Resolve a vida!”</blockquote><figcaption class="mt-4 text-sm text-white/55">Vania · Google</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="max-w-3xl mx-auto px-4 sm:px-6 py-24">
+  <div class="rv text-center">
+    <p class="font-bold uppercase tracking-[.22em] text-xs text-ouro-600">Dúvidas</p>
+    <h2 class="mt-3 text-4xl sm:text-5xl font-light tracking-tight">Pergunta que <span class="font-extrabold">a gente responde</span></h2>
+  </div>
+  <div class="mt-12 space-y-5" id="faqLista"></div>
+</section>
+
+<!-- Como chegar -->
+<section id="contato" class="max-w-7xl mx-auto px-4 sm:px-6 pb-24">
+  <div class="grid lg:grid-cols-[.9fr_1.1fr] gap-5">
+    <div class="card rv !p-8">
+      <p class="font-bold uppercase tracking-[.22em] text-xs text-ouro-600">Como chegar</p>
+      <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight">Pertinho de você, no João Pinheiro</h2>
+      <dl class="mt-8 space-y-6">
+        <div class="flex gap-4"><dt class="ico shrink-0" aria-label="Endereço"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></dt>
+          <dd><strong class="block">Av. Ver. Cícero Ildefonso, 539</strong><span class="text-noite-700/70">João Pinheiro · Belo Horizonte, MG · 30530-000</span></dd></div>
+        <div class="flex gap-4"><dt class="ico shrink-0" aria-label="Horário"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt>
+          <dd><strong class="block">Terça a sexta · 8h às 18h</strong><span class="text-noite-700/70">Sábado · 8h às 16h &nbsp;|&nbsp; Domingo e segunda: fechado</span></dd></div>
+        <div class="flex gap-4"><dt class="ico shrink-0" aria-label="WhatsApp"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></dt>
+          <dd><a class="font-bold hover:text-ouro-600 inline-block py-1" href="https://wa.me/5531996354719?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">(31) 99635-4719</a><span class="block text-noite-700/70">WhatsApp e ligação</span></dd></div>
+        <div class="flex gap-4"><dt class="ico shrink-0" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></dt>
+          <dd><a class="font-bold hover:text-ouro-600 inline-block py-1" href="https://www.instagram.com/marietasesmalteria/" target="_blank" rel="noopener">@marietasesmalteria</a><span class="block text-noite-700/70">Trabalhos e promoções do mês</span></dd></div>
+      </dl>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=Marieta's%20Esmalteria%2C%20Av.%20Ver.%20C%C3%ADcero%20Ildefonso%2C%20539%2C%20Belo%20Horizonte" target="_blank" rel="noopener" class="btn btn-noite mt-9">Traçar rota
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="rv rounded-[24px] overflow-hidden min-h-[380px] border border-black/5 bg-white">
+      <iframe title="Mapa da Marieta's Esmalteria" src="https://www.google.com/maps?output=embed&q=Marieta's%20Esmalteria%2C%20Av.%20Ver.%20C%C3%ADcero%20Ildefonso%2C%20539%20-%20Jo%C3%A3o%20Pinheiro%2C%20Belo%20Horizonte" class="w-full h-full min-h-[380px]" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="border:0"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CTA final -->
+<section class="px-4 sm:px-6 pb-24">
+  <div class="rv max-w-7xl mx-auto rounded-[32px] bg-sol-400 px-6 sm:px-14 py-16 relative overflow-hidden">
+    <img src="img/logo.webp" alt="" class="hidden md:block absolute -right-10 -bottom-12 w-80 opacity-20 mix-blend-multiply rounded-full">
+    <h2 class="relative text-4xl sm:text-6xl font-light tracking-tight max-w-3xl">Bora marcar <span class="font-extrabold">o seu momento</span>?</h2>
+    <p class="relative mt-4 text-lg max-w-xl">Sábado costuma lotar rápido. Garante seu horário agora pelo WhatsApp.</p>
+    <div class="relative mt-8 flex flex-wrap gap-3">
+      <a href="#agendar" class="btn btn-noite text-base">Montar agendamento</a>
+      <a href="https://wa.me/5531996354719?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" class="btn bg-white text-base">Chamar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- Rodapé -->
+<footer class="bg-noite-950 text-white dark-sec overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-20 pb-10">
+    <div class="grid sm:grid-cols-3 gap-10 text-white/75">
+      <div><p class="text-white font-extrabold text-lg">Endereço</p><p class="mt-3">Av. Ver. Cícero Ildefonso, 539<br>João Pinheiro · Belo Horizonte</p></div>
+      <div><p class="text-white font-extrabold text-lg">Horário</p><p class="mt-3">Ter a sex · 8h às 18h<br>Sáb · 8h às 16h</p></div>
+      <div><p class="text-white font-extrabold text-lg">Fale com a gente</p><p class="mt-3"><a class="hover:text-sol-400 inline-block py-1" href="https://wa.me/5531996354719" target="_blank" rel="noopener">(31) 99635-4719</a><br><a class="hover:text-sol-400 inline-block py-1" href="https://www.instagram.com/marietasesmalteria/" target="_blank" rel="noopener">@marietasesmalteria</a></p></div>
+    </div>
+    <p class="gigante mt-16 select-none" aria-hidden="true">Marieta's</p>
+    <div class="mt-8 pt-6 border-t border-white/10 flex flex-wrap justify-between gap-3 text-sm text-white/50">
+      <p>© <span id="ano"></span> Marieta's Esmalteria</p>
+      <p>Site e anúncios por <a href="https://wa.me/5531983638538" target="_blank" rel="noopener" class="text-sol-400 font-semibold">Smart Mídias</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Barra mobile -->
+<div id="barraMob" class="flex gap-2">
+  <a href="#agendar" class="btn btn-noite flex-1 text-[15px]">Agendar</a>
+  <a href="https://wa.me/5531996354719?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" class="btn btn-sol flex-1 text-[15px]">WhatsApp</a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+<script>
+(()=>{
+const WA='5531996354719';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.getElementById('ano').textContent=new Date().getFullYear();
+
+// faixa
+document.getElementById('fechaFaixa').onclick=()=>document.getElementById('faixa').remove();
+// topo vidro
+const topo=document.getElementById('topo');
+addEventListener('scroll',()=>topo.classList.toggle('vidro',scrollY>20),{passive:true});
+
+// ticker
+const itens=['Unhas em gel','Alongamento','Nail art','Banho em gel','Loiros','Morena iluminada','Hidratação com ozônio','Design de sobrancelha','Brow lamination','Lash lifting','Limpeza de pele','Podologia','Depilação'];
+const t=itens.map(i=>`<span>${esc(i)}<i></i></span>`).join('');
+document.getElementById('ticker').innerHTML=t+t;
+
+// sanfona
+const fotos=[['nail-art','Nail art'],['loiro','Loiro iluminado'],['sobrancelha','Sobrancelha · antes e depois'],['unhas-holo','Gel com efeito holográfico'],['cobre','Hidratação e brilho'],['cilios','Lash lifting'],['morena','Corte e hidratação']];
+const san=document.getElementById('sanfona');
+san.innerHTML=fotos.map(([f,l],i)=>`<div class="p${i===0?' on':''}"><img src="img/${f}.webp" alt="${esc(l)} feito na Marieta's Esmalteria" loading="lazy"><div class="leg">${esc(l)}</div><button aria-label="Ver foto: ${esc(l)}" aria-pressed="${i===0}"></button></div>`).join('');
+const ps=[...san.querySelectorAll('.p')];
+const abre=p=>ps.forEach(x=>{const on=x===p;x.classList.toggle('on',on);x.querySelector('button').setAttribute('aria-pressed',on)});
+ps.forEach(p=>{p.addEventListener('mouseenter',()=>matchMedia('(hover:hover)').matches&&abre(p));p.querySelector('button').addEventListener('click',()=>abre(p))});
+
+// agendador
+const servs=['Unhas em gel','Alongamento','Esmaltação / pé e mão','Corte','Mechas / loiro','Hidratação','Sobrancelha','Brow lamination','Cílios','Limpeza de pele','Depilação','Podologia'];
+const dias=['Terça','Quarta','Quinta','Sexta','Sábado'];
+const turnos=['Manhã','Tarde'];
+const st={serv:new Set(),dia:null,turno:null};
+const mk=(id,arr,multi,key)=>{const el=document.getElementById(id);el.innerHTML=arr.map(v=>`<button type="button" class="chip" aria-pressed="false" data-v="${esc(v)}"><span class="d"></span>${esc(v)}</button>`).join('');
+  el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const v=b.dataset.v;
+    if(multi){st.serv.has(v)?st.serv.delete(v):st.serv.add(v);b.setAttribute('aria-pressed',st.serv.has(v))}
+    else{st[key]=st[key]===v?null:v;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===st[key]))}
+    atual()})};
+mk('fServ',servs,true);mk('fDia',dias,false,'dia');mk('fTurno',turnos,false,'turno');
+['fNome','fProf'].forEach(i=>document.getElementById(i).addEventListener('input',atual));
+function atual(){
+  const nome=document.getElementById('fNome').value.trim(),prof=document.getElementById('fProf').value.trim();
+  const s=[...st.serv];
+  const linhas=[['Serviços',s.length?s.join(', '):'—'],['Dia',st.dia||'—'],['Turno',st.turno||'—']];
+  if(prof)linhas.push(['Profissional',prof]);
+  document.getElementById('resumoLista').innerHTML=linhas.map(([k,v])=>`<li class="flex justify-between gap-4 border-b border-white/10 pb-3"><span class="text-white/55">${esc(k)}</span><strong class="text-right">${esc(v)}</strong></li>`).join('');
+  const al=document.getElementById('alerta');let aviso='';
+  if(st.dia==='Sábado')aviso='Sábado fecha às 16h e costuma lotar. Quanto antes mandar, melhor!';
+  else if(st.serv.has('Podologia'))aviso='Podologia tem agenda própria: a equipe confirma o melhor horário com você.';
+  al.classList.toggle('hidden',!aviso);al.textContent=aviso;
+  let m=`Olá! ${nome?`Sou a ${nome} e `:''}gostaria de agendar um horário 💛`;
+  if(s.length)m+=`\n\n✨ Serviço: ${s.join(', ')}`;
+  if(st.dia)m+=`\n📅 Dia: ${st.dia}`;
+  if(st.turno)m+=`\n🕐 Turno: ${st.turno}`;
+  if(prof)m+=`\n💅 Profissional: ${prof}`;
+  m+='\n\nVi pelo site!';
+  document.getElementById('previaMsg').textContent=m;
+  const b=document.getElementById('btnWa');const ok=s.length>0;
+  b.href=ok?`https://wa.me/${WA}?text=${encodeURIComponent(m)}`:'#agendar';
+  b.toggleAttribute('aria-disabled',!ok);b.style.opacity=ok?1:.55;
+  document.getElementById('avisoWa').textContent=ok?'Abre o WhatsApp do salão com tudo preenchido':'Escolha pelo menos um serviço';
+}
+document.getElementById('btnWa').addEventListener('click',e=>{if(!st.serv.size){e.preventDefault();document.getElementById('fServ').querySelector('button').focus()}});
+atual();
+
+// temas (dados reais do Google: menções)
+const temas=[['Unha em gel',10],['Manicure',4],['Podóloga',3],['Bem-estar',3],['Sobrancelha',2],['Equipe simpática',2]];
+const max=10;
+document.getElementById('temas').innerHTML=temas.map(([n,q])=>`<div><div class="flex justify-between text-[15px] mb-1.5"><span>${esc(n)}</span><span class="text-white/50">${q} menções</span></div><div class="barra"><i data-w="${Math.round(q/max*100)}"></i></div></div>`).join('');
+
+// faq chat
+const faq=[
+ ['Precisa agendar ou pode chegar?','O ideal é agendar pelo WhatsApp (31) 99635-4719 pra garantir seu horário, principalmente no sábado.'],
+ ['Qual o horário de funcionamento?','Terça a sexta das 8h às 18h e sábado das 8h às 16h. Domingo e segunda o salão fica fechado.'],
+ ['Vocês fazem unha em gel e alongamento?','Sim! Gel, banho em gel, alongamento, esmaltação e nail art. É o serviço que as clientes mais elogiam.'],
+ ['Tem serviço de cabelo também?','Tem: corte, mechas e loiros, morena iluminada e hidratação com ozônio.'],
+ ['Fazem sobrancelha e cílios?','Fazemos design de sobrancelha, brow lamination, lash lifting e volume de cílios.'],
+ ['Onde fica o salão?','Na Av. Ver. Cícero Ildefonso, 539, no João Pinheiro, em BH. Tem o botão de rota logo abaixo.']];
+const fl=document.getElementById('faqLista');
+fl.innerHTML=faq.map(([q],i)=>`<div class="rv"><button class="q" aria-expanded="false" aria-controls="r${i}">${esc(q)}</button><div id="r${i}" class="mt-3 hidden" aria-live="polite"></div></div>`).join('');
+fl.querySelectorAll('.q').forEach((b,i)=>b.addEventListener('click',()=>{
+  const r=document.getElementById('r'+i);const aberto=b.getAttribute('aria-expanded')==='true';
+  b.setAttribute('aria-expanded',!aberto);
+  if(aberto){r.classList.add('hidden');r.innerHTML='';return}
+  r.classList.remove('hidden');
+  const resp=`<div class="flex items-end gap-2"><img src="img/logo.webp" alt="" class="w-8 h-8 rounded-full shrink-0"><div class="a">${esc(faq[i][1])}</div></div>`;
+  if(reduz){r.innerHTML=resp;return}
+  r.innerHTML=`<div class="flex items-end gap-2"><img src="img/logo.webp" alt="" class="w-8 h-8 rounded-full shrink-0"><div class="a dots" aria-label="digitando"><span></span><span></span><span></span></div></div>`;
+  setTimeout(()=>{if(b.getAttribute('aria-expanded')==='true')r.innerHTML=resp},850);
+}));
+
+// contadores
+const conta=el=>{const alvo=parseFloat(el.dataset.conta),dec=+(el.dataset.dec||0);const fmt=v=>v.toFixed(dec).replace('.',',');
+  if(reduz){el.textContent=fmt(alvo);return}const t0=performance.now();const f=t=>{const p=Math.min((t-t0)/1400,1);el.textContent=fmt(alvo*(1-Math.pow(1-p,3)));p<1&&requestAnimationFrame(f)};requestAnimationFrame(f)};
+
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.classList.add('in');
+  el.querySelectorAll?.('[data-conta]').forEach(conta);if(el.dataset.conta)conta(el);
+  el.querySelectorAll?.('.barra>i').forEach(i=>i.style.width=i.dataset.w+'%');io.unobserve(el)}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+})();
+</script>
+</body>
+</html>
