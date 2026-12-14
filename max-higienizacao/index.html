@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Max Higienização de Estofados · Sofá, colchão, poltrona e banco de carro</title>
+<meta name="description" content="Limpeza e higienização de sofás, colchões, poltronas e estofados automotivos em BH e região. Orçamento rápido pelo WhatsApp.">
+<meta name="theme-color" content="#0b1450">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Max Higienização de Estofados · prévia do novo site">
+<meta property="og:description" content="Sofá, colchão, poltrona e banco de carro limpos de verdade. Orçamento rápido pelo WhatsApp.">
+<meta property="og:image" content="https://smartmidiasonline-coder.github.io/previas/max-higienizacao/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{fontFamily:{sans:['Outfit','system-ui','sans-serif']},colors:{
+  primary:{50:'#eef3ff',100:'#dfe8ff',200:'#bfd0ff',300:'#93adff',400:'#5f80fa',500:'#3557ee',600:'#2340d8',700:'#1b31b4',800:'#1a2b8f',900:'#1a2a70'},
+  noite:'#0b1450',agua:'#5ec8f0',espuma:'#e8f7fd'}}}}
+</script>
+<style>
+:root{--p:#2340d8;--n:#0b1450;--a:#5ec8f0;--bg:#f6f8fd;--r:24px}
+html{scroll-behavior:smooth}body{background:var(--bg);color:#141a33;-webkit-font-smoothing:antialiased}
+h1,h2,h3{letter-spacing:-.02em}
+:focus-visible{outline:3px solid var(--a);outline-offset:3px;border-radius:10px}
+.hd{transition:background .3s,box-shadow .3s,backdrop-filter .3s}
+.hd.on{background:rgba(255,255,255,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 6px 30px rgba(11,20,80,.08)}
+.arco{border-radius:999px 999px 28px 28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 60px -20px rgba(11,20,80,.45)}
+.arco img{width:100%;height:100%;object-fit:cover}
+.vidro{background:rgba(255,255,255,.75);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.8);box-shadow:0 14px 34px -12px rgba(11,20,80,.35)}
+.flutua{animation:fl 6s ease-in-out infinite}.flutua.d2{animation-delay:-3s}
+@keyframes fl{50%{transform:translateY(-10px)}}
+.bolha{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,rgba(94,200,240,.35) 60%,rgba(94,200,240,.1));pointer-events:none}
+.tk{display:flex;gap:3rem;width:max-content;animation:tk 32s linear infinite}
+@keyframes tk{to{transform:translateX(-50%)}}
+.bento-c{transition:transform .35s,border-color .35s,box-shadow .35s}
+.bento-c:hover{transform:translateY(-4px);border-color:var(--p);box-shadow:0 20px 40px -20px rgba(35,64,216,.45)}
+.bento-c:hover .ic{background:var(--p);color:#fff}
+.ic{transition:.3s}
+.sanf{display:flex;gap:12px;height:440px}
+.sanf figure{position:relative;flex:1;border-radius:var(--r);overflow:hidden;transition:flex .6s cubic-bezier(.2,.8,.2,1);cursor:pointer;margin:0}
+.sanf figure.on,.sanf figure:hover{flex:3.2}
+.sanf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sanf figcaption{position:absolute;left:14px;right:14px;bottom:14px;color:#fff;font-weight:500;font-size:15px;opacity:0;transform:translateY(8px);transition:.4s;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.sanf figure::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(11,20,80,.75))}
+.sanf figcaption{z-index:2}
+.sanf figure.on figcaption,.sanf figure:hover figcaption{opacity:1;transform:none}
+@media(max-width:767px){.sanf{flex-direction:column;height:auto}.sanf figure{flex:none;height:120px}.sanf figure.on{height:300px}.sanf figure:hover{flex:none}}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #d7def3;background:#fff;cursor:pointer;transition:.2s;font-size:15px}
+.chip input:checked+span{background:var(--p);border-color:var(--p);color:#fff}
+.chip input:focus-visible+span{outline:3px solid var(--a);outline-offset:2px}
+.barra{height:8px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden}
+.barra i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--a),#fff);border-radius:9px;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.q{background:var(--p);color:#fff;border-radius:22px 22px 6px 22px;padding:12px 18px;margin-left:auto;max-width:88%;text-align:left;min-height:44px;cursor:pointer;display:block;font-size:16px}
+.ans{background:#fff;border:1px solid #e2e8f7;border-radius:22px 22px 22px 6px;padding:12px 18px;max-width:88%;font-size:15.5px;color:#33405e}
+.dots{display:inline-flex;gap:5px;padding:16px 18px;background:#fff;border:1px solid #e2e8f7;border-radius:22px 22px 22px 6px}
+.dots i{width:7px;height:7px;border-radius:50%;background:#9aa7c9;animation:dt 1s infinite}.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes dt{50%{transform:translateY(-4px);opacity:.5}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.gig{font-size:clamp(48px,17.5vw,250px);line-height:.85;font-weight:700;letter-spacing:-.05em;background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(94,200,240,.15));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+.pv{background:#0f1530;color:#e3e8fb;font:14px/1.4 system-ui,sans-serif;text-align:center;padding:10px 44px 10px 14px;position:relative;z-index:60}.pv a{color:#8fdcf7;font-weight:700;white-space:nowrap}.pv button{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;color:#e3e8fb;font-size:22px;width:40px;height:40px;cursor:pointer}
+</style>
+</head>
+<body class="font-sans overflow-x-hidden pb-20 md:pb-0">
+<div class="pv">Prévia do novo site da Max Higienização de Estofados, feita pela <b>Smart Mídias</b>. Ainda não é o site oficial. <a href="https://wa.me/5531983638538?text=Oi%20Matheus!%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20Max%20Higieniza%C3%A7%C3%A3o%20de%20Estofados%20e%20quero%20saber%20mais.">Quero este site →</a><button type="button" aria-label="Fechar aviso" onclick="this.parentNode.hidden=true">×</button></div>
+
+<!-- TOPO -->
+<header id="hd" class="hd sticky top-0 z-50">
+ <nav class="max-w-6xl mx-auto px-5 h-[72px] flex items-center justify-between gap-4">
+  <a href="#inicio" class="flex items-center gap-2.5 min-h-[44px]"><img src="img/logo.png" alt="" width="40" height="40" class="w-10 h-10"><span class="font-semibold text-noite leading-tight">Max<span class="block text-[11px] font-normal tracking-[.18em] uppercase text-primary-600">Higienização</span></span></a>
+  <div class="hidden md:flex items-center gap-7 text-[15px] text-slate-600">
+   <a href="#servicos" class="hover:text-primary-600">Serviços</a><a href="#resultados" class="hover:text-primary-600">Antes e depois</a><a href="#orcamento" class="hover:text-primary-600">Orçamento</a><a href="#duvidas" class="hover:text-primary-600">Dúvidas</a><a href="#contato" class="hover:text-primary-600">Contato</a>
+  </div>
+  <a href="#orcamento" class="inline-flex items-center min-h-[44px] px-5 rounded-full bg-primary-600 text-white text-[15px] font-medium hover:bg-primary-700 transition">Fazer orçamento</a>
+ </nav>
+</header>
+
+<!-- HERO -->
+<section id="inicio" class="relative">
+ <span class="bolha w-40 h-40 -left-10 top-10 opacity-60"></span><span class="bolha w-16 h-16 right-[46%] top-24 opacity-70 hidden md:block"></span>
+ <div class="max-w-6xl mx-auto px-5 pt-8 pb-16 md:pt-16 md:pb-24 grid md:grid-cols-[1.1fr_.9fr] gap-12 items-center">
+  <div class="rv">
+   <span class="inline-flex items-center gap-2 rounded-full bg-white border border-primary-100 px-4 py-2 text-sm text-primary-700"><span class="w-2 h-2 rounded-full bg-agua"></span>Higienização de estofados · BH e região</span>
+   <h1 class="mt-6 text-[40px] leading-[1.05] md:text-6xl font-light text-noite">Seu sofá limpo <span class="font-semibold text-primary-600">de verdade</span>, sem sair de casa.</h1>
+   <p class="mt-5 text-lg text-slate-600 max-w-xl font-light">Limpeza e higienização de sofás, colchões, poltronas e bancos de carro. Tira sujeira, manchas, odores e ácaros e deixa o tecido com cara de novo.</p>
+   <div class="mt-8 flex flex-wrap gap-3">
+    <a href="#orcamento" class="inline-flex items-center min-h-[52px] px-7 rounded-full bg-primary-600 text-white font-medium hover:bg-primary-700 transition shadow-lg shadow-primary-600/30">Montar meu orçamento</a>
+    <a href="https://wa.me/5531984131566?text=Oi!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20higieniza%C3%A7%C3%A3o." target="_blank" rel="noopener" class="inline-flex items-center gap-2 min-h-[52px] px-6 rounded-full bg-white border border-slate-200 text-noite font-medium hover:border-primary-400 transition"><svg width="20" height="20" viewBox="0 0 24 24" fill="#22c55e" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg>Chamar no WhatsApp</a>
+   </div>
+   <div class="mt-8 flex items-center gap-3 text-slate-600">
+    <span class="text-3xl font-semibold text-noite"><span data-conta="5.0">0,0</span></span>
+    <span><span class="text-amber-400 tracking-widest" aria-hidden="true">★★★★★</span><span class="block text-sm">Nota no Google</span></span>
+   </div>
+  </div>
+  <div class="relative rv max-w-[420px] w-full mx-auto">
+   <div class="arco"><img src="img/chaise-rosa.webp" alt="Chaise de veludo rosé recém-higienizado pela Max" width="391" height="440"></div>
+   <div class="vidro flutua absolute -left-4 md:-left-10 top-10 rounded-2xl px-4 py-3"><b class="block text-noite text-lg">Antes &amp; depois</b><span class="text-sm text-slate-600">resultado real de cliente</span></div>
+   <div class="vidro flutua d2 absolute -right-3 md:-right-8 bottom-12 rounded-2xl px-4 py-3 flex items-center gap-3"><img src="img/logo.png" alt="" width="36" height="36" class="w-9 h-9"><span><b class="block text-noite text-lg leading-tight">+240</b><span class="text-sm text-slate-600">seguidores no Insta</span></span></div>
+   <span class="bolha w-12 h-12 -right-2 top-4"></span><span class="bolha w-6 h-6 right-10 top-0"></span>
+  </div>
+ </div>
+</section>
+
+<!-- TICKER -->
+<div class="bg-noite text-white/85 py-4 overflow-hidden" aria-hidden="true">
+ <div class="tk text-lg font-light">
+  <span>Sofás</span><span class="text-agua">✦</span><span>Colchões</span><span class="text-agua">✦</span><span>Poltronas</span><span class="text-agua">✦</span><span>Bancos de carro</span><span class="text-agua">✦</span><span>Manchas</span><span class="text-agua">✦</span><span>Odores</span><span class="text-agua">✦</span><span>Ácaros</span><span class="text-agua">✦</span>
+  <span>Sofás</span><span class="text-agua">✦</span><span>Colchões</span><span class="text-agua">✦</span><span>Poltronas</span><span class="text-agua">✦</span><span>Bancos de carro</span><span class="text-agua">✦</span><span>Manchas</span><span class="text-agua">✦</span><span>Odores</span><span class="text-agua">✦</span><span>Ácaros</span><span class="text-agua">✦</span>
+ </div>
+</div>
+
+<!-- SERVIÇOS -->
+<section id="servicos" class="max-w-6xl mx-auto px-5 py-20 md:py-28">
+ <div class="rv max-w-2xl"><span class="text-sm uppercase tracking-[.2em] text-primary-600">O que a gente limpa</span><h2 class="mt-3 text-4xl md:text-5xl font-light text-noite">Tudo que é estofado, <span class="font-semibold">a gente renova.</span></h2></div>
+ <div class="mt-12 grid md:grid-cols-3 gap-4">
+  <article class="rv bento-c md:row-span-2 rounded-[24px] bg-noite text-white p-8 flex flex-col justify-between border border-transparent min-h-[320px] relative overflow-hidden">
+   <span class="bolha w-48 h-48 -right-16 -bottom-16 opacity-25"></span>
+   <div><span class="inline-block rounded-full bg-agua text-noite text-xs font-semibold px-3 py-1">Mais procurado</span>
+   <div class="ic mt-6 w-14 h-14 rounded-2xl bg-white/10 grid place-items-center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 11V8a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v3"/><path d="M2 13a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4Z"/><path d="M5 19v1.5M19 19v1.5"/></svg></div>
+   <h3 class="mt-5 text-3xl font-medium">Sofás</h3>
+   <p class="mt-3 text-white/75 font-light text-lg">Retrátil, chaise, de canto ou de 2 e 3 lugares. Tira a sujeira do dia a dia, manchas, cheiro de suor e de pet e os ácaros que ficam no tecido.</p></div>
+   <a href="#orcamento" class="mt-8 inline-flex items-center min-h-[44px] text-agua font-medium">Orçar meu sofá →</a>
+  </article>
+  <article class="rv bento-c rounded-[24px] bg-white border border-slate-200 p-7">
+   <div class="ic w-12 h-12 rounded-2xl bg-primary-50 text-primary-600 grid place-items-center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="8" width="20" height="9" rx="2"/><path d="M6 8V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2M4 17v2M20 17v2"/></svg></div>
+   <h3 class="mt-4 text-2xl font-medium text-noite">Colchões</h3><p class="mt-2 text-slate-600 font-light">Solteiro, casal, queen ou king. Mais higiene e sono mais tranquilo pra quem tem alergia.</p>
+  </article>
+  <article class="rv bento-c rounded-[24px] bg-white border border-slate-200 p-7">
+   <div class="ic w-12 h-12 rounded-2xl bg-primary-50 text-primary-600 grid place-items-center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 12V6a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v6"/><path d="M4 12h16v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-4ZM7 18v3M17 18v3"/></svg></div>
+   <h3 class="mt-4 text-2xl font-medium text-noite">Poltronas e cadeiras</h3><p class="mt-2 text-slate-600 font-light">Poltrona de leitura, cadeira de jantar, puff. A peça que todo mundo usa e ninguém lembra de limpar.</p>
+  </article>
+  <article class="rv bento-c md:col-span-2 rounded-[24px] bg-white border border-slate-200 p-7 flex flex-col md:flex-row md:items-center gap-5">
+   <div class="ic shrink-0 w-12 h-12 rounded-2xl bg-primary-50 text-primary-600 grid place-items-center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 17h14M3 13l2-5a3 3 0 0 1 2.8-2h8.4A3 3 0 0 1 19 8l2 5v4a1 1 0 0 1-1 1h-1M3 13v4a1 1 0 0 0 1 1h1"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></div>
+   <div><h3 class="text-2xl font-medium text-noite">Estofados automotivos</h3><p class="mt-1 text-slate-600 font-light">Bancos, carpete e teto do carro. Tira o cheiro de comida, de cachorro e aquela mancha de café que ficou.</p></div>
+  </article>
+ </div>
+</section>
+
+<!-- GALERIA -->
+<section id="resultados" class="max-w-6xl mx-auto px-5 pb-20 md:pb-28">
+ <div class="rv flex flex-wrap items-end justify-between gap-4"><div><span class="text-sm uppercase tracking-[.2em] text-primary-600">Resultados</span><h2 class="mt-3 text-4xl md:text-5xl font-light text-noite">Antes e depois <span class="font-semibold">de verdade.</span></h2></div><a href="https://www.instagram.com/maxhigienizacaoestofados/" target="_blank" rel="noopener" class="inline-flex items-center min-h-[44px] text-primary-600 font-medium">Ver mais no Instagram →</a></div>
+ <div class="sanf mt-10 rv" id="sanf">
+  <figure class="on" tabindex="0"><img src="img/antes-depois.webp" alt="Sofá azul antes e depois da higienização" loading="lazy"><figcaption>Sofá suede azul: antes × depois</figcaption></figure>
+  <figure tabindex="0"><img src="img/chaise-rosa.webp" alt="Chaise rosé higienizado" loading="lazy"><figcaption>Chaise em veludo rosé</figcaption></figure>
+  <figure tabindex="0"><img src="img/chaises-marrom.webp" alt="Par de chaises marrons higienizados" loading="lazy"><figcaption>Par de chaises em suede marrom</figcaption></figure>
+  <figure tabindex="0"><img src="img/sofa-verde.webp" alt="Sofá verde durante a higienização" loading="lazy"><figcaption>Sofá verde antes das festas de fim de ano</figcaption></figure>
+ </div>
+</section>
+
+<!-- ORÇAMENTO INTELIGENTE -->
+<section id="orcamento" class="bg-gradient-to-b from-espuma to-[#f6f8fd] py-20 md:py-28">
+ <div class="max-w-6xl mx-auto px-5 grid lg:grid-cols-[1.15fr_.85fr] gap-10 items-start">
+  <div class="rv">
+   <span class="text-sm uppercase tracking-[.2em] text-primary-600">Orçamento em 1 minuto</span>
+   <h2 class="mt-3 text-4xl md:text-5xl font-light text-noite">Monte seu pedido e <span class="font-semibold">mande no WhatsApp.</span></h2>
+   <p class="mt-4 text-slate-600 font-light text-lg">Escolhe o que precisa limpar, a gente já recebe tudo organizado e responde com o valor.</p>
+   <form id="orc" class="mt-8 bg-white rounded-[24px] border border-slate-200 p-6 md:p-8 space-y-7" onsubmit="return false">
+    <fieldset><legend class="font-medium text-noite mb-3">1. O que vamos limpar? <span class="text-slate-400 font-light">(pode marcar mais de um)</span></legend>
+     <div class="flex flex-wrap gap-2" id="itens">
+      <label class="chip"><input type="checkbox" name="item" value="Sofá"><span>Sofá</span></label>
+      <label class="chip"><input type="checkbox" name="item" value="Colchão"><span>Colchão</span></label>
+      <label class="chip"><input type="checkbox" name="item" value="Poltrona"><span>Poltrona</span></label>
+      <label class="chip"><input type="checkbox" name="item" value="Cadeiras"><span>Cadeiras</span></label>
+      <label class="chip"><input type="checkbox" name="item" value="Banco de carro"><span>Banco de carro</span></label>
+     </div></fieldset>
+    <div id="det" class="grid sm:grid-cols-2 gap-4"></div>
+    <fieldset><legend class="font-medium text-noite mb-3">2. Qual o problema principal?</legend>
+     <div class="flex flex-wrap gap-2">
+      <label class="chip"><input type="checkbox" name="prob" value="manchas"><span>Manchas</span></label>
+      <label class="chip"><input type="checkbox" name="prob" value="mau cheiro"><span>Mau cheiro</span></label>
+      <label class="chip"><input type="checkbox" name="prob" value="xixi ou pelo de pet"><span>Pet</span></label>
+      <label class="chip"><input type="checkbox" name="prob" value="alergia/ácaros"><span>Alergia / ácaros</span></label>
+      <label class="chip"><input type="checkbox" name="prob" value="só limpeza de rotina"><span>Limpeza de rotina</span></label>
+     </div></fieldset>
+    <div class="grid sm:grid-cols-2 gap-4">
+     <div><label for="bairro" class="block font-medium text-noite mb-2">3. Bairro / cidade</label><input id="bairro" maxlength="60" placeholder="Ex.: Buritis, BH" class="w-full min-h-[48px] rounded-xl border-slate-200 bg-slate-50 focus:ring-primary-500 focus:border-primary-500"></div>
+     <div><label for="turno" class="block font-medium text-noite mb-2">4. Melhor período</label><select id="turno" class="w-full min-h-[48px] rounded-xl border-slate-200 bg-slate-50 focus:ring-primary-500 focus:border-primary-500"><option value="">Tanto faz</option><option>Manhã</option><option>Tarde</option><option>Sábado</option></select></div>
+    </div>
+    <div><label for="nome" class="block font-medium text-noite mb-2">Seu nome</label><input id="nome" maxlength="40" placeholder="Como podemos te chamar?" class="w-full min-h-[48px] rounded-xl border-slate-200 bg-slate-50 focus:ring-primary-500 focus:border-primary-500"></div>
+   </form>
+  </div>
+  <aside class="rv lg:sticky lg:top-24">
+   <div class="rounded-[24px] bg-noite text-white p-7 shadow-2xl shadow-noite/30">
+    <div class="flex items-center gap-3"><img src="img/logo.png" alt="" width="44" height="44" class="w-11 h-11"><div><b class="block">Max Higienização</b><span class="text-sm text-white/60">resumo do seu pedido</span></div></div>
+    <div id="res" class="mt-6 rounded-2xl bg-white/5 border border-white/10 p-5 text-[15px] leading-relaxed min-h-[150px] text-white/85 whitespace-pre-line">Marque o que precisa limpar ao lado 👈</div>
+    <p id="alerta" class="mt-4 hidden rounded-xl bg-agua/15 border border-agua/30 text-agua text-sm p-3"></p>
+    <p class="mt-4 text-sm text-white/60">💡 Dica: depois de enviar, manda 1 ou 2 fotos da peça. O orçamento sai mais rápido e certeiro.</p>
+    <button id="enviar" type="button" class="mt-6 w-full min-h-[54px] rounded-full bg-[#22c55e] hover:bg-[#16a34a] text-white font-semibold text-lg transition disabled:opacity-40 disabled:cursor-not-allowed" disabled>Enviar no WhatsApp</button>
+   </div>
+  </aside>
+ </div>
+</section>
+
+<!-- AVALIAÇÕES -->
+<section class="bg-noite text-white py-20 md:py-24 relative overflow-hidden">
+ <span class="bolha w-72 h-72 -left-24 -top-24 opacity-10"></span>
+ <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-12 items-center">
+  <div class="rv">
+   <span class="text-sm uppercase tracking-[.2em] text-agua">Avaliações no Google</span>
+   <div class="mt-4 flex items-end gap-4"><span class="text-[110px] leading-none font-semibold" data-conta="5.0">0,0</span><span class="pb-4"><span class="text-amber-400 text-2xl tracking-widest" aria-hidden="true">★★★★★</span><span class="block text-white/60">nota máxima</span></span></div>
+   <p class="mt-4 text-white/70 font-light text-lg max-w-md">Quem contratou, aprovou. Já usou a Max? Deixa sua avaliação no Google e ajuda outras famílias a escolher.</p>
+   <a href="https://share.google/77FB2TdratMbL2FH3" target="_blank" rel="noopener" class="mt-7 inline-flex items-center min-h-[48px] px-6 rounded-full bg-white text-noite font-medium hover:bg-espuma transition">Ler avaliações no Google</a>
+  </div>
+  <div class="rv space-y-5">
+   <p class="text-white/60 text-sm">Por que higienizar:</p>
+   <div><div class="flex justify-between mb-2"><span>Remove sujeira acumulada e manchas</span></div><div class="barra"><i data-w="100%"></i></div></div>
+   <div><div class="flex justify-between mb-2"><span>Tira odores de suor, comida e pet</span></div><div class="barra"><i data-w="88%"></i></div></div>
+   <div><div class="flex justify-between mb-2"><span>Reduz ácaros e alérgenos do tecido</span></div><div class="barra"><i data-w="76%"></i></div></div>
+   <div><div class="flex justify-between mb-2"><span>Aumenta a vida útil do estofado</span></div><div class="barra"><i data-w="64%"></i></div></div>
+  </div>
+ </div>
+</section>
+
+<!-- FAQ CHAT -->
+<section id="duvidas" class="max-w-3xl mx-auto px-5 py-20 md:py-28">
+ <div class="rv text-center"><span class="text-sm uppercase tracking-[.2em] text-primary-600">Dúvidas</span><h2 class="mt-3 text-4xl md:text-5xl font-light text-noite">Pergunta que <span class="font-semibold">a gente responde.</span></h2></div>
+ <div class="mt-12 space-y-4" id="faq"></div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="max-w-6xl mx-auto px-5 pb-20 md:pb-28">
+ <div class="grid md:grid-cols-[.9fr_1.1fr] gap-4">
+  <div class="rv rounded-[24px] bg-white border border-slate-200 p-8">
+   <span class="text-sm uppercase tracking-[.2em] text-primary-600">Atendimento</span>
+   <h2 class="mt-3 text-3xl font-light text-noite">A gente vai <span class="font-semibold">até você.</span></h2>
+   <ul class="mt-6 space-y-5 text-slate-700">
+    <li class="flex gap-3"><span class="text-primary-600" aria-hidden="true">📍</span><span>Atendimento no seu endereço<br><span class="text-slate-500">Belo Horizonte e região</span></span></li>
+    <li class="flex gap-3"><span class="text-primary-600" aria-hidden="true">🕗</span><span>Segunda a sábado, 8h às 17h<br><span class="text-slate-500">Domingo fechado</span></span></li>
+    <li class="flex gap-3"><span class="text-primary-600" aria-hidden="true">💬</span><a class="hover:text-primary-600" href="https://wa.me/5531984131566" target="_blank" rel="noopener">(31) 98413-1566</a></li>
+    <li class="flex gap-3"><span class="text-primary-600" aria-hidden="true">📸</span><a class="hover:text-primary-600" href="https://www.instagram.com/maxhigienizacaoestofados/" target="_blank" rel="noopener">@maxhigienizacaoestofados</a></li>
+   </ul>
+   <a href="https://www.google.com/maps/search/?api=1&query=Max+Higieniza%C3%A7%C3%A3o+Estofados" target="_blank" rel="noopener" class="mt-8 inline-flex items-center min-h-[48px] px-6 rounded-full border border-slate-200 text-noite font-medium hover:border-primary-400">Ver no Google Maps</a>
+  </div>
+  <div class="rv rounded-[24px] overflow-hidden border border-slate-200 min-h-[340px] bg-slate-100">
+   <iframe title="Mapa da região de atendimento" src="https://www.google.com/maps?output=embed&q=Max+Higieniza%C3%A7%C3%A3o+Estofados+Belo+Horizonte" class="w-full h-full min-h-[340px] border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+ </div>
+</section>
+
+<!-- CTA -->
+<section class="max-w-6xl mx-auto px-5 pb-20">
+ <div class="rv relative overflow-hidden rounded-[32px] bg-gradient-to-br from-primary-600 to-primary-800 text-white p-10 md:p-16 text-center">
+  <span class="bolha w-56 h-56 -right-16 -top-16 opacity-30"></span><span class="bolha w-20 h-20 left-10 bottom-6 opacity-40"></span>
+  <h2 class="relative text-4xl md:text-5xl font-light">Fim de ano chegando. <span class="font-semibold">Sofá pronto pras visitas?</span></h2>
+  <p class="relative mt-4 text-white/80 text-lg font-light max-w-xl mx-auto">Manda uma foto no WhatsApp e recebe o orçamento sem compromisso.</p>
+  <div class="relative mt-8 flex flex-wrap justify-center gap-3">
+   <a href="https://wa.me/5531984131566?text=Oi!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="inline-flex items-center min-h-[54px] px-8 rounded-full bg-white text-primary-700 font-semibold hover:bg-espuma transition">Pedir orçamento no WhatsApp</a>
+   <a href="#orcamento" class="inline-flex items-center min-h-[54px] px-8 rounded-full border border-white/40 text-white font-medium hover:bg-white/10 transition">Montar pedido</a>
+  </div>
+ </div>
+</section>
+
+<!-- RODAPÉ -->
+<footer class="bg-noite text-white/70 pt-16 pb-8 overflow-hidden">
+ <div class="max-w-6xl mx-auto px-5">
+  <div class="grid sm:grid-cols-3 gap-8 text-[15px]">
+   <div><b class="text-white block mb-2">Max Higienização de Estofados</b>Sofás, colchões, poltronas e estofados automotivos.</div>
+   <div><b class="text-white block mb-2">Horário</b>Seg a sáb · 8h às 17h<br>BH e região</div>
+   <div><b class="text-white block mb-2">Contato</b><a href="https://wa.me/5531984131566" class="hover:text-agua">(31) 98413-1566</a><br><a href="https://www.instagram.com/maxhigienizacaoestofados/" class="hover:text-agua">@maxhigienizacaoestofados</a></div>
+  </div>
+  <div class="gig mt-14 text-center select-none" aria-hidden="true">max.</div>
+  <div class="mt-8 pt-6 border-t border-white/10 flex flex-wrap justify-between gap-3 text-sm text-white/50"><span>© 2026 Max Higienização de Estofados</span><span>Site e anúncios por <a href="https://smartmidiasonline-coder.github.io/previas/smart-midias/" class="text-white/80 hover:text-agua">Smart Mídias</a></span></div>
+ </div>
+</footer>
+
+<!-- BARRA CELULAR -->
+<div class="md:hidden fixed bottom-0 inset-x-0 z-50 p-3 bg-white/85 backdrop-blur border-t border-slate-200 flex gap-2">
+ <a href="#orcamento" class="flex-1 inline-flex items-center justify-center min-h-[50px] rounded-full bg-primary-600 text-white font-medium">Orçamento</a>
+ <a href="https://wa.me/5531984131566?text=Oi!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="flex-1 inline-flex items-center justify-center min-h-[50px] rounded-full bg-[#22c55e] text-white font-medium">WhatsApp</a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+<script>
+(function(){
+var WA='5531984131566';
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// topo
+var hd=document.getElementById('hd');addEventListener('scroll',function(){hd.classList.toggle('on',scrollY>20)},{passive:true});
+// reveal + contadores + barras
+function conta(el){var alvo=parseFloat(el.dataset.conta),t0=null;if(reduz){el.textContent=alvo.toFixed(1).replace('.',',');return}
+ function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1200,1);el.textContent=(alvo*(1-Math.pow(1-p,3))).toFixed(1).replace('.',',');if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target;el.classList.add('in');
+ el.querySelectorAll('[data-conta]').forEach(conta);el.querySelectorAll('.barra i').forEach(function(b){b.style.width=b.dataset.w});io.unobserve(el)})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+// sanfona
+var figs=document.querySelectorAll('#sanf figure');figs.forEach(function(f){function at(){figs.forEach(function(x){x.classList.remove('on')});f.classList.add('on')}
+ f.addEventListener('click',at);f.addEventListener('focus',at);f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();at()}})});
+// orçamento
+var opc={'Sofá':['Tamanho do sofá',['2 lugares','3 lugares','Retrátil','De canto','Com chaise']],'Colchão':['Tamanho do colchão',['Solteiro','Casal','Queen','King']],'Poltrona':['Quantas poltronas?',['1','2','3 ou mais']],'Cadeiras':['Quantas cadeiras?',['Até 4','6','8 ou mais']],'Banco de carro':['Tipo de veículo',['Carro de passeio','SUV / caminhonete','Só bancos dianteiros']]};
+var form=document.getElementById('orc'),det=document.getElementById('det'),res=document.getElementById('res'),btn=document.getElementById('enviar'),al=document.getElementById('alerta');
+var sel=function(n){return Array.prototype.map.call(form.querySelectorAll('input[name='+n+']:checked'),function(i){return i.value})};
+function monta(){var it=sel('item'),ant={};det.querySelectorAll('select').forEach(function(s){ant[s.dataset.k]=s.value});det.innerHTML='';
+ it.forEach(function(k,i){var o=opc[k],id='d'+i,h='<div><label for="'+id+'" class="block text-sm font-medium text-noite mb-2">'+esc(o[0])+'</label><select id="'+id+'" data-k="'+esc(k)+'" class="w-full min-h-[48px] rounded-xl border-slate-200 bg-slate-50 focus:ring-primary-500 focus:border-primary-500">';
+  o[1].forEach(function(v){h+='<option'+(ant[k]===v?' selected':'')+'>'+esc(v)+'</option>'});det.insertAdjacentHTML('beforeend',h+'</select></div>')});atual()}
+function texto(){var it=sel('item');if(!it.length)return'';var l=['Olá, Max! Vim pelo site e quero um orçamento:',''];
+ det.querySelectorAll('select').forEach(function(s){l.push('• '+s.dataset.k+': '+s.value)});
+ var p=sel('prob');if(p.length)l.push('','Problema: '+p.join(', '));
+ var b=document.getElementById('bairro').value.trim(),t=document.getElementById('turno').value,n=document.getElementById('nome').value.trim();
+ if(b)l.push('Bairro: '+b);if(t)l.push('Melhor período: '+t);if(n)l.push('','Meu nome é '+n+'.');l.push('','Já vou mandar as fotos 📸');return l.join('\n')}
+function atual(){var tx=texto();btn.disabled=!tx;res.innerHTML=tx?esc(tx):'Marque o que precisa limpar ao lado 👈';
+ var p=sel('prob'),m='';if(p.indexOf('xixi ou pelo de pet')>-1)m='🐾 Xixi de pet: quanto antes higienizar, melhor. O cheiro penetra na espuma com o tempo.';
+ else if(document.getElementById('turno').value==='Sábado')m='📅 Sábado costuma ser o dia mais disputado da agenda. Vale garantir o horário cedo.';
+ else if(new Date().getMonth()===11)m='🎄 Dezembro a agenda enche por causa das festas. Garanta sua data com antecedência.';
+ al.textContent=m;al.classList.toggle('hidden',!m||!tx)}
+form.addEventListener('change',function(e){if(e.target.name==='item')monta();else atual()});form.addEventListener('input',atual);
+btn.addEventListener('click',function(){var tx=texto();if(tx)window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(tx),'_blank','noopener')});
+// faq chat
+var faq=[['Quanto custa a higienização?','Depende da peça, do tamanho e do estado do tecido. Manda uma foto no WhatsApp que a gente te passa o valor certinho, sem compromisso.'],
+ ['Vocês vão até a minha casa?','Sim! O atendimento é no seu endereço, em BH e região. É só combinar o melhor dia pelo WhatsApp.'],
+ ['Quanto tempo demora pra secar?','Varia conforme o tecido e a ventilação do ambiente. No dia a gente te orienta pra deixar o estofado secando do jeito certo.'],
+ ['Toda mancha sai?','A maioria sai. Algumas manchas muito antigas ou de tinta podem só clarear. Pela foto a gente já te dá uma ideia do resultado.'],
+ ['Limpam banco de carro também?','Limpamos sim: bancos, carpete e outras partes estofadas do veículo.']];
+var box=document.getElementById('faq');faq.forEach(function(q,i){var w=document.createElement('div');w.className='rv space-y-3';
+ w.innerHTML='<button type="button" class="q" aria-expanded="false" aria-controls="r'+i+'">'+esc(q[0])+'</button><div id="r'+i+'" aria-live="polite"></div>';box.appendChild(w);io.observe(w);
+ var b=w.querySelector('button'),r=w.querySelector('#r'+i);b.addEventListener('click',function(){if(b.getAttribute('aria-expanded')==='true'){b.setAttribute('aria-expanded','false');r.innerHTML='';return}
+  b.setAttribute('aria-expanded','true');r.innerHTML='<div class="dots" aria-label="digitando"><i></i><i></i><i></i></div>';
+  setTimeout(function(){r.innerHTML='<div class="flex gap-2 items-end"><img src="img/logo.png" alt="" width="32" height="32" class="w-8 h-8 shrink-0"><p class="ans">'+esc(q[1])+'</p></div>'},reduz?0:900)})});
+})();
+</script>
+</body>
+</html>
