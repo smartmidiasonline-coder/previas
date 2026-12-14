@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flávio Martins · Corretor de Imóveis em BH</title>
+<meta name="description" content="Apartamentos, coberturas e casas de médio e alto padrão na região Oeste de BH. Filtre os imóveis disponíveis e fale direto com o Flávio no WhatsApp.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Flávio Martins · prévia do novo site">
+<meta property="og:description" content="Imóveis de médio e alto padrão em BH, com filtro e contato direto no WhatsApp.">
+<meta property="og:image" content="https://smartmidiasonline-coder.github.io/previas/flavio-martins-imoveis/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/marca.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={corePlugins:{preflight:false},theme:{extend:{colors:{
+  noite:{DEFAULT:'#141B2D',900:'#0D1220',700:'#232C44'},
+  ouro:{DEFAULT:'#B8955A',300:'#D9C29A',100:'#F2EADB'},
+  creme:{DEFAULT:'#F5F4EF',200:'#ECE9E0'}
+}}}};
+</script>
+<link href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" rel="stylesheet">
+<style>
+:root{--noite:#141B2D;--noite9:#0D1220;--ouro:#B8955A;--ouro3:#D9C29A;--ouro1:#F2EADB;--creme:#F5F4EF;--creme2:#ECE9E0;--txt:#2A3042;--mut:#6B7083;--r:24px;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Montserrat',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--creme);color:var(--txt);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--noite);line-height:1.08;margin:0;letter-spacing:-.01em}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+section{padding:96px 0}
+.tag{display:inline-flex;align-items:center;gap:10px;font-size:11.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--ouro)}
+.tag::before{content:"";width:28px;height:1px;background:var(--ouro)}
+.h2{font-size:clamp(34px,5vw,54px);margin:14px 0 14px}
+.h2 em{font-style:italic;color:var(--ouro)}
+.lead{color:var(--mut);max-width:600px;margin:0}
+:focus-visible{outline:2px solid var(--ouro);outline-offset:3px;border-radius:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font:600 13px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:.25s}
+.btn-p{background:var(--noite);color:#fff}.btn-p:hover{background:var(--ouro)}
+.btn-o{border-color:rgba(20,27,45,.25);color:var(--noite);background:transparent}.btn-o:hover{border-color:var(--ouro);color:var(--ouro)}
+.btn-g{background:var(--ouro);color:#fff}.btn-g:hover{background:#a5834a}
+.btn svg{width:18px;height:18px}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:40;transition:.3s;border-bottom:1px solid transparent}
+.topo.sol{background:rgba(245,244,239,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:rgba(20,27,45,.08)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+.marca img{height:40px;width:auto}
+.marca b{font:600 14px/1.1 var(--sans);letter-spacing:.14em;color:var(--noite);text-transform:uppercase}
+.marca small{display:block;font-size:9.5px;letter-spacing:.22em;color:var(--mut);font-weight:500;margin-top:3px}
+.menu{display:flex;gap:30px}
+.menu a{font-size:13px;font-weight:500;text-decoration:none;color:var(--txt);letter-spacing:.04em}
+.menu a:hover{color:var(--ouro)}
+.topo .btn{min-height:44px;padding:0 20px}
+@media(max-width:900px){.menu{display:none}}
+@media(max-width:520px){.topo .btn{display:none}.marca small{display:none}}
+
+/* hero */
+.hero{padding:56px 0 90px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(44px,7vw,82px);margin:20px 0 22px}
+.hero h1 em{font-style:italic;color:var(--ouro)}
+.hero p{font-size:17px;color:var(--mut);max-width:520px;margin:0 0 32px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.mini{display:flex;gap:34px;margin-top:40px;flex-wrap:wrap}
+.mini div{border-left:1px solid var(--ouro3);padding-left:16px}
+.mini b{display:block;font:500 40px/1 var(--serif);color:var(--noite)}
+.mini span{font-size:12px;color:var(--mut);letter-spacing:.06em}
+.arco{position:relative;justify-self:end;width:min(470px,100%)}
+.arco .foto{aspect-ratio:4/5;border-radius:999px 999px var(--r) var(--r);overflow:hidden;box-shadow:0 40px 80px -30px rgba(20,27,45,.45)}
+.arco .foto img{width:100%;height:100%;object-fit:cover}
+.arco::before{content:"";position:absolute;inset:-14px -14px 26px 26px;border:1px solid var(--ouro3);border-radius:999px 999px var(--r) var(--r);z-index:-1}
+.selo{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 18px;border-radius:18px;background:rgba(255,255,255,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.8);box-shadow:0 16px 40px -18px rgba(20,27,45,.4);font-size:12.5px;line-height:1.3;animation:flut 6s ease-in-out infinite}
+.selo b{display:block;font-size:14px;color:var(--noite)}
+.selo i{width:38px;height:38px;border-radius:50%;background:var(--noite);display:grid;place-items:center;flex:none}
+.selo i svg{width:18px;height:18px;stroke:var(--ouro3)}
+.s1{left:-34px;top:22%}.s2{right:-20px;bottom:14%;animation-delay:-3s}
+@keyframes flut{50%{transform:translateY(-10px)}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.arco{justify-self:center;margin-top:10px}.s1{left:-6px}.s2{right:-6px}}
+
+/* ticker */
+.ticker{background:var(--noite);color:var(--creme);overflow:hidden;padding:18px 0}
+.ticker .trilho{display:flex;gap:46px;width:max-content;animation:corre 38s linear infinite}
+.ticker span{font:500 22px/1 var(--serif);font-style:italic;white-space:nowrap;display:flex;align-items:center;gap:46px}
+.ticker span::after{content:"✦";font-style:normal;font-size:12px;color:var(--ouro)}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* imóveis */
+.cab{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.filtros{background:#fff;border-radius:var(--r);padding:22px;box-shadow:0 20px 50px -35px rgba(20,27,45,.35);display:grid;grid-template-columns:repeat(5,1fr);gap:14px;align-items:end}
+.filtros label{display:block;font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:7px}
+.filtros select{width:100%;min-height:48px;border-radius:14px;border:1px solid var(--creme2);background-color:var(--creme);font:500 14px var(--sans);color:var(--noite);padding:0 36px 0 14px}
+.filtros select:focus{border-color:var(--ouro);--tw-ring-color:rgba(184,149,90,.25)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 8px}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(20,27,45,.15);background:transparent;font:500 13px var(--sans);color:var(--noite);cursor:pointer;transition:.2s}
+.chip[aria-pressed="true"],.chip:hover{background:var(--noite);color:#fff;border-color:var(--noite)}
+.conta{font-size:13px;color:var(--mut);margin:12px 0 22px}
+.conta b{color:var(--noite)}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.35s;box-shadow:0 1px 0 rgba(20,27,45,.04)}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(20,27,45,.4)}
+.card .img{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--creme2)}
+.card .img img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.card:hover .img img{transform:scale(1.05)}
+.rot{position:absolute;top:14px;left:14px;display:flex;gap:6px;flex-wrap:wrap}
+.rot span{background:rgba(255,255,255,.9);backdrop-filter:blur(6px);padding:6px 12px;border-radius:999px;font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--noite)}
+.rot span.d{background:var(--ouro);color:#fff}
+.card .c{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.bairro{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ouro);font-weight:600}
+.card h3{font-size:25px;margin:8px 0 14px}
+.specs{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mut);padding:14px 0;border-block:1px solid var(--creme2);margin-bottom:16px}
+.specs span{display:flex;align-items:center;gap:6px}
+.specs svg{width:16px;height:16px;stroke:var(--ouro)}
+.preco{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.preco s{display:block;font-size:12px;color:var(--mut)}
+.preco small{display:block;font-size:11px;color:var(--mut);letter-spacing:.06em}
+.preco b{font:600 28px/1 var(--serif);color:var(--noite)}
+.ver{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--noite);background:none;font:600 11.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--noite);cursor:pointer;transition:.2s;white-space:nowrap}
+.ver:hover{background:var(--noite);color:#fff}
+.vazio{grid-column:1/-1;text-align:center;background:#fff;border-radius:var(--r);padding:48px 24px}
+.vazio h3{font-size:30px;margin-bottom:8px}
+.vazio p{color:var(--mut);margin:0 0 22px}
+@media(max-width:1000px){.filtros{grid-template-columns:repeat(3,1fr)}.grade{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.filtros{grid-template-columns:1fr 1fr}.filtros .f-ord{grid-column:1/-1}.grade{grid-template-columns:1fr}section{padding:72px 0}}
+
+/* modal */
+dialog{border:0;padding:0;border-radius:var(--r);width:min(860px,100% - 24px);max-height:calc(100dvh - 24px);background:#fff;color:var(--txt);box-shadow:0 40px 100px -20px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(13,18,32,.6);backdrop-filter:blur(4px)}
+.mg{display:grid;grid-template-columns:1fr 1fr}
+.mg .mi{background:var(--creme2)}.mg .mi img{width:100%;height:100%;object-fit:cover;min-height:260px}
+.mt{padding:34px 30px 30px;overflow:auto;max-height:calc(100dvh - 24px)}
+.mt h3{font-size:32px;margin:8px 0 14px}
+.mt ul{padding-left:18px;margin:0 0 20px;color:var(--mut);font-size:14px}
+.mt li{margin-bottom:5px}
+.fechar{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);font-size:24px;cursor:pointer;z-index:2;color:var(--noite)}
+@media(max-width:700px){.mg{grid-template-columns:1fr}.mg .mi img{aspect-ratio:4/3;min-height:0}.mt{max-height:none}dialog{overflow:auto}}
+
+/* bento */
+.bento{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-auto-rows:minmax(210px,auto);gap:18px;margin-top:44px}
+.bx{background:#fff;border-radius:var(--r);padding:30px;transition:.3s;border:1px solid transparent;display:flex;flex-direction:column}
+.bx:hover{border-color:var(--ouro3);transform:translateY(-4px)}
+.bx svg{width:34px;height:34px;stroke:var(--ouro);fill:none;stroke-width:1.4;margin-bottom:auto}
+.bx h3{font-size:26px;margin:26px 0 8px}
+.bx p{margin:0;font-size:14px;color:var(--mut)}
+.bx.grande{grid-row:span 2;background:var(--noite);color:var(--creme);position:relative;overflow:hidden}
+.bx.grande h3{color:#fff;font-size:36px}.bx.grande p{color:#C5C9D6;font-size:15px}
+.bx.grande::after{content:"";position:absolute;right:-60px;bottom:-60px;width:240px;height:240px;border:1px solid rgba(184,149,90,.35);border-radius:50%}
+.mais{align-self:flex-start;background:var(--ouro);color:#fff;font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:7px 14px;border-radius:999px;margin-bottom:auto}
+@media(max-width:900px){.bento{grid-template-columns:1fr 1fr}.bx.grande{grid-column:1/-1;grid-row:auto}}
+@media(max-width:560px){.bento{grid-template-columns:1fr}}
+
+/* sanfona */
+.sanf{display:flex;gap:12px;height:460px;margin-top:44px}
+.sanf figure{margin:0;flex:1;border-radius:var(--r);overflow:hidden;position:relative;transition:flex .6s cubic-bezier(.2,.7,.2,1);cursor:pointer;min-width:0}
+.sanf figure.on{flex:4}
+.sanf img{width:100%;height:100%;object-fit:cover}
+.sanf figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 22px 20px;background:linear-gradient(transparent,rgba(13,18,32,.85));color:#fff;font:500 22px/1.15 var(--serif);opacity:0;transition:.4s}
+.sanf figure.on figcaption{opacity:1}
+@media(max-width:760px){.sanf{flex-direction:column;height:auto}.sanf figure,.sanf figure.on{flex:none;height:240px}.sanf figcaption{opacity:1}}
+
+/* buscador */
+.busca{background:var(--noite);color:var(--creme);border-radius:32px;padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:48px;position:relative;overflow:hidden}
+.busca h2{color:#fff}
+.busca .lead{color:#AEB3C2}
+.form{display:grid;gap:16px}
+.grp{display:flex;flex-wrap:wrap;gap:8px}
+.grp input{position:absolute;opacity:0;pointer-events:none}
+.grp label{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);font-size:13px;cursor:pointer;transition:.2s}
+.grp input:checked+label{background:var(--ouro);border-color:var(--ouro);color:#fff}
+.grp input:focus-visible+label{outline:2px solid var(--ouro3);outline-offset:2px}
+.form .lb{font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--ouro3);margin-bottom:-6px}
+.form input[type=text]{min-height:48px;border-radius:14px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:#fff;font:500 14px var(--sans);padding:0 16px}
+.form input[type=text]::placeholder{color:#8C92A5}
+.resumo{background:rgba(255,255,255,.06);border:1px dashed rgba(217,194,154,.4);border-radius:18px;padding:18px 20px;font-size:14px;color:#D7DAE3;white-space:pre-line;min-height:110px}
+.alerta{font-size:13px;color:var(--ouro3);display:none}
+.alerta.on{display:block}
+@media(max-width:900px){.busca{grid-template-columns:1fr;padding:36px 22px;gap:30px}}
+
+/* anuncie */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px;counter-reset:p}
+.passo{background:#fff;border-radius:var(--r);padding:30px;counter-increment:p}
+.passo::before{content:"0" counter(p);font:500 46px/1 var(--serif);color:var(--ouro);display:block;margin-bottom:18px}
+.passo h3{font-size:24px;margin-bottom:8px}.passo p{margin:0;color:var(--mut);font-size:14px}
+@media(max-width:800px){.passos{grid-template-columns:1fr}}
+
+/* faq chat */
+.chat{max-width:720px;margin:44px auto 0;background:#fff;border-radius:28px;padding:26px;display:grid;gap:12px}
+.q{justify-self:end;max-width:85%;background:var(--noite);color:#fff;border:0;border-radius:20px 20px 4px 20px;padding:14px 18px;font:500 14.5px/1.45 var(--sans);text-align:left;cursor:pointer;min-height:44px}
+.q[aria-expanded="true"]{background:var(--ouro)}
+.a{justify-self:start;max-width:85%;background:var(--creme);border-radius:20px 20px 20px 4px;padding:14px 18px;font-size:14.5px;display:none}
+.a.on{display:block}
+.dig{display:inline-flex;gap:4px}.dig i{width:7px;height:7px;border-radius:50%;background:var(--mut);animation:dg 1s infinite}.dig i:nth-child(2){animation-delay:.15s}.dig i:nth-child(3){animation-delay:.3s}
+@keyframes dg{50%{opacity:.25;transform:translateY(-3px)}}
+
+/* contato */
+.contato{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px;margin-top:44px}
+.info{background:#fff;border-radius:var(--r);padding:34px;display:grid;gap:22px;align-content:start}
+.info div{display:flex;gap:16px;align-items:flex-start}
+.info i{width:46px;height:46px;border-radius:50%;background:var(--ouro1);display:grid;place-items:center;flex:none}
+.info i svg{width:20px;height:20px;stroke:var(--ouro);fill:none;stroke-width:1.6}
+.info small{display:block;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);font-weight:600}
+.info b{font-weight:600;color:var(--noite)}
+.info a{text-decoration:none}.info a:hover b{color:var(--ouro)}
+.mapa{border-radius:var(--r);overflow:hidden;min-height:380px;background:var(--creme2)}
+.mapa iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(.35) sepia(.12)}
+@media(max-width:860px){.contato{grid-template-columns:1fr}}
+
+/* cta */
+.cta{background:var(--ouro);border-radius:32px;padding:64px 40px;text-align:center;color:#fff;position:relative;overflow:hidden}
+.cta h2{color:#fff;font-size:clamp(34px,5vw,56px);margin-bottom:12px}
+.cta p{margin:0 auto 28px;max-width:520px;color:#FBF6EC}
+.cta .btn-p:hover{background:#fff;color:var(--noite)}
+
+/* rodapé */
+footer{background:var(--noite9);color:#AEB3C2;padding:80px 0 110px;margin-top:96px;overflow:hidden}
+.gig{font:500 clamp(44px,12.4vw,178px)/.9 var(--serif);letter-spacing:-.02em;background:linear-gradient(180deg,#E9DCC2,var(--ouro) 70%,#7d6234);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;margin-bottom:54px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;font-size:14px;border-top:1px solid rgba(255,255,255,.1);padding-top:34px}
+.cols h4{font:600 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--ouro3);margin:0 0 12px}
+.cols a{text-decoration:none}.cols a:hover{color:#fff}
+.cred{margin-top:40px;font-size:12.5px;color:#7B8196}
+.cred a{color:var(--ouro3)}
+@media(max-width:700px){.cols{grid-template-columns:1fr}footer{padding-bottom:120px}}
+
+/* barra celular */
+.barra{display:none}
+@media(max-width:760px){.barra{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:45;gap:8px;padding:8px;border-radius:999px;background:rgba(20,27,45,.92);backdrop-filter:blur(10px);box-shadow:0 18px 40px -16px rgba(0,0,0,.5)}.barra a{flex:1;min-height:48px;font-size:12px}.barra .btn-o{color:#fff;border-color:rgba(255,255,255,.25)}}
+
+/* animação */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<style>.pv{background:#0f1530;color:#e3e8fb;font:14px/1.4 system-ui,sans-serif;text-align:center;padding:10px 44px 10px 14px;position:relative;z-index:50}.pv a{color:#f4a3c4;font-weight:700;white-space:nowrap}.pv button{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;color:#e3e8fb;font-size:22px;width:40px;height:40px;cursor:pointer}</style>
+<div class="pv">Prévia do novo site de Flávio Martins, feita pela <b>Smart Mídias</b>. Ainda não é o site oficial. <a href="https://wa.me/5531983638538?text=Oi%20Matheus!%20Vi%20a%20pr%C3%A9via%20do%20site%20de%20Fl%C3%A1vio%20Martins%20Corretor%20e%20quero%20saber%20mais.">Quero este site →</a><button type="button" aria-label="Fechar aviso" onclick="this.parentNode.hidden=true">×</button></div>
+
+<header class="topo" id="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Flávio Martins, início">
+      <img src="img/marca.png" alt="" width="60" height="40">
+      <span><b>Flávio Martins</b><small>Corretor de imóveis</small></span>
+    </a>
+    <nav class="menu" aria-label="Menu">
+      <a href="#imoveis">Imóveis</a><a href="#servicos">Como trabalho</a><a href="#buscar">Encontrar imóvel</a><a href="#anunciar">Anunciar</a><a href="#faq">Dúvidas</a>
+    </nav>
+    <a class="btn btn-p" href="#imoveis">Ver imóveis</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap">
+    <div class="rv">
+      <span class="tag">Corretor · Região Oeste de BH</span>
+      <h1>O imóvel certo, com <em>quem conhece</em> cada rua.</h1>
+      <p>Apartamentos, coberturas e casas de médio e alto padrão no Buritis, Estoril, Havaí e região. Filtre os disponíveis e fale direto comigo no WhatsApp.</p>
+      <div class="acoes">
+        <a class="btn btn-p" href="#imoveis">Ver imóveis disponíveis</a>
+        <a class="btn btn-o wa" data-msg="Oi, Flávio! Vim pelo seu site e quero ajuda para encontrar um imóvel." href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.4.4 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>WhatsApp</a>
+      </div>
+      <div class="mini">
+        <div><b data-cont="7">0</b><span>imóveis à venda agora</span></div>
+        <div><b>Médio &amp; alto</b><span>padrão é a especialidade</span></div>
+      </div>
+    </div>
+    <div class="arco rv">
+      <div class="foto"><img src="img/cobertura-havai.webp" alt="Área gourmet de cobertura com vista para a cidade" width="549" height="569" fetchpriority="high"></div>
+      <div class="selo s1"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></i><span><b>Buritis · Estoril · Havaí</b>e arredores</span></div>
+      <div class="selo s2"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg></i><span><b>CRECI 67.761</b>corretor credenciado</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="trilho">
+  <span>Apartamentos</span><span>Coberturas</span><span>Casas alto padrão</span><span>Lançamentos</span><span>Permuta</span><span>Avaliação do seu imóvel</span>
+  <span>Apartamentos</span><span>Coberturas</span><span>Casas alto padrão</span><span>Lançamentos</span><span>Permuta</span><span>Avaliação do seu imóvel</span>
+</div></div>
+
+<section id="imoveis">
+  <div class="wrap">
+    <div class="cab rv">
+      <div><span class="tag">Imóveis disponíveis</span><h2 class="h2">Encontre o seu <em>próximo endereço</em></h2><p class="lead">Use os filtros para achar o imóvel do seu jeito. Gostou de algum? Um toque e você já fala comigo sobre ele.</p></div>
+    </div>
+    <div class="filtros rv" role="search" aria-label="Filtrar imóveis">
+      <div><label for="fTipo">Tipo</label><select id="fTipo"><option value="">Todos</option><option>Apartamento</option><option>Cobertura</option><option>Casa</option><option>Lançamento</option></select></div>
+      <div><label for="fBairro">Bairro</label><select id="fBairro"><option value="">Todos</option></select></div>
+      <div><label for="fPreco">Valor até</label><select id="fPreco"><option value="">Qualquer valor</option><option value="550000">R$ 550 mil</option><option value="750000">R$ 750 mil</option><option value="1500000">R$ 1,5 milhão</option><option value="99999999">Acima de R$ 1,5 mi</option></select></div>
+      <div><label for="fQuartos">Quartos</label><select id="fQuartos"><option value="0">Qualquer</option><option value="2">2 ou mais</option><option value="3">3 ou mais</option><option value="4">4 ou mais</option></select></div>
+      <div class="f-ord"><label for="fOrd">Ordenar</label><select id="fOrd"><option value="dest">Destaques</option><option value="menor">Menor valor</option><option value="maior">Maior valor</option><option value="area">Maior área</option></select></div>
+    </div>
+    <div class="chips" aria-label="Atalhos">
+      <button class="chip" type="button" data-chip="queda" aria-pressed="false">Baixou de preço</button>
+      <button class="chip" type="button" data-chip="lazer" aria-pressed="false">Com lazer / piscina</button>
+      <button class="chip" type="button" data-chip="vagas" aria-pressed="false">2+ vagas</button>
+      <button class="chip" type="button" data-chip="limpar" aria-pressed="false">Limpar filtros</button>
+    </div>
+    <p class="conta" aria-live="polite" id="conta"></p>
+    <div class="grade" id="grade"></div>
+  </div>
+</section>
+
+<dialog id="modal" aria-labelledby="mTit">
+  <button class="fechar" type="button" aria-label="Fechar" onclick="document.getElementById('modal').close()">×</button>
+  <div class="mg"><div class="mi"><img id="mImg" src="" alt=""></div>
+  <div class="mt"><span class="bairro" id="mBairro"></span><h3 id="mTit"></h3><div class="specs" id="mSpecs"></div><ul id="mLista"></ul><div class="preco" style="margin-bottom:22px"><div id="mPreco"></div></div><a class="btn btn-p wa" id="mWa" href="#" style="width:100%">Quero saber mais deste imóvel</a></div></div>
+</dialog>
+
+<section id="servicos" style="padding-top:20px">
+  <div class="wrap">
+    <div class="rv"><span class="tag">Como trabalho</span><h2 class="h2">Do primeiro <em>contato</em> à entrega das chaves</h2><p class="lead">Atendimento próximo, sem enrolação, com foco em quem quer comprar bem e em quem quer vender pelo valor justo.</p></div>
+    <div class="bento">
+      <div class="bx grande rv"><span class="mais">Mais procurado</span><h3>Compra de imóvel de médio e alto padrão</h3><p>Você me conta o que procura e eu filtro as opções que fazem sentido, agendo as visitas e te acompanho na negociação até a assinatura.</p></div>
+      <div class="bx rv"><svg viewBox="0 0 24 24"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6"/><path d="M14 3h3v3"/></svg><h3>Lançamentos</h3><p>Empreendimentos na planta na região, com informações de plantas, lazer e condições.</p></div>
+      <div class="bx rv"><svg viewBox="0 0 24 24"><path d="M7 7h11l-3-3"/><path d="M17 17H6l3 3"/></svg><h3>Permuta</h3><p>Tem um imóvel e quer trocar? Alguns proprietários estudam permuta. Vale perguntar.</p></div>
+      <div class="bx rv"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/><path d="M9 11h4M11 9v4"/></svg><h3>Busca sob medida</h3><p>Não achou na lista? Me diga região, valor e quartos que eu procuro para você.</p></div>
+      <div class="bx rv"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V10l7-6 7 6v11"/><path d="M12 14v3"/></svg><h3>Venda do seu imóvel</h3><p>Avaliação, fotos e divulgação para quem está procurando de verdade.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="rv"><span class="tag">Galeria</span><h2 class="h2">Alguns dos <em>imóveis</em> da carteira</h2></div>
+    <div class="sanf" id="sanf">
+      <figure class="on" tabindex="0"><img src="img/cobertura-buritis.webp" alt="Terraço com hidromassagem" loading="lazy"><figcaption>Cobertura · Buritis</figcaption></figure>
+      <figure tabindex="0"><img src="img/casa-alto-padrao.webp" alt="Fachada de casa moderna" loading="lazy"><figcaption>Casa alto padrão</figcaption></figure>
+      <figure tabindex="0"><img src="img/apto-buritis.webp" alt="Sala com piso de taco e varanda" loading="lazy"><figcaption>Apartamento · Buritis</figcaption></figure>
+      <figure tabindex="0"><img src="img/estoril.webp" alt="Vista da cidade de Belo Horizonte" loading="lazy"><figcaption>Vista · Estoril</figcaption></figure>
+      <figure tabindex="0"><img src="img/vista-buritis.webp" alt="Torre do empreendimento Vista em obras" loading="lazy"><figcaption>Lançamento Vista</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="buscar" style="padding-top:0">
+  <div class="wrap">
+    <div class="busca rv">
+      <div>
+        <span class="tag">Busca sob medida</span>
+        <h2 class="h2">Me conta o que você <em>procura</em></h2>
+        <p class="lead">Preencha em 20 segundos. A mensagem já vai pronta para o meu WhatsApp e eu te respondo com as opções que combinam com você.</p>
+        <div class="resumo" id="resumo" aria-live="polite" style="margin-top:28px"></div>
+        <p class="alerta" id="alerta" style="margin-top:12px"></p>
+      </div>
+      <form class="form" id="form">
+        <span class="lb">Objetivo</span>
+        <div class="grp"><input type="radio" name="obj" id="o1" value="Comprar" checked><label for="o1">Comprar</label><input type="radio" name="obj" id="o2" value="Alugar"><label for="o2">Alugar</label><input type="radio" name="obj" id="o3" value="Vender meu imóvel"><label for="o3">Vender meu imóvel</label></div>
+        <span class="lb">Tipo</span>
+        <div class="grp"><input type="radio" name="tipo" id="t1" value="Apartamento" checked><label for="t1">Apartamento</label><input type="radio" name="tipo" id="t2" value="Cobertura"><label for="t2">Cobertura</label><input type="radio" name="tipo" id="t3" value="Casa"><label for="t3">Casa</label><input type="radio" name="tipo" id="t4" value="Lançamento"><label for="t4">Lançamento</label></div>
+        <span class="lb">Região</span>
+        <input type="text" id="reg" placeholder="Ex.: Buritis, Estoril, Havaí..." maxlength="60">
+        <span class="lb">Faixa de valor</span>
+        <div class="grp"><input type="radio" name="val" id="v1" value="até R$ 550 mil"><label for="v1">Até 550 mil</label><input type="radio" name="val" id="v2" value="R$ 550 a 800 mil" checked><label for="v2">550–800 mil</label><input type="radio" name="val" id="v3" value="R$ 800 mil a 1,5 mi"><label for="v3">800 mil–1,5 mi</label><input type="radio" name="val" id="v4" value="acima de R$ 1,5 mi"><label for="v4">+1,5 mi</label></div>
+        <span class="lb">Quartos</span>
+        <div class="grp"><input type="radio" name="q" id="q2" value="2"><label for="q2">2</label><input type="radio" name="q" id="q3" value="3" checked><label for="q3">3</label><input type="radio" name="q" id="q4" value="4+"><label for="q4">4+</label></div>
+        <button class="btn btn-g" type="submit" style="margin-top:8px">Enviar pelo WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="anunciar" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv"><span class="tag">Para proprietários</span><h2 class="h2">Quer <em>vender</em> seu imóvel?</h2><p class="lead">Seu imóvel apresentado do jeito certo, para as pessoas certas.</p></div>
+    <div class="passos">
+      <div class="passo rv"><h3>Me chama</h3><p>Manda endereço, metragem e algumas fotos pelo WhatsApp.</p></div>
+      <div class="passo rv"><h3>Avaliação</h3><p>Conversamos sobre o valor de mercado e a melhor estratégia de venda.</p></div>
+      <div class="passo rv"><h3>Divulgação</h3><p>Seu imóvel entra na minha carteira e chega a quem está procurando na região.</p></div>
+    </div>
+    <div style="margin-top:28px" class="rv"><a class="btn btn-p wa" data-msg="Oi, Flávio! Tenho um imóvel e quero vender. Pode me ajudar?" href="#">Quero anunciar meu imóvel</a></div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv" style="text-align:center"><span class="tag">Dúvidas</span><h2 class="h2">Pergunta que eu <em>respondo</em></h2></div>
+    <div class="chat rv" id="chat"></div>
+  </div>
+</section>
+
+<section id="contato" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv"><span class="tag">Atendimento</span><h2 class="h2">Vamos <em>conversar</em>?</h2></div>
+    <div class="contato">
+      <div class="info rv">
+        <a class="wa" data-msg="Oi, Flávio! Vim pelo seu site." href="#"><div><i><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12Z"/></svg></i><span><small>WhatsApp</small><b>(31) 97585-5848</b></span></div></a>
+        <a href="https://www.instagram.com/flaviomartinscorretor/" target="_blank" rel="noopener"><div><i><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></i><span><small>Instagram</small><b>@flaviomartinscorretor</b></span></div></a>
+        <div><i><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></i><span><small>Região de atuação</small><b>Buritis, Estoril, Havaí, Estrela D'Alva e região Oeste de BH</b></span></div>
+        <div><i><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg></i><span><small>Registro</small><b>CRECI 67.761</b></span></div>
+        <a class="btn btn-p" href="https://www.google.com/maps/search/?api=1&query=Buritis%2C%20Belo%20Horizonte%20-%20MG" target="_blank" rel="noopener">Ver região no mapa</a>
+      </div>
+      <div class="mapa rv"><iframe title="Mapa da região do Buritis, Belo Horizonte" loading="lazy" src="https://www.google.com/maps?output=embed&q=Buritis,+Belo+Horizonte+-+MG"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-bottom:0">
+  <div class="wrap">
+    <div class="cta rv">
+      <h2>Seu próximo imóvel pode estar a uma mensagem.</h2>
+      <p>Me conta o que você procura e eu te mando as melhores opções da região.</p>
+      <a class="btn btn-p wa" data-msg="Oi, Flávio! Vim pelo seu site e quero encontrar um imóvel." href="#">Falar com o Flávio</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="gig" id="gig">Flávio Martins</div>
+    <div class="cols">
+      <div><h4>Contato</h4><a class="wa" data-msg="Oi, Flávio! Vim pelo seu site." href="#">(31) 97585-5848</a><br><a href="https://www.instagram.com/flaviomartinscorretor/" target="_blank" rel="noopener">@flaviomartinscorretor</a></div>
+      <div><h4>Atuação</h4>Imóveis de médio e alto padrão<br>Região Oeste de Belo Horizonte</div>
+      <div><h4>Registro</h4>Flávio Martins · Corretor de Imóveis<br>CRECI 67.761</div>
+    </div>
+    <p class="cred">Valores e disponibilidade sujeitos a alteração sem aviso. · Site e anúncios por <a href="https://wa.me/5531983638538" target="_blank" rel="noopener">Smart Mídias</a></p>
+  </div>
+</footer>
+
+<div class="barra">
+  <a class="btn btn-g" href="#imoveis">Ver imóveis</a>
+  <a class="btn btn-o wa" data-msg="Oi, Flávio! Vim pelo seu site." href="#">WhatsApp</a>
+</div>
+
+<script>
+const WA='5531975855848';
+const wa=m=>'https://wa.me/'+WA+'?text='+encodeURIComponent(m);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+
+const IMOVEIS=[
+ {id:'FM01',tipo:'Cobertura',titulo:'Cobertura duplex com piscina e vista definitiva',bairro:'Buritis',img:'cobertura-buritis.webp',q:4,s:2,v:2,m:160,preco:720000,de:820000,lazer:true,
+  itens:['2 pavimentos, 160 m²','Piscina, churrasqueira e espaço gourmet no piso superior','Suíte master com armários planejados e banheira','Cozinha planejada com despensa','Aquecimento solar','Prédio pequeno, 3 unidades por andar, aceita animais','2 vagas cobertas e demarcadas']},
+ {id:'FM02',tipo:'Lançamento',titulo:'Vista · lançamento com lazer completo',bairro:'Buritis',img:'vista-buritis.webp',q:3,s:0,v:2,m:97,preco:1347814,aPartir:true,lazer:true,
+  itens:['Rua José Teófilo Marques, 195','Unidades de 3 quartos e 97 m² privativos','2 vagas de garagem','Piscina, espaço fitness e espaço gourmet','Salão de festas, playground e quadra poliesportiva']},
+ {id:'FM03',tipo:'Apartamento',titulo:'Apartamento com área privativa e churrasqueira',bairro:'Estoril',img:'estoril.webp',q:3,s:0,v:1,m:89,preco:478000,de:550000,lazer:false,
+  itens:['89 m², 3 quartos e 3 banheiros','Varanda com churrasqueira','Armários na cozinha e nos quartos','Pisos, cozinha e banheiros reformados','Prédio com apenas 5 moradores, rua tranquila','Perto do BH Shopping e a 3 min do Buritis','Condomínio R$ 330/mês']},
+ {id:'FM04',tipo:'Cobertura',titulo:'Cobertura com área gourmet e excelente acabamento',bairro:'Havaí',img:'cobertura-havai.webp',q:2,s:1,v:2,m:0,preco:740000,lazer:true,
+  itens:['2 quartos, sendo 1 suíte','2 vagas de garagem','Prédio com elevador','Área gourmet coberta com vista','Excelente acabamento']},
+ {id:'FM05',tipo:'Casa',titulo:'Casa alto padrão finamente planejada + casa independente',bairro:'Belo Horizonte',img:'casa-alto-padrao.webp',q:3,s:1,v:4,m:360,preco:2500000,lazer:true,
+  itens:['Lote de 300 m², 360 m² construídos','3 quartos (suíte com closet) e 4 banheiros','Sala com pé-direito alto e cozinha americana','Escritório de 45 m² e área gourmet','Casa independente de 80 m² com 2 quartos','Marcenaria completa, porcelanato e aquecimento solar','Estuda permuta em apartamento até R$ 800 mil']},
+ {id:'FM06',tipo:'Apartamento',titulo:'Apartamento 3 quartos com varanda',bairro:'Buritis',img:'apto-buritis.webp',q:3,s:1,v:1,m:0,preco:530000,lazer:false,
+  itens:['3 quartos, sendo 1 suíte','Sala para dois ambientes com varanda','Cozinha com armários e área de serviço','Prédio pequeno e revestido, perto do comércio','1 vaga livre e coberta']},
+ {id:'FM07',tipo:'Apartamento',titulo:'Apartamento amplo com varanda e lazer completo',bairro:'Belo Horizonte',img:'apto-95m.webp',q:3,s:1,v:2,m:95,preco:750000,lazer:true,
+  itens:['95 m², 3 quartos com 1 suíte','2 vagas de garagem','Varanda','Cozinha ampla com armários planejados','Lazer completo no condomínio']}
+];
+
+const ic={cama:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 18v-7h18v7M3 14h18M6 11V7h5v4M13 11V8h5v3"/></svg>',
+ carro:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M5 16V11l2-5h10l2 5v5M3 16h18M7 19v-3M17 19v-3"/></svg>',
+ area:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 4h16v16H4zM4 9h5V4"/></svg>'};
+function specs(i){let h='<span>'+ic.cama+i.q+' quartos'+(i.s?' · '+i.s+' suíte'+(i.s>1?'s':''):'')+'</span><span>'+ic.carro+i.v+' vaga'+(i.v>1?'s':'')+'</span>';if(i.m)h+='<span>'+ic.area+i.m+' m²</span>';return h}
+function precoHTML(i){return (i.de?'<s>'+brl(i.de)+'</s>':'')+(i.aPartir?'<small>A PARTIR DE</small>':'')+'<b>'+brl(i.preco)+'</b>'}
+
+const $=s=>document.querySelector(s);
+const bairros=[...new Set(IMOVEIS.map(i=>i.bairro))].sort();
+bairros.forEach(b=>{const o=document.createElement('option');o.textContent=b;$('#fBairro').appendChild(o)});
+const chips={queda:false,lazer:false,vagas:false};
+
+function render(){
+ const t=$('#fTipo').value,b=$('#fBairro').value,p=+$('#fPreco').value||0,q=+$('#fQuartos').value,o=$('#fOrd').value;
+ let l=IMOVEIS.filter(i=>(!t||i.tipo===t)&&(!b||i.bairro===b)&&(!p||(p===99999999?i.preco>1500000:i.preco<=p))&&i.q>=q&&(!chips.queda||i.de)&&(!chips.lazer||i.lazer)&&(!chips.vagas||i.v>=2));
+ if(o==='menor')l.sort((a,b)=>a.preco-b.preco);if(o==='maior')l.sort((a,b)=>b.preco-a.preco);if(o==='area')l.sort((a,b)=>b.m-a.m);
+ $('#conta').innerHTML='<b>'+l.length+'</b> '+(l.length===1?'imóvel encontrado':'imóveis encontrados');
+ $('#grade').innerHTML=l.length?l.map(i=>'<article class="card"><div class="img"><img src="img/'+esc(i.img)+'" alt="'+esc(i.titulo)+'" loading="lazy"><div class="rot"><span>'+esc(i.tipo)+'</span>'+(i.de?'<span class="d">Baixou o preço</span>':'')+'</div></div><div class="c"><span class="bairro">'+esc(i.bairro)+'</span><h3>'+esc(i.titulo)+'</h3><div class="specs">'+specs(i)+'</div><div class="preco"><div>'+precoHTML(i)+'</div><button class="ver" type="button" data-id="'+esc(i.id)+'">Ver detalhes</button></div></div></article>').join('')
+ :'<div class="vazio"><h3>Nenhum imóvel com esses filtros agora</h3><p>Me conta o que você procura que eu busco para você.</p><a class="btn btn-p" href="#buscar">Fazer busca sob medida</a></div>';
+}
+['#fTipo','#fBairro','#fPreco','#fQuartos','#fOrd'].forEach(s=>$(s).addEventListener('change',render));
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{const k=c.dataset.chip;
+ if(k==='limpar'){Object.keys(chips).forEach(x=>chips[x]=false);document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed','false'));['#fTipo','#fBairro','#fPreco'].forEach(s=>$(s).value='');$('#fQuartos').value='0';$('#fOrd').value='dest'}
+ else{chips[k]=!chips[k];c.setAttribute('aria-pressed',chips[k])}render()}));
+$('#grade').addEventListener('click',e=>{const bt=e.target.closest('.ver');if(!bt)return;const i=IMOVEIS.find(x=>x.id===bt.dataset.id);
+ $('#mImg').src='img/'+i.img;$('#mImg').alt=i.titulo;$('#mBairro').textContent=i.tipo+' · '+i.bairro;$('#mTit').textContent=i.titulo;$('#mSpecs').innerHTML=specs(i);
+ $('#mLista').innerHTML=i.itens.map(x=>'<li>'+esc(x)+'</li>').join('');$('#mPreco').innerHTML=precoHTML(i);
+ $('#mWa').href=wa('Oi, Flávio! Vi no seu site o imóvel "'+i.titulo+'" ('+i.bairro+', '+brl(i.preco)+') — cód. '+i.id+'. Ainda está disponível?');
+ $('#modal').showModal()});
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal')e.target.close()});
+render();
+
+document.querySelectorAll('.wa[data-msg]').forEach(a=>{a.href=wa(a.dataset.msg);a.target='_blank';a.rel='noopener'});
+
+// topo
+const topo=$('#topo');addEventListener('scroll',()=>topo.classList.toggle('sol',scrollY>30),{passive:true});
+
+// sanfona
+const fig=document.querySelectorAll('#sanf figure');fig.forEach(f=>{const on=()=>{fig.forEach(x=>x.classList.remove('on'));f.classList.add('on')};f.addEventListener('mouseenter',on);f.addEventListener('click',on);f.addEventListener('focus',on)});
+
+// buscador
+const form=$('#form');
+function resumo(){const g=n=>(form.querySelector('[name='+n+']:checked')||{}).value||'';const r=$('#reg').value.trim();
+ const obj=g('obj');let m='Oi, Flávio! Vim pelo seu site.\n';
+ if(obj==='Vender meu imóvel')m+='Quero vender meu imóvel: '+g('tipo')+(r?' em '+r:'')+', '+g('q')+' quartos.';
+ else m+='Quero '+obj.toLowerCase()+': '+g('tipo')+'\nRegião: '+(r||'a definir')+'\nValor: '+g('val')+'\nQuartos: '+g('q');
+ $('#resumo').textContent=m;
+ const al=$('#alerta');
+ if(obj==='Comprar'&&g('val')==='até R$ 550 mil'&&g('q')==='4+'){al.textContent='Dica: 4 quartos até R$ 550 mil é raro na região Oeste. Vale abrir um pouco a região ou a faixa de valor.';al.classList.add('on')}
+ else if(obj==='Comprar'&&g('tipo')==='Lançamento'){al.textContent='Lançamentos costumam ter condições especiais na fase de planta. Pergunte pela tabela atual.';al.classList.add('on')}
+ else al.classList.remove('on');
+ return m}
+form.addEventListener('input',resumo);form.addEventListener('change',resumo);resumo();
+form.addEventListener('submit',e=>{e.preventDefault();open(wa(resumo()),'_blank','noopener')});
+
+// faq chat
+const FAQ=[
+ ['Em quais bairros você atua?','Meu foco é a região Oeste de BH: Buritis, Estoril, Havaí, Estrela D\'Alva e arredores. Se você procura em outro lugar, me chama que a gente conversa.'],
+ ['Os imóveis do site estão disponíveis?','Estes são imóveis que estou divulgando agora. Valores e disponibilidade mudam rápido, então antes de visitar eu sempre confirmo com você pelo WhatsApp.'],
+ ['Aceita permuta?','Depende do proprietário. A casa alto padrão, por exemplo, estuda permuta em apartamento até R$ 800 mil. Me conta o que você tem para trocar.'],
+ ['Quero vender meu imóvel. Como funciona?','Me manda endereço, metragem e algumas fotos pelo WhatsApp. A gente conversa sobre valor de mercado e eu cuido da divulgação.'],
+ ['Posso agendar uma visita?','Claro! Escolha o imóvel, toque em "Ver detalhes" e depois em "Quero saber mais". A mensagem já vai com o código do imóvel.']
+];
+const chat=$('#chat');
+FAQ.forEach(([q,a],n)=>{const b=document.createElement('button');b.className='q';b.type='button';b.textContent=q;b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','r'+n);
+ const d=document.createElement('div');d.className='a';d.id='r'+n;chat.append(b,d);
+ b.addEventListener('click',()=>{const ab=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!ab);
+  if(ab){d.classList.remove('on');return}
+  d.classList.add('on');const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(red){d.textContent=a;return}
+  d.innerHTML='<span class="dig" aria-label="digitando"><i></i><i></i><i></i></span>';setTimeout(()=>{d.textContent=a},900)})});
+
+// rodapé gigante ajustado à largura
+function ajusta(){const g=$('#gig');g.style.fontSize='100px';const w=g.parentNode.clientWidth;g.style.fontSize=Math.min(178,100*w/g.scrollWidth)+'px'}
+addEventListener('resize',ajusta);document.fonts&&document.fonts.ready.then(ajusta);ajusta();
+
+// entrada + contador
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('[data-cont]').forEach(el=>{const n=+el.dataset.cont;if(matchMedia('(prefers-reduced-motion:reduce)').matches){el.textContent=n;return}let i=0;const t=setInterval(()=>{el.textContent=++i;if(i>=n)clearInterval(t)},120)});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js" defer></script>
+</body>
+</html>
