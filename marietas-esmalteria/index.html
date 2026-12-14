@@ -410,7 +410,7 @@ function atual(){
   const b=document.getElementById('btnWa');const ok=s.length>0;
   b.href=ok?`https://wa.me/${WA}?text=${encodeURIComponent(m)}`:'#agendar';
   b.toggleAttribute('aria-disabled',!ok);b.style.opacity=ok?1:.55;
-  const mw=document.getElementById('mobWa');mw.href=ok?b.href:'https://wa.me/'+WA+'?text='+encodeURIComponent('Olá! Gostaria de agendar um horário.');mw.textContent=ok?'Enviar agendamento':'WhatsApp';
+  const mw=document.getElementById('mobWa');mw.href=ok?b.href:'https://wa.me/'+WA+'?text='+encodeURIComponent('Olá! Gostaria de agendar um horário.');mw.textContent=ok?'Enviar agora':'WhatsApp';
   document.getElementById('avisoWa').textContent=ok?'Abre o WhatsApp do salão com tudo preenchido':'Escolha pelo menos um serviço';
 }
 document.getElementById('btnWa').addEventListener('click',e=>{if(!st.serv.size){e.preventDefault();document.getElementById('fServ').querySelector('button').focus()}});
