@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RP Turismo · Agência de viagens em Belo Horizonte</title>
+<meta name="description" content="Pacotes com aéreo, hotel e café da manhã, em até 10x no cartão. Atendimento personalizado da RP Turismo, em Belo Horizonte.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RP Turismo · prévia do novo site">
+<meta property="og:description" content="Pacotes com aéreo, hotel e café da manhã, em até 10x no cartão.">
+<meta property="og:image" content="https://smartmidiasonline-coder.github.io/previas/rp-turismo/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#082647">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" as="image" href="img/hero.webp">
+<style>
+@font-face{font-family:Montserrat;src:url(fonts/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Nunito Sans";src:url(fonts/nunito-sans.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+:root{--navy:#082647;--navy2:#0f3866;--gold:#c69645;--gold2:#e3b763;--goldink:#85591a;--cream:#fbf4e6;--bg:#f5f7fa;--line:#dde4ec;--mute:#51637a;--r:24px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px;-webkit-text-size-adjust:100%}
+body{font:17px/1.55 "Nunito Sans",system-ui,sans-serif;color:var(--navy);background:var(--bg);overflow-x:hidden}
+h1,h2,h3,.f{font-family:Montserrat,system-ui,sans-serif}
+h2{font-size:clamp(1.5rem,1.1rem + 1.7vw,2.15rem);font-weight:750;letter-spacing:-.02em;line-height:1.15;text-wrap:balance}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+section{padding-top:72px}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;border:0;border-radius:14px;font-family:Montserrat,sans-serif;font-weight:700;font-size:1rem;text-decoration:none;text-align:center;transition:background .2s,transform .2s}
+.btn:active{transform:scale(.98)}
+.gold{background:var(--gold2);color:var(--navy)}.gold:hover{background:#efc877}
+.dark{background:var(--navy);color:#fff}.dark:hover{background:var(--navy2)}
+.line{background:#fff;box-shadow:inset 0 0 0 1.5px var(--navy)}.line:hover{background:var(--cream)}
+
+.pv{background:#04152a;color:#dbe5f1;font:14px/1.45 "Nunito Sans",system-ui,sans-serif;text-align:center;padding:10px 48px 10px 14px;position:relative}
+.pv a{color:var(--gold2);font-weight:700;white-space:nowrap;display:inline-block;padding:4px 0}
+.pv button{position:absolute;right:2px;top:50%;transform:translateY(-50%);background:none;border:0;color:inherit;font-size:22px;width:44px;height:44px}
+.strip{background:var(--cream);text-align:center;font-size:.92rem;font-weight:700;padding:8px 16px}
+
+header{position:sticky;top:0;z-index:20;background:rgba(245,247,250,.94);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.on{border-color:var(--line)}
+.hd{display:flex;align-items:center;gap:32px;min-height:84px}
+.hd .logo img{height:60px;width:auto}
+nav{display:flex;gap:6px;margin-inline:auto}
+nav a{display:flex;align-items:center;gap:9px;min-height:48px;padding:0 14px;text-decoration:none;font-weight:700;font-size:.98rem;border-bottom:3px solid transparent;white-space:nowrap}
+nav a:hover,nav a.on{border-color:var(--gold)}
+nav svg{color:var(--goldink)}
+.hd .btn{min-height:46px;padding:8px 20px;font-size:.95rem}
+
+.hero{padding-top:12px}
+.box{position:relative;border-radius:36px;overflow:hidden;min-height:610px;display:flex;flex-direction:column;justify-content:flex-end;padding:40px;background:#0e6f86 url(img/hero.webp) 60% 40%/cover}
+.box:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,30,56,.62) 0,rgba(4,30,56,.2) 48%,rgba(4,30,56,.4) 100%)}
+.box>*{position:relative}
+.box h1{color:#fff;font-weight:800;font-size:clamp(2.1rem,1.2rem + 3.9vw,4rem);line-height:1.04;letter-spacing:-.03em;max-width:13ch;margin-bottom:auto;text-shadow:0 2px 24px rgba(4,30,56,.35)}
+.box h1 span{display:block;color:#ffd78d}
+.pan{background:rgba(6,28,53,.86);backdrop-filter:blur(16px);border-radius:26px;padding:24px;color:#fff;margin-top:40px}
+.tabs{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+.tabs button{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:99px;border:0;background:rgba(255,255,255,.12);color:#fff;font-weight:700;font-size:.95rem}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--navy)}
+.tabs svg{width:20px;height:20px}
+.fs{display:grid;grid-template-columns:1.1fr 1.2fr 1fr 1fr 1fr auto;gap:10px}
+.fl{background:#fff;color:var(--navy);border-radius:14px;padding:9px 14px 7px;min-width:0;display:block}
+.fl b{display:block;font-size:.78rem;color:var(--mute);font-weight:700}
+.fl input,.fl select{width:100%;border:0;background:none;outline:0;font-weight:700;height:28px;padding:0;margin:0;min-width:0;font-size:16px}
+.fl select{margin-left:-4px}
+.fl:focus-within{box-shadow:0 0 0 3px var(--gold2)}
+.fl.off{opacity:.5}
+.fs .btn{min-height:60px}
+.sw{display:inline-flex;align-items:center;gap:12px;min-height:44px;margin-top:8px;font-weight:700;font-size:.95rem;cursor:pointer}
+.sw input{appearance:none;width:46px;height:26px;border-radius:99px;background:rgba(255,255,255,.28);position:relative;transition:.2s;cursor:pointer}
+.sw input:after{content:"";position:absolute;width:20px;height:20px;left:3px;top:3px;border-radius:50%;background:#fff;transition:.2s}
+.sw input:checked{background:var(--gold)}.sw input:checked:after{left:23px}
+
+.ban{display:grid;grid-template-columns:1.15fr 1fr;border-radius:28px;overflow:hidden;background:var(--navy);color:#fff;min-height:250px}
+.ban>div{padding:34px 40px;display:flex;flex-direction:column;justify-content:center;gap:10px;align-items:flex-start}
+.ban h2{font-size:clamp(1.7rem,1.2rem + 2vw,2.7rem);font-weight:800}
+.ban p{color:#cbd9e8}
+.ban .btn{margin-top:10px}
+.ban img{width:100%;height:100%;object-fit:cover;clip-path:polygon(9% 0,100% 0,100% 100%,0 100%)}
+
+.top{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.top p{color:var(--mute);margin-top:8px;max-width:58ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px}
+.card{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.card .ph{position:relative;aspect-ratio:16/10;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.card:hover .ph img{transform:scale(1.05)}
+.tag{position:absolute;left:14px;top:14px;background:var(--gold2);font-weight:800;font-size:.85rem;padding:5px 12px;border-radius:99px}
+.bd{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.bd h3{font-size:1.35rem;font-weight:750;letter-spacing:-.01em}
+.hot{color:var(--mute);font-weight:600}
+.dt{display:flex;align-items:center;gap:8px;font-weight:700;margin:12px 0;font-size:.97rem}
+.dt svg{color:var(--goldink);width:21px;height:21px}
+.inc{list-style:none;padding:0;display:grid;gap:5px;color:var(--mute);font-size:.97rem;margin-bottom:18px}
+.inc li{padding-left:24px;position:relative}
+.inc li:before{content:"";position:absolute;left:3px;top:.42em;width:10px;height:5px;border:solid var(--goldink);border-width:0 0 2px 2px;transform:rotate(-45deg)}
+.pr{margin-top:auto;border-top:1px dashed var(--line);padding-top:16px;font-variant-numeric:tabular-nums}
+.pr small{color:var(--mute);font-size:.92rem;display:block}
+.pr strong{font-family:Montserrat,sans-serif;font-size:2rem;font-weight:800;letter-spacing:-.03em;line-height:1.15}
+.pr .btn{width:100%;margin-top:14px}
+.note{color:var(--mute);font-size:.92rem;margin-top:18px;max-width:80ch}
+
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{min-height:44px;padding:0 20px;border-radius:99px;border:1.5px solid var(--line);background:#fff;font-weight:700}
+.chips button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.dest{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:225px;gap:16px}
+.d{position:relative;border:0;padding:0;border-radius:var(--r);overflow:hidden;text-align:left;color:#fff;background:var(--navy)}
+.d.b{grid-column:span 2}
+.d img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.d img[src*=punta]{object-position:50% 0}
+.d:hover img{transform:scale(1.05)}
+.d:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(4,24,46,.88))}
+.d span{position:absolute;left:20px;right:20px;bottom:16px;z-index:1;font-weight:600;font-size:.95rem;line-height:1.35}
+.d b{display:block;font:750 1.3rem/1.2 Montserrat,sans-serif}
+
+.fac{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid var(--line);border-radius:28px;padding:14px}
+.fac div{padding:20px}
+.fac div+div{border-left:1px solid var(--line)}
+.fac svg{width:34px;height:34px;color:var(--goldink);margin-bottom:12px}
+.fac h3{font-size:1.06rem;font-weight:750}
+.fac p{color:var(--mute);font-size:.97rem;margin-top:4px}
+
+.lu{display:grid;grid-template-columns:400px 1fr;gap:64px;align-items:center}
+.lu .pic{border-radius:28px;overflow:hidden;aspect-ratio:4/5;background:#eceae8}
+.lu .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.lu p{margin-top:18px;max-width:56ch;font-size:1.08rem}
+.lu .btn{margin-top:28px}
+
+.cli{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cli figure{border-radius:var(--r);overflow:hidden;background:#fff;border:1px solid var(--line)}
+.cli img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.cli figcaption{padding:16px 20px 18px;color:var(--mute)}
+.cli figcaption b{display:block;color:var(--navy);font-size:1.08rem}
+.prox{border-radius:var(--r);background:var(--cream);border:2px dashed var(--gold);padding:32px 28px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:14px}
+.prox svg{width:44px;height:44px;color:var(--goldink)}
+.prox h3{font-size:1.5rem;font-weight:750;line-height:1.2}
+
+.faq{display:grid;grid-template-columns:1fr 1.7fr;gap:48px;align-items:start}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:18px;align-items:center;min-height:64px;padding:12px 0;font:700 1.06rem/1.35 Montserrat,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";width:10px;height:10px;border:solid var(--goldink);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .25s;flex:none;margin:0 6px 6px 0}
+details[open] summary:after{transform:rotate(225deg);margin-bottom:-4px}
+details p{padding:0 40px 20px 0;color:var(--mute)}
+
+footer{background:var(--navy);color:#c7d5e4;margin-top:88px;padding:64px 0 40px}
+.ft{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px;align-items:start}
+.ft h2{color:#fff;max-width:17ch;margin-bottom:22px}
+.ft h3{color:#fff;font-size:1rem;margin-bottom:8px}
+.ft a:not(.btn){display:flex;align-items:center;min-height:44px;text-decoration:none}
+.ft a:not(.btn):hover{color:#fff;text-decoration:underline}
+.end{border-top:1px solid rgba(255,255,255,.16);margin-top:48px;padding-top:28px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.95rem}
+.end img{height:84px;width:auto}
+
+.mb{display:none}
+dialog{border:0;border-radius:28px;padding:30px;width:min(520px,100% - 32px);margin:auto;color:var(--navy);box-shadow:0 30px 80px rgba(4,24,46,.4)}
+dialog::backdrop{background:rgba(4,24,46,.62)}
+dialog h2{font-size:1.5rem;padding-right:44px}
+dialog p{color:var(--mute);margin:10px 0 16px}
+dialog textarea{width:100%;min-height:210px;border:1.5px solid var(--line);border-radius:16px;padding:16px;background:var(--bg);resize:vertical;font-size:16px;line-height:1.5}
+dialog .btn{width:100%;margin-top:14px}
+dialog .x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-radius:50%;border:0;background:var(--bg);font-size:24px;line-height:1}
+#st{min-height:1.5em;margin:10px 0 0;font-size:.95rem}
+
+@media(max-width:1060px){
+ .hd{flex-wrap:wrap;gap:0 16px;justify-content:space-between;padding-top:8px}
+ nav{order:3;width:calc(100% + 40px);margin:0 -20px;padding:0 12px;overflow-x:auto;scrollbar-width:none}
+ nav::-webkit-scrollbar{display:none}
+ .hd .logo img{height:52px}
+ html{scroll-padding-top:130px}
+ .fs{grid-template-columns:repeat(6,1fr)}.fl{grid-column:span 2}.fl:nth-child(-n+2){grid-column:span 3}.fs .btn{grid-column:1/-1}
+ .lu{grid-template-columns:300px 1fr;gap:36px}
+ .fac{grid-template-columns:1fr 1fr}.fac div+div{border-left:0}
+}
+@media(max-width:760px){
+ body{padding-bottom:78px}
+ section{padding-top:56px}
+ .w{width:calc(100% - 32px)}
+ nav{width:calc(100% + 32px);margin:0 -16px;padding:0 6px}
+ nav a{padding:0 11px;font-size:.94rem;gap:7px}nav svg{width:21px;height:21px}
+ .box{padding:26px 14px 14px;border-radius:28px;min-height:0;background-position:72% 40%}
+ .box h1{padding:0 8px}
+ .pan{padding:16px 14px 10px;border-radius:20px;margin-top:120px}
+ .tabs{gap:6px;flex-wrap:nowrap}.tabs button{flex:1;padding:0 6px;justify-content:center;font-size:.9rem}.tabs svg{display:none}
+ .fs{grid-template-columns:1fr 1fr}.fl,.fl:nth-child(-n+2),.fl:nth-child(5){grid-column:1/-1}.fl:nth-child(3),.fl:nth-child(4){grid-column:auto}
+ .ban{grid-template-columns:1fr}.ban>div{padding:26px 22px}.ban img{display:none}.ban{min-height:0}
+ .ban .btn{width:100%}
+ .dest{grid-template-columns:1fr 1fr;grid-auto-rows:190px;gap:12px}
+ .d span{left:14px;right:12px;bottom:12px;font-size:.88rem}.d b{font-size:1.1rem}
+ .fac{grid-template-columns:1fr;padding:6px 18px}.fac div{padding:18px 0;display:grid;grid-template-columns:48px 1fr}.fac svg{grid-row:span 2;margin:2px 0 0}.fac div+div{border-top:1px solid var(--line)}
+ .lu,.faq,.ft{grid-template-columns:1fr;gap:28px}
+ .lu .btn{width:100%}
+ .cli{grid-template-columns:1fr 1fr;gap:12px}.prox{grid-column:1/-1}.cli figcaption{padding:12px 14px 14px;font-size:.93rem;line-height:1.4}
+ .hd>.btn{display:none}
+ .mb{display:flex;gap:10px;position:fixed;z-index:30;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+ .mb .btn{flex:1;min-height:52px;padding:8px 10px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5c1.5-1.5 2-3.5 1.5-4.5-1-.5-3 0-4.500 1.500L13 8 4.800 6.200c-.5-.1-.9.1-1.100.5l-.3.500c-.2.500-.1 1 .3 1.300L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.500 5.300c.300.400.800.500 1.300.300l.500-.200c.400-.300.600-.700.500-1.200z"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="13" rx="2"/><path d="M9 7V4h6v3M8 7v13M16 7v13"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s7-6.200 7-11.500A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
+<symbol id="bed" viewBox="0 0 24 24"><path d="M3 18V6M3 15h18v3M21 15v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11.500" r="1.700"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 20S4 15 4 9.300A4.300 4.300 0 0 1 12 7a4.300 4.300 0 0 1 8 2.300C20 15 12 20 12 20z"/></symbol>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></symbol>
+<symbol id="cardi" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></symbol>
+<symbol id="bus" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="13" rx="2"/><path d="M4 11h16M12 4v7M7 17v3M17 17v3"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M4 19.500 5.300 16A8 8 0 1 1 8.300 18.900z"/></symbol>
+<symbol id="cam" viewBox="0 0 24 24"><path d="M4 8h3.500L9 5h6l1.500 3H20v11H4z"/><circle cx="12" cy="13" r="3.500"/></symbol>
+</defs></svg>
+
+<div class="pv">Prévia do novo site da RP Turismo, feita pela <b>Smart Mídias</b>. Ainda não é o site oficial. <a href="https://wa.me/5531983638538?text=Oi%20Matheus!%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20RP%20Turismo%20e%20quero%20saber%20mais.">Quero este site →</a><button type="button" aria-label="Fechar aviso" onclick="this.parentNode.hidden=true">×</button></div>
+<div class="strip">Sua viagem em até 10x no cartão, ou no boleto com aprovação do CPF</div>
+
+<header id="topo"><div class="w hd">
+ <a class="logo" href="#topo" aria-label="RP Turismo, início"><img src="img/logo.png" width="360" height="334" alt="RP Turismo"></a>
+ <nav aria-label="Principal">
+  <a href="#pacotes"><svg class="i"><use href="#bag"/></svg>Pacotes</a>
+  <a href="#destinos"><svg class="i"><use href="#pin"/></svg>Destinos</a>
+  <a href="#busca" data-tab="Só passagem"><svg class="i"><use href="#plane"/></svg>Passagens</a>
+  <a href="#busca" data-tab="Só hospedagem"><svg class="i"><use href="#bed"/></svg>Hotéis</a>
+  <a href="#luana"><svg class="i"><use href="#heart"/></svg>Quem somos</a>
+ </nav>
+ <button class="btn dark" data-msg="Oi, Luana! Vim pelo site e quero planejar uma viagem.">Falar com a Luana</button>
+</div></header>
+
+<main>
+<section class="hero"><div class="w box">
+ <h1>O mundo te espera. <span>A gente te leva.</span></h1>
+ <form class="pan" id="busca" novalidate>
+  <div class="tabs" role="group" aria-label="O que você precisa">
+   <button type="button" aria-pressed="true" data-t="Pacote completo"><svg class="i"><use href="#bag"/></svg>Pacote</button>
+   <button type="button" aria-pressed="false" data-t="Só passagem"><svg class="i"><use href="#plane"/></svg>Passagem</button>
+   <button type="button" aria-pressed="false" data-t="Só hospedagem"><svg class="i"><use href="#bed"/></svg>Hotel</button>
+  </div>
+  <div class="fs">
+   <label class="fl" id="lo"><b>Saindo de</b><input id="ori" value="Belo Horizonte" autocomplete="off"></label>
+   <label class="fl"><b>Para onde</b><input id="des" list="ds" placeholder="Ex.: Porto Seguro" autocomplete="off"></label>
+   <label class="fl"><b>Ida</b><input id="ida" type="date"></label>
+   <label class="fl"><b>Volta</b><input id="vol" type="date"></label>
+   <label class="fl"><b>Viajantes</b><select id="via"><option>1 pessoa</option><option selected>2 pessoas</option><option>3 pessoas</option><option>4 pessoas</option><option>5 pessoas</option><option>6 ou mais</option></select></label>
+   <button class="btn gold">Pedir orçamento</button>
+  </div>
+  <label class="sw"><input type="checkbox" id="sem">Ainda não defini a data</label>
+  <datalist id="ds"><option>Porto Seguro<option>João Pessoa<option>Fernando de Noronha<option>Gramado<option>Jericoacoara<option>Natal<option>Maceió<option>Maragogi<option>Itacaré<option>Beto Carrero World<option>Santiago, Chile<option>Punta del Este, Uruguai</datalist>
+ </form>
+</div></section>
+
+<section id="sban" style="padding-top:32px"><div class="w ban" id="ban"></div></section>
+
+<section id="pacotes"><div class="w">
+ <div class="top"><div><h2>Pacotes com data marcada</h2><p>Aéreo, hotel e café da manhã já incluídos. Escolheu, é só chamar.</p></div></div>
+ <div class="cards" id="cards"></div>
+ <p class="note">Valores por pessoa em apartamento duplo, conforme publicado no Instagram da RP Turismo. Sujeitos a disponibilidade e alteração sem aviso prévio.</p>
+</div></section>
+
+<section id="destinos"><div class="w">
+ <div class="top"><div><h2>Escolha o destino, a gente monta a data</h2><p>Toque em um lugar e peça as próximas saídas.</p></div>
+ <div class="chips" role="group" aria-label="Filtrar destinos" id="chips"></div></div>
+ <div class="dest" id="dest"></div>
+</div></section>
+
+<section><div class="w fac">
+ <div><svg class="i"><use href="#cardi"/></svg><h3>Até 10x no cartão</h3><p>Divida a viagem e embarque sem apertar o mês.</p></div>
+ <div><svg class="i"><use href="#doc"/></svg><h3>Boleto bancário</h3><p>Financiamento conforme aprovação do CPF.</p></div>
+ <div><svg class="i"><use href="#bus"/></svg><h3>Traslado e passeio</h3><p>Dá para incluir no pacote, dependendo do destino.</p></div>
+ <div><svg class="i"><use href="#chat"/></svg><h3>Gente de verdade</h3><p>Atendimento do planejamento até a volta para casa.</p></div>
+</div></section>
+
+<section id="luana"><div class="w lu">
+ <div class="pic"><img src="img/luana.webp" width="490" height="726" loading="lazy" alt="Luana Rabelo, fundadora da RP Turismo, sorrindo"></div>
+ <div><h2>Quem cuida da sua viagem é a Luana</h2>
+ <p>A RP Turismo nasceu do sonho de Luana Rabelo, que é apaixonada por viajar e por levar outras pessoas a conhecer lugares novos.</p>
+ <p>Aqui você não fala com um sistema. Ela planeja cada roteiro, acompanha os detalhes e segue com você até a hora de voltar para casa cheio de história.</p>
+ <button class="btn dark" data-msg="Oi, Luana! Vim pelo site e quero planejar uma viagem.">Planejar com a Luana</button></div>
+</div></section>
+
+<section><div class="w">
+ <div class="top"><div><h2>Já foram com a RP</h2></div></div>
+ <div class="cli">
+  <figure><img src="img/guilherme-larissa.webp" width="610" height="569" loading="lazy" alt="Guilherme e Larissa na praia em Porto Seguro"><figcaption><b>Guilherme e Larissa</b>Resort Coroa Vermelha, Porto Seguro</figcaption></figure>
+  <figure><img src="img/patricia.webp" width="496" height="667" loading="lazy" style="object-position:50% 25%" alt="Patrícia em frente a um mural colorido em Itacaré"><figcaption><b>Patrícia</b>Férias em Itacaré, Bahia</figcaption></figure>
+  <div class="prox"><svg class="i"><use href="#cam"/></svg><h3>A próxima foto aqui pode ser a sua</h3><button class="btn line" data-msg="Oi, Luana! Vim pelo site e quero planejar minha próxima viagem.">Quero viajar</button></div>
+ </div>
+</div></section>
+
+<section id="duvidas"><div class="w faq">
+ <h2>Antes de fechar a mala</h2>
+ <div>
+ <details open><summary>O que vem no pacote?</summary><p>A base é passagem aérea e hospedagem com café da manhã. Alguns pacotes também trazem traslado e passeio, e cada oferta mostra o que está incluído.</p></details>
+ <details><summary>Como posso pagar?</summary><p>No cartão de crédito em até 10x ou no boleto bancário, conforme aprovação do CPF.</p></details>
+ <details><summary>O preço do site é garantido?</summary><p>Passagem e hotel mudam de valor e de disponibilidade o tempo todo. A Luana confirma o preço do dia antes de você fechar.</p></details>
+ <details><summary>Quero um destino que não está aqui. Dá?</summary><p>Dá. Conte para onde quer ir, a época e quantas pessoas vão, e o orçamento sai sem compromisso.</p></details>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="w">
+ <div class="ft">
+  <div><h2>Para onde vai ser a próxima?</h2><button class="btn gold" data-msg="Oi, Luana! Vim pelo site e quero um orçamento de viagem.">Pedir orçamento</button></div>
+  <div><h3>Navegue</h3><a href="#pacotes">Pacotes</a><a href="#destinos">Destinos</a><a href="#luana">Quem somos</a><a href="#duvidas">Dúvidas</a></div>
+  <div><h3>Contato</h3><a href="https://www.instagram.com/rpturismobh/" target="_blank" rel="noopener">Instagram @rpturismobh</a><p>Belo Horizonte, MG</p></div>
+ </div>
+ <div class="end"><img src="img/logo-claro.png" width="360" height="334" alt="RP Turismo" loading="lazy"><span>Site e anúncios por Smart Mídias</span></div>
+</div></footer>
+
+<div class="mb"><a class="btn line" href="#pacotes">Ver pacotes</a><button class="btn gold" data-msg="Oi, Luana! Vim pelo site e quero um orçamento de viagem.">Orçamento</button></div>
+
+<dialog id="dlg" aria-labelledby="dt"><button class="x" type="button" aria-label="Fechar">×</button>
+ <h2 id="dt">Sua mensagem está pronta</h2><p id="dp"></p>
+ <textarea id="msg" aria-label="Mensagem"></textarea>
+ <button class="btn gold" id="go" type="button"></button><p id="st" role="status"></p>
+</dialog>
+
+<script>
+/* TROCAR AQUI: WhatsApp da RP com 55 + DDD, só números. Vazio = os botões abrem o Direct do Instagram. */
+const WHATS='';
+const INSTA='rpturismobh';
+
+/* PACOTES: a oferta sai do ar sozinha no dia do embarque (campo "ida"). */
+const OFERTAS=[
+ {n:'João Pessoa',tag:'Réveillon',ban:'Réveillon em João Pessoa',sub:'Vire o ano de frente para o mar, com voo direto e café da manhã.',ida:'2026-12-29',vol:'2027-01-02',h:'Blue Hotel',inc:['Voo direto','Café da manhã'],p:'356,50',t:'ou R$ 3.565,00 por pessoa',img:'joao-pessoa',w:608,ht:426},
+ {n:'Gramado',tag:'5 noites',ban:'Gramado em fevereiro',sub:'Cinco noites na serra, com voo direto saindo de Confins.',ida:'2027-02-18',vol:'2027-02-23',h:'Hotel Laghetto Toscana',inc:['Voo direto de BH (Confins)','Café da manhã','Traslado aeroporto e hotel'],p:'165,77',t:'sem juros. R$ 3.315,51 o pacote para 2 adultos',img:'gramado',w:640,ht:480},
+ {n:'Fernando de Noronha',tag:'5 noites',ban:'Fernando de Noronha',sub:'Cinco noites na ilha, com transfer e um passeio à sua escolha.',ida:'2027-02-22',vol:'2027-02-27',h:'Pousada do Trinta',inc:['Aéreo de ida e volta','Café da manhã','Transfer e 1 passeio à escolha'],p:'410,00',t:'sem juros, ou R$ 4.100,00 por pessoa',img:'noronha',w:523,ht:471}
+];
+const DEST=[
+ ['Porto Seguro','Bahia','porto-seguro','Praia',1],['Jericoacoara','Ceará','jericoacoara','Praia'],['Natal','Rio Grande do Norte','natal','Praia'],
+ ['Santiago','Chile','santiago','Internacional'],['Beto Carrero','Santa Catarina','beto-carrero','Parque'],['Punta del Este','Uruguai','punta-del-este','Internacional',1]
+];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const br=d=>d.split('-').reverse().join('/');
+const now=new Date(),hoje=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
+const vivas=OFERTAS.filter(o=>o.ida>hoje);
+const pede=o=>`Oi, Luana! Vim pelo site e quero o pacote de ${o.n}, de ${br(o.ida)} a ${br(o.vol)} (${o.h}). Ainda tem vaga?`;
+
+if(vivas[0]){const o=vivas[0];$('#ban').innerHTML=`<div><h2>${o.ban}</h2><p>${o.sub}</p><button class="btn gold" data-msg="${pede(o)}">Garantir minha vaga</button></div><img src="img/${o.img}.webp" width="${o.w}" height="${o.ht}" alt="Vista de ${o.n}">`}
+else $('#sban').hidden=true;
+$('#cards').innerHTML=vivas.map(o=>`<article class="card"><div class="ph"><img src="img/${o.img}.webp" width="${o.w}" height="${o.ht}" loading="lazy" alt="${o.n}"><span class="tag">${o.tag}</span></div><div class="bd"><h3>${o.n}</h3><p class="hot">${o.h}</p><p class="dt"><svg class="i"><use href="#cal"/></svg>${br(o.ida)} a ${br(o.vol)}</p><ul class="inc">${o.inc.map(i=>`<li>${i}</li>`).join('')}</ul><div class="pr"><small>por pessoa, em 10x de</small><strong>R$ ${o.p}</strong><small>${o.t}</small><button class="btn dark" data-msg="${pede(o)}">Quero esse pacote</button></div></div></article>`).join('');
+if(!vivas.length)$('#pacotes').hidden=true;
+
+function mostra(f){$('#dest').innerHTML=DEST.filter(d=>f==='Todos'||d[3]===f).map(d=>`<button class="d${d[4]?' b':''}" data-msg="Oi, Luana! Vim pelo site e quero saber as próximas datas para ${d[0]}."><img src="img/${d[2]}.webp" alt="" loading="lazy"><span><b>${d[0]}</b>${d[1]}</span></button>`).join('')}
+$('#chips').innerHTML=['Todos','Praia','Internacional','Parque'].map((c,i)=>`<button aria-pressed="${!i}">${c}</button>`).join('');
+$('#chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('#chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));mostra(b.textContent)};
+mostra('Todos');
+
+let tipo='Pacote completo';
+function aba(t){tipo=t;$$('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));const h=t==='Só hospedagem';$('#lo').classList.toggle('off',h);$('#ori').disabled=h}
+$$('.tabs button').forEach(b=>b.onclick=()=>aba(b.dataset.t));
+$$('nav [data-tab]').forEach(a=>a.addEventListener('click',()=>aba(a.dataset.tab)));
+$('#ida').min=$('#vol').min=hoje;
+$('#ida').onchange=e=>{$('#vol').min=e.target.value||hoje;if($('#vol').value&&$('#vol').value<e.target.value)$('#vol').value=''};
+$('#sem').onchange=e=>['#ida','#vol'].forEach(i=>{$(i).disabled=e.target.checked;$(i).parentNode.classList.toggle('off',e.target.checked)});
+$('#busca').onsubmit=e=>{e.preventDefault();const v=i=>$(i).value.trim(),l=['Oi, Luana! Vim pelo site e quero um orçamento:','','O que preciso: '+tipo];
+ if(tipo!=='Só hospedagem'&&v('#ori'))l.push('Saindo de: '+v('#ori'));
+ l.push('Destino: '+(v('#des')||'quero sugestões'));
+ if($('#sem').checked||!v('#ida'))l.push('Data: ainda não defini');else l.push('Ida: '+br(v('#ida')),'Volta: '+(v('#vol')?br(v('#vol')):'a definir'));
+ l.push('Viajantes: '+v('#via'));abre(l.join('\n'))};
+
+function abre(t){$('#msg').value=t;$('#st').textContent='';
+ $('#dp').textContent=WHATS?'Confira, mude o que quiser e envie para a RP Turismo.':'Confira e mude o que quiser. O botão copia o texto e abre o Direct da RP Turismo: lá, é só colar.';
+ $('#go').textContent=WHATS?'Enviar no WhatsApp':'Copiar e abrir o Direct';$('#dlg').showModal()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-msg]');if(b)abre(b.dataset.msg)});
+$('#go').onclick=()=>{const t=$('#msg').value;
+ if(WHATS){window.open('https://wa.me/'+WHATS+'?text='+encodeURIComponent(t),'_blank','noopener');return}
+ $('#msg').select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}
+ $('#st').textContent=ok?'Mensagem copiada. Agora é só colar no Direct.':'Copie o texto acima e cole no Direct.';
+ window.open('https://ig.me/m/'+INSTA,'_blank','noopener')};
+$('.x').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===e.currentTarget)e.currentTarget.close()};
+addEventListener('scroll',()=>$('header').classList.toggle('on',scrollY>60),{passive:true});
+</script>
+</body>
+</html>
