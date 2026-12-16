@@ -45,14 +45,15 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stro
 .pv button{position:absolute;right:2px;top:50%;transform:translateY(-50%);background:none;border:0;color:inherit;font-size:22px;width:44px;height:44px}
 .strip{background:var(--cream);text-align:center;font-size:.92rem;font-weight:700;padding:8px 16px}
 
-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
-header.on{border-color:var(--line)}
+header{position:sticky;top:0;z-index:20;background:linear-gradient(#03336a,#0468b0);color:#fff;border-bottom:1px solid transparent;transition:border-color .3s}
+header.on{box-shadow:0 6px 24px rgba(3,30,66,.28)}
 .hd{display:flex;align-items:center;gap:32px;min-height:84px}
 .hd .logo img{height:40px;width:auto}
 nav{display:flex;gap:6px;margin-inline:auto}
 nav a{display:flex;align-items:center;gap:9px;min-height:48px;padding:0 14px;text-decoration:none;font-weight:700;font-size:.98rem;border-bottom:3px solid transparent;white-space:nowrap}
-nav a:hover,nav a.on{border-color:var(--gold)}
-nav svg{color:var(--goldink)}
+nav a:hover,nav a.on{border-color:var(--gold2)}
+nav svg{color:var(--gold2)}
+header :focus-visible{outline-color:#fff}
 .hd .btn{min-height:46px;padding:8px 20px;font-size:.95rem}
 
 .hero{padding-top:12px}
@@ -79,10 +80,10 @@ nav svg{color:var(--goldink)}
 .sw input:after{content:"";position:absolute;width:20px;height:20px;left:3px;top:3px;border-radius:50%;background:#fff;transition:.2s}
 .sw input:checked{background:var(--gold)}.sw input:checked:after{left:23px}
 
-.ban{display:grid;grid-template-columns:1.15fr 1fr;border-radius:28px;overflow:hidden;background:linear-gradient(100deg,#7fdcfb,#c4effd);color:var(--navy);min-height:250px;align-items:center}
+.ban{display:grid;grid-template-columns:1.15fr 1fr;border-radius:28px;overflow:hidden;background:linear-gradient(#03336a,#0468b0);color:#fff;min-height:250px;align-items:center}
 .ban>div{padding:34px 40px;display:flex;flex-direction:column;justify-content:center;gap:10px;align-items:flex-start}
 .ban h2{font-size:clamp(1.7rem,1.2rem + 2vw,2.7rem);font-weight:800}
-.ban p{color:#0b3d6e;font-size:1.1rem}
+.ban p{color:#e3f3fd;font-size:1.1rem}
 .ban .btn{margin-top:10px}
 .ban img{width:80%;height:auto;justify-self:center}
 
@@ -223,7 +224,7 @@ dialog .x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-ra
 <div class="strip">Loja nova em Nova Lima, abertura em janeiro de 2027</div>
 
 <header id="topo"><div class="w hd">
- <a class="logo" href="#topo" aria-label="Oceantour, início"><img src="img/logo.png" width="720" height="102" alt="Oceantour"></a>
+ <a class="logo" href="#topo" aria-label="Oceantour, início"><img src="img/logo-original.png" width="1441" height="213" alt="Oceantour"></a>
  <nav aria-label="Principal">
   <a href="#viagens"><svg class="i"><use href="#bag"/></svg>Viagens</a>
   <a href="#destinos"><svg class="i"><use href="#pin"/></svg>Destinos</a>
@@ -231,7 +232,7 @@ dialog .x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-ra
   <a href="#busca" data-tab="Só hospedagem"><svg class="i"><use href="#bed"/></svg>Hotéis</a>
   <a href="#shirlene"><svg class="i"><use href="#heart"/></svg>Quem somos</a>
  </nav>
- <button class="btn dark" data-msg="Oi, Shirlene! Vim pelo site e quero planejar uma viagem.">Falar com a Shirlene</button>
+ <button class="btn gold" data-msg="Oi, Shirlene! Vim pelo site e quero planejar uma viagem.">Falar com a Shirlene</button>
 </div></header>
 
 <main>
@@ -256,7 +257,7 @@ dialog .x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-ra
  </form>
 </div></section>
 
-<section style="padding-top:32px"><div class="w ban"><div><h2>A Oceantour abre as portas em janeiro</h2><p>Mais de 15 anos de turismo em Nova Lima, agora em uma loja multimarcas.</p><button class="btn dark" data-msg="Oi, Shirlene! Vim pelo site e quero ser avisado da abertura da Oceantour.">Quero ser avisado</button></div><img src="img/logo.png" width="720" height="102" alt=""></div></section>
+<section style="padding-top:32px"><div class="w ban"><div><h2>A Oceantour abre as portas em janeiro</h2><p>Mais de 15 anos de turismo em Nova Lima, agora em uma loja multimarcas.</p><button class="btn gold" data-msg="Oi, Shirlene! Vim pelo site e quero ser avisado da abertura da Oceantour.">Quero ser avisado</button></div><img src="img/logo-original.png" width="1441" height="213" alt=""></div></section>
 
 <!-- PACOTES COM PREÇO: aparece sozinho quando a lista OFERTAS, lá embaixo, for preenchida -->
 <section id="pacotes"><div class="w">
@@ -319,7 +320,7 @@ dialog .x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-ra
   <div><h3>Navegue</h3><a href="#viagens">Viagens</a><a href="#destinos">Destinos</a><a href="#shirlene">Quem somos</a><a href="#duvidas">Dúvidas</a></div>
   <div><h3>Contato</h3><!-- INCLUIR: WhatsApp, Instagram, e-mail e endereço --><p>Nova Lima, MG</p></div>
  </div>
- <div class="end"><img src="img/logo-claro.png" width="720" height="102" alt="Oceantour" loading="lazy"><span>Site e anúncios por Smart Mídias</span></div>
+ <div class="end"><img src="img/logo-original.png" width="1441" height="213" alt="Oceantour" loading="lazy"><span>Site e anúncios por Smart Mídias</span></div>
 </div></footer>
 
 <div class="mb"><a class="btn line" href="#viagens">Ver viagens</a><button class="btn gold" data-msg="Oi, Shirlene! Vim pelo site e quero um orçamento de viagem.">Orçamento</button></div>
