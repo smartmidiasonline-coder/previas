@@ -15,7 +15,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#04264f">
 <link rel="icon" href="img/icon.png">
-<link rel="preload" as="image" href="img/mar.svg">
+<link rel="preload" as="image" href="img/mar.webp" media="(min-width:761px)">
+<link rel="preload" as="image" href="img/mar-m.webp" media="(max-width:760px)">
 <style>
 @font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
 :root{--navy:#052c58;--navy2:#0a4a8f;--gold:#1492d2;--gold2:#7fdcfb;--goldink:#0a6fae;--cream:#e2f4fd;--bg:#fff;--line:#d3e3ef;--mute:#48617a;--r:24px}
@@ -55,7 +56,7 @@ nav svg{color:var(--goldink)}
 .hd .btn{min-height:46px;padding:8px 20px;font-size:.95rem}
 
 .hero{padding-top:12px}
-.box{position:relative;border-radius:36px;overflow:hidden;min-height:610px;display:flex;flex-direction:column;justify-content:flex-end;padding:40px;background:#0660a8 url(img/mar.svg) 100% 22%/cover}
+.box{position:relative;border-radius:36px;overflow:hidden;min-height:610px;display:flex;flex-direction:column;justify-content:flex-end;padding:40px;background:#0660a8 url(img/mar.webp) 100% 22%/cover}
 .box:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,26,58,.5) 0,rgba(3,26,58,0) 60%)}
 .box>*{position:relative}
 .box h1{color:#fff;font-weight:800;font-size:clamp(2.1rem,1.2rem + 3.9vw,4rem);line-height:1.04;letter-spacing:-.03em;max-width:12ch;margin-bottom:auto;text-shadow:0 2px 24px rgba(4,30,56,.35)}
@@ -128,7 +129,7 @@ nav svg{color:var(--goldink)}
 .fac p{color:var(--mute);font-size:.97rem;margin-top:4px}
 
 .lu{display:grid;grid-template-columns:400px 1fr;gap:64px;align-items:center}
-.lu .pic{border-radius:28px;overflow:hidden;aspect-ratio:4/5;background:#0660a8 url(img/mar.svg) 84% 0/auto 100%;display:flex;flex-direction:column;justify-content:flex-end;padding:30px;color:#fff}
+.lu .pic{border-radius:28px;overflow:hidden;aspect-ratio:4/5;background:#0660a8 url(img/mar.webp) 84% 0/auto 100%;display:flex;flex-direction:column;justify-content:flex-end;padding:30px;color:#fff}
 .lu .pic b{font-size:4.6rem;line-height:.95;font-weight:850;letter-spacing:-.04em}.lu .pic span{font-weight:650;font-size:1.25rem;margin-top:8px}
 .lu .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
 .lu p{margin-top:18px;max-width:56ch;font-size:1.08rem}
@@ -181,7 +182,8 @@ dialog .x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-ra
  .w{width:calc(100% - 32px)}
  nav{width:calc(100% + 32px);margin:0 -16px;padding:0 6px}
  nav a{padding:0 10px;font-size:.94rem;gap:7px}nav svg{width:21px;height:21px}
- .box{padding:26px 14px 14px;border-radius:28px;min-height:0;background-color:#03224e;background-position:88% 92px;background-size:auto 460px;background-repeat:no-repeat}
+ .box{padding:26px 14px 14px;border-radius:28px;min-height:0;background:#031a3c url(img/mar-m.webp) 62% 84px/auto 480px no-repeat}
+ .box:before{background:linear-gradient(#03163a 84px,rgba(3,22,58,0) 190px)}
  .box h1{padding:0 8px}
  .pan{padding:16px 14px 10px;border-radius:20px;margin-top:190px}
  .tabs{gap:6px;flex-wrap:nowrap}.tabs button{flex:1;padding:0 6px;justify-content:center;font-size:.9rem}.tabs svg{display:none}
