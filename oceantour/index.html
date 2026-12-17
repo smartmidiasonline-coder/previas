@@ -109,6 +109,8 @@ header :focus-visible{outline-color:#fff}
 .pr strong{display:block}.pr strong em{font-style:normal;font-size:1.1rem;font-weight:700;letter-spacing:0}
 .card .bd .pr .btn{margin-top:14px}.card .bd .hot{margin:2px 0 0}.card .bd .dt{margin:12px 0;color:var(--navy)}
 .pr .btn{width:100%;margin-top:14px}
+#cards .ph{aspect-ratio:4/3}#cards .ph:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(rgba(3,26,58,0),rgba(3,26,58,.82))}
+#cards .ph h3{position:absolute;z-index:1;left:22px;right:22px;bottom:16px;color:#fff;font-size:2rem;font-weight:800;letter-spacing:-.03em;line-height:1.05}#cards .tag{z-index:1}#cards .card{box-shadow:0 14px 40px rgba(5,44,88,.12)}
 .note{color:var(--mute);font-size:.92rem;margin-top:18px;max-width:80ch}
 
 .chips{display:flex;gap:8px;flex-wrap:wrap}
@@ -340,12 +342,12 @@ const VENDEDORAS=[['Shirlene','5531988077030'],['Priscila','5531983685290']];
 /* PACOTES: a oferta sai do ar sozinha no dia do embarque (campo "ida"). */
 const OFERTAS=[
  /* q = texto antes do preço | x = parcelas | p = valor da parcela | t = total */
- {n:'Maceió',tag:'7 noites',ida:'2027-03-02',vol:'2027-03-09',h:'Moriah Maceió Beach Hotel, 2 estrelas',inc:['Voo direto Azul, saindo de Belo Horizonte','Café da manhã','Traslado aeroporto, hotel e aeroporto','Passeio Maceió e Litoral Sul'],q:'por pessoa, a partir de',x:'12x',p:'205,00',t:'Total de R$ 2.460,00 por pessoa, em apartamento duplo',img:'mar',w:2000,ht:1125},
- {n:'Gramado',tag:'4 noites',ida:'2027-05-13',vol:'2027-05-17',h:'Wyndham Gramado Termas',inc:['Passagens aéreas de ida e volta','Ida das 15h20 às 17h40, volta das 17h35 às 19h45','Café da manhã','Traslado regular entre o aeroporto de Porto Alegre e Gramado/Canela'],q:'para 2 adultos, em',x:'10x',p:'393,21',t:'Total de R$ 3.932,12 para 2 adultos',img:'gramado',w:640,ht:478},
- {n:'Jericoacoara',tag:'7 noites',ida:'2027-05-24',vol:'2027-05-31',h:'Pousada Numei de Jeri, 3 estrelas',inc:['Voo com conexão Gol, saindo de Belo Horizonte','Mala de 23 kg','Café da manhã','Traslado aeroporto, hotel e aeroporto'],q:'por pessoa, a partir de',x:'12x',p:'256,00',t:'Total de R$ 3.072,00 por pessoa, em apartamento duplo',img:'jericoacoara',w:558,ht:463}
+ {n:'Maceió',tag:'7 noites',ida:'2027-03-02',vol:'2027-03-09',h:'Moriah Maceió Beach Hotel, 2 estrelas',inc:['Voo direto Azul, saindo de Belo Horizonte','Café da manhã','Traslado aeroporto, hotel e aeroporto','Passeio Maceió e Litoral Sul'],q:'por pessoa, a partir de',x:'12x',p:'205,00',t:'Total de R$ 2.460,00 por pessoa, em apartamento duplo',img:'pacote-maceio',alt:'Vista aérea de Maceió, com o mar verde e os recifes',w:1100,ht:825},
+ {n:'Gramado',tag:'4 noites',ida:'2027-05-13',vol:'2027-05-17',h:'Wyndham Gramado Termas',inc:['Passagens aéreas de ida e volta','Ida das 15h20 às 17h40, volta das 17h35 às 19h45','Café da manhã','Traslado regular entre o aeroporto de Porto Alegre e Gramado/Canela'],q:'para 2 adultos, em',x:'10x',p:'393,21',t:'Total de R$ 3.932,12 para 2 adultos',img:'pacote-gramado',alt:'Pórtico de entrada de Gramado, com flores na avenida',w:1100,ht:825},
+ {n:'Jericoacoara',tag:'7 noites',ida:'2027-05-24',vol:'2027-05-31',h:'Pousada Numei de Jeri, 3 estrelas',inc:['Voo com conexão Gol, saindo de Belo Horizonte','Mala de 23 kg','Café da manhã','Traslado aeroporto, hotel e aeroporto'],q:'por pessoa, a partir de',x:'12x',p:'256,00',t:'Total de R$ 3.072,00 por pessoa, em apartamento duplo',img:'pacote-jericoacoara',alt:'Redes dentro da água cristalina em Jericoacoara',w:1100,ht:825}
 ];
 const DEST=[
- ['Porto Seguro','Bahia','porto-seguro','Praia',1],['Jericoacoara','Ceará','jericoacoara','Praia'],['Natal','Rio Grande do Norte','natal','Praia'],
+ ['Porto Seguro','Bahia','porto-seguro','Praia',1],['Jericoacoara','Ceará','pacote-jericoacoara','Praia'],['Natal','Rio Grande do Norte','natal','Praia'],
  ['Beto Carrero','Santa Catarina','beto-carrero','Parque'],['João Pessoa','Paraíba','joao-pessoa','Praia'],['Punta del Este','Uruguai','punta-del-este','Internacional',1]
 ];
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -354,7 +356,7 @@ const now=new Date(),hoje=[now.getFullYear(),String(now.getMonth()+1).padStart(2
 const vivas=OFERTAS.filter(o=>o.ida>hoje);
 const pede=o=>`Oi! Vim pelo site e quero o pacote de ${o.n}, de ${br(o.ida)} a ${br(o.vol)} (${o.h}). Ainda tem vaga?`;
 
-$('#cards').innerHTML=vivas.map(o=>`<article class="card"><div class="ph"><img src="img/${o.img}.webp" width="${o.w}" height="${o.ht}" loading="lazy" alt="${o.n}"><span class="tag">${o.tag}</span></div><div class="bd"><h3>${o.n}</h3><p class="hot">${o.h}</p><p class="dt"><svg class="i"><use href="#cal"/></svg>${br(o.ida)} a ${br(o.vol)}</p><ul class="inc">${o.inc.map(i=>`<li>${i}</li>`).join('')}</ul><div class="pr"><small>${o.q}</small><strong><em>${o.x} de</em> R$ ${o.p}</strong><small>${o.t}</small><button class="btn dark" data-msg="${pede(o)}">Quero esse pacote</button></div></div></article>`).join('');
+$('#cards').innerHTML=vivas.map(o=>`<article class="card"><div class="ph"><img src="img/${o.img}.webp" width="${o.w}" height="${o.ht}" loading="lazy" alt="${o.alt||o.n}"><span class="tag">${o.tag}</span><h3>${o.n}</h3></div><div class="bd"><p class="hot">${o.h}</p><p class="dt"><svg class="i"><use href="#cal"/></svg>${br(o.ida)} a ${br(o.vol)}</p><ul class="inc">${o.inc.map(i=>`<li>${i}</li>`).join('')}</ul><div class="pr"><small>${o.q}</small><strong><em>${o.x} de</em> R$ ${o.p}</strong><small>${o.t}</small><button class="btn dark" data-msg="${pede(o)}">Quero esse pacote</button></div></div></article>`).join('');
 if(!vivas.length){$('#pacotes').hidden=true;$$('a[href="#pacotes"]').forEach(a=>a.href='#viagens')}
 
 function mostra(f){$('#dest').innerHTML=DEST.filter(d=>f==='Todos'||d[3]===f).map(d=>`<button class="d${d[4]?' b':''}" data-msg="Oi! Vim pelo site e quero saber as próximas datas para ${d[0]}."><img src="img/${d[2]}.webp" alt="" loading="lazy"><span><b>${d[0]}</b>${d[1]}</span></button>`).join('')}
