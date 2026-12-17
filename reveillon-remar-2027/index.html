@@ -32,7 +32,6 @@ h2{font-size:20px}
 .pot h2{color:var(--blue)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:12px 0 0;padding:0}
 .chips li{display:flex;align-items:center;min-height:40px;background:var(--tint);border-radius:8px;padding:0 13px;font-weight:700;font-size:17px;overflow-wrap:anywhere}
-#p1 li{background:var(--blue);color:#fff}
 .chips button{background:none;color:var(--blue);font-size:20px;line-height:1;min-width:44px;min-height:44px;padding:0;margin-right:-13px}
 form{display:flex;gap:8px;margin-top:14px}
 input{flex:1;background:#fff;color:var(--ink);border:1.5px solid #6f93ad;padding:0 14px}
@@ -46,12 +45,11 @@ input::placeholder{color:#587083}
 </style>
 <section id="edit">
 <div class="pots">
-<div class="pot"><h2>Pote 1: cabeças de chave</h2><ul class="chips" id="p1"></ul></div>
-<div class="pot"><h2 id="p2h">Pote 2</h2><ul class="chips" id="p2"></ul>
+<div class="pot"><h2 id="p2h">Participantes</h2><ul class="chips" id="p2"></ul>
 <form id="f" hidden><input id="nome" aria-label="Nome de mais alguém" placeholder="Incluir mais alguém" autocomplete="off" enterkeyhint="done"><button id="add">Incluir</button></form>
 <p id="msg" role="status"></p></div>
 </div>
-<p class="rule">Sorteio dirigido: tem cabeças de chave e regras de quem fica na mesma equipe.</p>
+<p class="rule">Sorteio dirigido: tem regras de quem fica na mesma equipe.</p>
 <button class="go" id="go">Sortear</button>
 <button class="link" id="ed">Editar nomes</button>
 <button class="link" id="reset" hidden>Voltar pra lista original</button>
@@ -79,18 +77,18 @@ input::placeholder{color:#587083}
 <article class="team"><header><span class="big">Dia 2</span><small>sábado</small></header><ol id="t1"></ol></article>
 </section>
 <section id="after" hidden>
-<p id="info"></p><p>Sorteio dirigido, com cabeças de chave e regras de equipe</p>
+<p id="info"></p><p>Sorteio dirigido, com regras de equipe</p>
 <button class="go" id="copy">Copiar pro WhatsApp</button>
 <div id="txt" hidden></div>
-<div class="row"><button id="again">Sortear de novo</button><button id="change">Voltar pros potes</button></div>
+<div class="row"><button id="again">Sortear de novo</button><button id="change">Voltar pro pote</button></div>
 </section>
 </main>
 <script>
 {
 const $=i=>document.getElementById(i),KEY='reveillon-remar-2027';
 const BASE=()=>({teams:[
- {l:'Angela',m:['Orlando','Lena','Tatiane','Iomar','Cassinha','Robson']},
- {l:'Geralda',m:['Bel','Matheus','Yara','Raquel','Princia','Guilherme']}],
+ {m:['Angela','Orlando','Lena','Tatiane','Iomar','Cassinha','Robson']},
+ {m:['Geralda','Bel','Matheus','Yara','Raquel','Princia','Guilherme']}],
  pool:['Lucas + Shayane']});
 let s={...BASE(),res:null,n:0,when:''},busy=false;
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -100,22 +98,21 @@ const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],
 const people=g=>g.split('+').map(x=>x.trim()).filter(Boolean);
 // sorteia a equipe de cada grupo, buscando o maior equilíbrio, e depois o dia de cada equipe
 const draw=()=>{let best,bd=1e9;
- for(let k=0;k<400;k++){const t=s.teams.map(x=>({l:x.l,m:[...x.m],d:[]})),z=x=>x.m.length+x.d.length;
+ for(let k=0;k<400;k++){const t=s.teams.map(x=>({m:[...x.m],d:[]})),z=x=>x.m.length+x.d.length;
   for(const g of shuffle(s.pool)){const d=z(t[0])-z(t[1]);t[d<0?0:d>0?1:rnd(2)].d.push(...people(g))}
   const d=Math.abs(z(t[0])-z(t[1]));if(d<bd){bd=d;best=t}}
  return shuffle(best)};
 
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch{}};
 const el=(t,txt,c)=>{const e=document.createElement(t);if(txt!=null)e.textContent=txt;if(c)e.className=c;return e};
-const row=(t,tag)=>{const e=el('li',t);if(tag)e.append(el('span',tag));return e};
+const row=t=>el('li',t);
 const all=()=>[...s.teams.flatMap(t=>t.m),...s.pool.flatMap(people)].sort((a,b)=>a.localeCompare(b,'pt-BR'));
 const drop=n=>{s.teams.forEach(t=>t.m=t.m.filter(x=>x!==n));s.pool=s.pool.map(g=>people(g).filter(x=>x!==n).join(' + ')).filter(Boolean);save();render()};
-const rows=x=>[row(x.l,'cabeça de chave'),...[...x.m,...x.d].map(n=>row(n))];
+const rows=x=>[...x.m,...x.d].map(n=>row(n));
 let editing=false;
 const render=()=>{
  $('edit').hidden=!!s.res||busy;$('after').hidden=!s.res||busy;$('teams').hidden=!s.res&&!busy;
- $('p1').replaceChildren(...s.teams.map(t=>el('li',t.l)));
- $('p2h').textContent=`Pote 2: ${all().length} participantes`;
+ $('p2h').textContent=`${all().length} participantes`;
  $('p2').replaceChildren(...all().map(n=>{const e=el('li',n);if(editing){const b=el('button','×');b.setAttribute('aria-label','Tirar '+n);b.onclick=()=>drop(n);e.append(b)}return e}));
  $('f').hidden=!editing;$('ed').textContent=editing?'Pronto':'Editar nomes';
  const b=BASE();$('reset').hidden=!editing||JSON.stringify([s.teams,s.pool])===JSON.stringify([b.teams,b.pool]);
@@ -124,7 +121,7 @@ const render=()=>{
  $('txt').hidden=true;$('copy').textContent='Copiar pro WhatsApp'};
 
 $('f').onsubmit=e=>{e.preventDefault();
- const have=new Set([...s.teams.flatMap(t=>[t.l,...t.m]),...s.pool.flatMap(people)].map(x=>x.toLowerCase())),dup=[];
+ const have=new Set([...s.teams.flatMap(t=>t.m),...s.pool.flatMap(people)].map(x=>x.toLowerCase())),dup=[];
  for(const raw of $('nome').value.split(/[,;\n]/)){const p=people(raw);if(!p.length)continue;
   const low=p.map(x=>x.toLowerCase());
   if(low.some(x=>have.has(x))||new Set(low).size<low.length){dup.push(p.join(' + '));continue}
@@ -141,22 +138,22 @@ const run=async()=>{if(busy)return;busy=true;editing=false;
  const res=draw();s.res=null;[0,1].forEach(i=>$('t'+i).replaceChildren());render();
  $('stage').hidden=false;$('stage').scrollIntoView({block:'start',behavior:calm?'auto':'smooth'});
  for(const c of[3,2,1]){show('Preparando o sorteio',c);await wait(850)}
- for(const i of[0,1]){show(`Cabeça de chave do ${['dia 1º','dia 2'][i]}`,'');await spin(shuffle(res.map(x=>x.l)),res[i].l);$('t'+i).append(row(res[i].l,'cabeça de chave'));await wait(500)}
  let left=all();
- for(const [n,i] of shuffle(res.flatMap((x,i)=>[...x.m,...x.d].map(n=>[n,i])))){$('what').textContent='Pote 2';await spin(shuffle(left),n);
+ for(const [n,i] of shuffle(res.flatMap((x,i)=>[...x.m,...x.d].map(n=>[n,i])))){$('what').textContent='Saiu do pote';await spin(shuffle(left),n);
   $('what').textContent=n+' trabalha no '+['dia 1º','dia 2'][i];$('t'+i).append(row(n));left=left.filter(x=>x!==n);await wait(450)}
  await wait(500);$('stage').hidden=true;
- s.res=res.map(x=>({l:x.l,m:[],d:[...$('t'+res.indexOf(x)).children].slice(1).map(e=>e.textContent)}));
+ s.res=res.map(x=>({m:[],d:[...$('t'+res.indexOf(x)).children].map(e=>e.textContent)}));
  s.n++;s.when=new Date().toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}).replace(', ',' às ');
  busy=false;save();render()};
 $('go').onclick=run;$('again').onclick=run;
 $('change').onclick=()=>{s.res=null;save();render()};
-const text=()=>'*RÉVEILLON REMAR 2027*\nSorteio dirigido das equipes de trabalho (com cabeças de chave e regras de equipe)\n\n'+s.res.map((x,i)=>`*${['Dia 1º (sexta)','Dia 2 (sábado)'][i]}*\n• ${x.l} (cabeça de chave)\n${[...x.m,...x.d].map(n=>'• '+n).join('\n')}`).join('\n\n');
+const text=()=>'*RÉVEILLON REMAR 2027*\nSorteio dirigido das equipes de trabalho (com regras de equipe)\n\n'+s.res.map((x,i)=>`*${['Dia 1º (sexta)','Dia 2 (sábado)'][i]}*\n${[...x.m,...x.d].map(n=>'• '+n).join('\n')}`).join('\n\n');
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text());$('copy').textContent='Copiado! Agora é só colar no grupo'}
  catch{$('txt').textContent=text();$('txt').hidden=false;$('copy').textContent='Segura no texto abaixo pra copiar'}};
 
+const flat=x=>x.l?{m:[x.l,...x.m],d:x.d||[]}:x;
 const start=d=>{let o=d?.teams?d:null;if(!o)try{o=JSON.parse(localStorage.getItem(KEY))}catch{}
- if(Array.isArray(o?.teams)&&Array.isArray(o.pool))s={teams:o.teams,pool:o.pool,res:o.res||null,n:o.n||0,when:o.when||''};
+ if(Array.isArray(o?.teams)&&Array.isArray(o.pool))s={teams:o.teams.map(t=>({m:flat(t).m})),pool:o.pool,res:o.res?o.res.map(flat):null,n:o.n||0,when:o.when||''};
  if(d?.typed)$('nome').value=d.typed;render()};
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({...s,typed:$('nome').value}));
 render();hot?.ready?hot.ready(start):start(hot?.data);
