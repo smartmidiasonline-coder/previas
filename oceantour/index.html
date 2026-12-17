@@ -106,6 +106,8 @@ header :focus-visible{outline-color:#fff}
 .pr{margin-top:auto;border-top:1px dashed var(--line);padding-top:16px;font-variant-numeric:tabular-nums}
 .pr small{color:var(--mute);font-size:.92rem;display:block}
 .pr strong{font-family:Figtree,sans-serif;font-size:2rem;font-weight:800;letter-spacing:-.03em;line-height:1.15}
+.pr strong{display:block}.pr strong em{font-style:normal;font-size:1.1rem;font-weight:700;letter-spacing:0}
+.card .bd .pr .btn{margin-top:14px}.card .bd .hot{margin:2px 0 0}.card .bd .dt{margin:12px 0;color:var(--navy)}
 .pr .btn{width:100%;margin-top:14px}
 .note{color:var(--mute);font-size:.92rem;margin-top:18px;max-width:80ch}
 
@@ -163,7 +165,7 @@ dialog::backdrop{background:rgba(4,24,46,.62)}
 dialog h2{font-size:1.5rem;padding-right:44px}
 dialog p{color:var(--mute);margin:10px 0 16px}
 dialog textarea{width:100%;min-height:210px;border:1.5px solid var(--line);border-radius:16px;padding:16px;background:var(--bg);resize:vertical;font-size:16px;line-height:1.5}
-dialog .btn{width:100%;margin-top:14px}
+dialog textarea{min-height:170px}.vd{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}.vd .btn{min-height:64px;padding:10px 14px;line-height:1.2;text-align:left}.vd small{display:block;font-weight:500;font-size:.85rem}.vd svg{flex:none}
 dialog .x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-radius:50%;border:0;background:var(--bg);font-size:24px;line-height:1}
 #st{min-height:1.5em;margin:10px 0 0;font-size:.95rem}
 
@@ -226,13 +228,13 @@ dialog .x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-ra
 <header id="topo"><div class="w hd">
  <a class="logo" href="#topo" aria-label="Oceantour, início"><img src="img/logo-original.png" width="1441" height="213" alt="Oceantour"></a>
  <nav aria-label="Principal">
-  <a href="#viagens"><svg class="i"><use href="#bag"/></svg>Viagens</a>
+  <a href="#pacotes"><svg class="i"><use href="#bag"/></svg>Pacotes</a>
   <a href="#destinos"><svg class="i"><use href="#pin"/></svg>Destinos</a>
   <a href="#busca" data-tab="Só passagem"><svg class="i"><use href="#plane"/></svg>Passagens</a>
   <a href="#busca" data-tab="Só hospedagem"><svg class="i"><use href="#bed"/></svg>Hotéis</a>
   <a href="#shirlene"><svg class="i"><use href="#heart"/></svg>Quem somos</a>
  </nav>
- <button class="btn gold" data-msg="Oi, Shirlene! Vim pelo site e quero planejar uma viagem.">Falar com a Shirlene</button>
+ <button class="btn gold" data-msg="Oi! Vim pelo site e quero planejar uma viagem.">Falar no WhatsApp</button>
 </div></header>
 
 <main>
@@ -257,21 +259,21 @@ dialog .x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-ra
  </form>
 </div></section>
 
-<section style="padding-top:32px"><div class="w ban"><div><h2>A Oceantour abre as portas em janeiro</h2><p>Mais de 15 anos de turismo em Nova Lima, agora em uma loja multimarcas.</p><button class="btn gold" data-msg="Oi, Shirlene! Vim pelo site e quero ser avisado da abertura da Oceantour.">Quero ser avisado</button></div><img src="img/logo-original.png" width="1441" height="213" alt=""></div></section>
+<section style="padding-top:32px"><div class="w ban"><div><h2>A Oceantour abre as portas em janeiro</h2><p>Mais de 15 anos de turismo em Nova Lima, agora em uma loja multimarcas.</p><button class="btn gold" data-msg="Oi! Vim pelo site e quero ser avisado da abertura da Oceantour.">Quero ser avisado</button></div><img src="img/logo-original.png" width="1441" height="213" alt=""></div></section>
 
 <!-- PACOTES COM PREÇO: aparece sozinho quando a lista OFERTAS, lá embaixo, for preenchida -->
 <section id="pacotes"><div class="w">
  <div class="top"><div><h2>Pacotes com data marcada</h2><p>Escolheu, é só chamar.</p></div></div>
  <div class="cards" id="cards"></div>
- <p class="note">Valores sujeitos a disponibilidade e alteração sem aviso prévio.</p>
+ <p class="note">Sujeito a disponibilidade e alteração sem aviso prévio. Consulte condições e outras datas de saída.</p>
 </div></section>
 
 <section id="viagens"><div class="w">
  <div class="top"><div><h2>Que viagem combina com você?</h2><p>Escolha um estilo e conte o que imagina. A Shirlene monta as opções.</p></div></div>
  <div class="cards">
-  <article class="card"><div class="ph"><img src="img/noronha.webp" width="523" height="471" loading="lazy" alt="Mar azul e rochedos em Fernando de Noronha"></div><div class="bd"><h3>Praia e descanso</h3><p>Nordeste, ilhas e resorts para ir a dois, com a família ou com os amigos.</p><button class="btn dark" data-msg="Oi, Shirlene! Vim pelo site e quero ideias de viagem de praia.">Quero praia</button></div></article>
-  <article class="card"><div class="ph"><img src="img/gramado.webp" width="640" height="478" loading="lazy" alt="Construção de pedra ao pôr do sol em Gramado"></div><div class="bd"><h3>Serra e friozinho</h3><p>Gramado e região, para quem gosta de passeio, boa mesa e clima de inverno.</p><button class="btn dark" data-msg="Oi, Shirlene! Vim pelo site e quero ideias de viagem de serra.">Quero serra</button></div></article>
-  <article class="card"><div class="ph"><img src="img/santiago.webp" width="608" height="429" loading="lazy" alt="Santiago, no Chile, com a cordilheira nevada ao fundo"></div><div class="bd"><h3>Viagem internacional</h3><p>Da primeira saída do Brasil à viagem dos sonhos, com ajuda em cada etapa.</p><button class="btn dark" data-msg="Oi, Shirlene! Vim pelo site e quero ideias de viagem internacional.">Quero ir para fora</button></div></article>
+  <article class="card"><div class="ph"><img src="img/noronha.webp" width="523" height="471" loading="lazy" alt="Mar azul e rochedos em Fernando de Noronha"></div><div class="bd"><h3>Praia e descanso</h3><p>Nordeste, ilhas e resorts para ir a dois, com a família ou com os amigos.</p><button class="btn dark" data-msg="Oi! Vim pelo site e quero ideias de viagem de praia.">Quero praia</button></div></article>
+  <article class="card"><div class="ph"><img src="img/gramado.webp" width="640" height="478" loading="lazy" alt="Construção de pedra ao pôr do sol em Gramado"></div><div class="bd"><h3>Serra e friozinho</h3><p>Gramado e região, para quem gosta de passeio, boa mesa e clima de inverno.</p><button class="btn dark" data-msg="Oi! Vim pelo site e quero ideias de viagem de serra.">Quero serra</button></div></article>
+  <article class="card"><div class="ph"><img src="img/santiago.webp" width="608" height="429" loading="lazy" alt="Santiago, no Chile, com a cordilheira nevada ao fundo"></div><div class="bd"><h3>Viagem internacional</h3><p>Da primeira saída do Brasil à viagem dos sonhos, com ajuda em cada etapa.</p><button class="btn dark" data-msg="Oi! Vim pelo site e quero ideias de viagem internacional.">Quero ir para fora</button></div></article>
  </div>
 </div></section>
 
@@ -294,7 +296,7 @@ dialog .x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-ra
  <div><h2>Quem cuida da sua viagem é a Shirlene</h2>
  <p>São mais de 15 anos ajudando gente de Nova Lima e região a viajar. A Oceantour nasce dessa história, agora com marca própria.</p>
  <p>Por ser uma loja multimarcas, ela pode comparar opções de operadoras diferentes e indicar a que faz mais sentido para você, para o seu bolso e para a sua data.</p>
- <button class="btn dark" data-msg="Oi, Shirlene! Vim pelo site e quero planejar uma viagem.">Planejar com a Shirlene</button></div>
+ <button class="btn dark" data-msg="Oi! Vim pelo site e quero planejar uma viagem.">Planejar minha viagem</button></div>
 </div></section>
 
 <section><div class="w">
@@ -316,28 +318,31 @@ dialog .x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-ra
 
 <footer><div class="w">
  <div class="ft">
-  <div><h2>Para onde vai ser a próxima?</h2><button class="btn gold" data-msg="Oi, Shirlene! Vim pelo site e quero um orçamento de viagem.">Pedir orçamento</button></div>
-  <div><h3>Navegue</h3><a href="#viagens">Viagens</a><a href="#destinos">Destinos</a><a href="#shirlene">Quem somos</a><a href="#duvidas">Dúvidas</a></div>
-  <div><h3>Contato</h3><!-- INCLUIR: WhatsApp, Instagram, e-mail e endereço --><p>Nova Lima, MG</p></div>
+  <div><h2>Para onde vai ser a próxima?</h2><button class="btn gold" data-msg="Oi! Vim pelo site e quero um orçamento de viagem.">Pedir orçamento</button></div>
+  <div><h3>Navegue</h3><a href="#pacotes">Pacotes</a><a href="#viagens">Viagens</a><a href="#destinos">Destinos</a><a href="#shirlene">Quem somos</a><a href="#duvidas">Dúvidas</a></div>
+  <div><h3>Contato</h3><a href="https://wa.me/5531988077030" target="_blank" rel="noopener">Shirlene: (31) 98807-7030</a><a href="https://wa.me/5531983685290" target="_blank" rel="noopener">Priscila: (31) 98368-5290</a><!-- INCLUIR: Instagram, e-mail e endereço --><p>Nova Lima, MG</p></div>
  </div>
  <div class="end"><img src="img/logo-original.png" width="1441" height="213" alt="Oceantour" loading="lazy"><span>Site e anúncios por Smart Mídias</span></div>
 </div></footer>
 
-<div class="mb"><a class="btn line" href="#viagens">Ver viagens</a><button class="btn gold" data-msg="Oi, Shirlene! Vim pelo site e quero um orçamento de viagem.">Orçamento</button></div>
+<div class="mb"><a class="btn line" href="#pacotes">Ver pacotes</a><button class="btn gold" data-msg="Oi! Vim pelo site e quero um orçamento de viagem.">Orçamento</button></div>
 
 <dialog id="dlg" aria-labelledby="dt"><button class="x" type="button" aria-label="Fechar">×</button>
- <h2 id="dt">Sua mensagem está pronta</h2><p id="dp"></p>
+ <h2 id="dt">Com quem você quer falar?</h2><p>Sua mensagem já está pronta. Mude o que quiser e escolha quem vai atender você.</p>
  <textarea id="msg" aria-label="Mensagem"></textarea>
- <button class="btn gold" id="go" type="button"></button><p id="st" role="status"></p>
+ <div class="vd" id="vd"></div>
 </dialog>
 
 <script>
-/* TROCAR AQUI: WhatsApp da Oceantour com 55 + DDD, só números. Vazio = o botão só copia a mensagem. */
-const WHATS='';
+/* WHATSAPP: nome e número (55 + DDD + número, só dígitos) de quem atende */
+const VENDEDORAS=[['Shirlene','5531988077030'],['Priscila','5531983685290']];
 
 /* PACOTES: a oferta sai do ar sozinha no dia do embarque (campo "ida"). */
 const OFERTAS=[
- /* modelo: {n:'Destino',tag:'5 noites',ida:'2027-03-10',vol:'2027-03-15',h:'Nome do hotel',inc:['Aéreo de ida e volta','Café da manhã'],x:'10x',p:'000,00',t:'ou R$ 0.000,00 por pessoa',img:'noronha',w:523,ht:471} */
+ /* q = texto antes do preço | x = parcelas | p = valor da parcela | t = total */
+ {n:'Maceió',tag:'7 noites',ida:'2027-03-02',vol:'2027-03-09',h:'Moriah Maceió Beach Hotel, 2 estrelas',inc:['Voo direto Azul, saindo de Belo Horizonte','Café da manhã','Traslado aeroporto, hotel e aeroporto','Passeio Maceió e Litoral Sul'],q:'por pessoa, a partir de',x:'12x',p:'205,00',t:'Total de R$ 2.460,00 por pessoa, em apartamento duplo',img:'mar',w:2000,ht:1125},
+ {n:'Gramado',tag:'4 noites',ida:'2027-05-13',vol:'2027-05-17',h:'Wyndham Gramado Termas',inc:['Passagens aéreas de ida e volta','Ida das 15h20 às 17h40, volta das 17h35 às 19h45','Café da manhã','Traslado regular entre o aeroporto de Porto Alegre e Gramado/Canela'],q:'para 2 adultos, em',x:'10x',p:'393,21',t:'Total de R$ 3.932,12 para 2 adultos',img:'gramado',w:640,ht:478},
+ {n:'Jericoacoara',tag:'7 noites',ida:'2027-05-24',vol:'2027-05-31',h:'Pousada Numei de Jeri, 3 estrelas',inc:['Voo com conexão Gol, saindo de Belo Horizonte','Mala de 23 kg','Café da manhã','Traslado aeroporto, hotel e aeroporto'],q:'por pessoa, a partir de',x:'12x',p:'256,00',t:'Total de R$ 3.072,00 por pessoa, em apartamento duplo',img:'jericoacoara',w:558,ht:463}
 ];
 const DEST=[
  ['Porto Seguro','Bahia','porto-seguro','Praia',1],['Jericoacoara','Ceará','jericoacoara','Praia'],['Natal','Rio Grande do Norte','natal','Praia'],
@@ -347,12 +352,12 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const br=d=>d.split('-').reverse().join('/');
 const now=new Date(),hoje=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
 const vivas=OFERTAS.filter(o=>o.ida>hoje);
-const pede=o=>`Oi, Shirlene! Vim pelo site e quero o pacote de ${o.n}, de ${br(o.ida)} a ${br(o.vol)} (${o.h}). Ainda tem vaga?`;
+const pede=o=>`Oi! Vim pelo site e quero o pacote de ${o.n}, de ${br(o.ida)} a ${br(o.vol)} (${o.h}). Ainda tem vaga?`;
 
-$('#cards').innerHTML=vivas.map(o=>`<article class="card"><div class="ph"><img src="img/${o.img}.webp" width="${o.w}" height="${o.ht}" loading="lazy" alt="${o.n}"><span class="tag">${o.tag}</span></div><div class="bd"><h3>${o.n}</h3><p class="hot">${o.h}</p><p class="dt"><svg class="i"><use href="#cal"/></svg>${br(o.ida)} a ${br(o.vol)}</p><ul class="inc">${o.inc.map(i=>`<li>${i}</li>`).join('')}</ul><div class="pr"><small>por pessoa, em ${o.x} de</small><strong>R$ ${o.p}</strong><small>${o.t}</small><button class="btn dark" data-msg="${pede(o)}">Quero esse pacote</button></div></div></article>`).join('');
-if(!vivas.length)$('#pacotes').hidden=true;
+$('#cards').innerHTML=vivas.map(o=>`<article class="card"><div class="ph"><img src="img/${o.img}.webp" width="${o.w}" height="${o.ht}" loading="lazy" alt="${o.n}"><span class="tag">${o.tag}</span></div><div class="bd"><h3>${o.n}</h3><p class="hot">${o.h}</p><p class="dt"><svg class="i"><use href="#cal"/></svg>${br(o.ida)} a ${br(o.vol)}</p><ul class="inc">${o.inc.map(i=>`<li>${i}</li>`).join('')}</ul><div class="pr"><small>${o.q}</small><strong><em>${o.x} de</em> R$ ${o.p}</strong><small>${o.t}</small><button class="btn dark" data-msg="${pede(o)}">Quero esse pacote</button></div></div></article>`).join('');
+if(!vivas.length){$('#pacotes').hidden=true;$$('a[href="#pacotes"]').forEach(a=>a.href='#viagens')}
 
-function mostra(f){$('#dest').innerHTML=DEST.filter(d=>f==='Todos'||d[3]===f).map(d=>`<button class="d${d[4]?' b':''}" data-msg="Oi, Shirlene! Vim pelo site e quero saber as próximas datas para ${d[0]}."><img src="img/${d[2]}.webp" alt="" loading="lazy"><span><b>${d[0]}</b>${d[1]}</span></button>`).join('')}
+function mostra(f){$('#dest').innerHTML=DEST.filter(d=>f==='Todos'||d[3]===f).map(d=>`<button class="d${d[4]?' b':''}" data-msg="Oi! Vim pelo site e quero saber as próximas datas para ${d[0]}."><img src="img/${d[2]}.webp" alt="" loading="lazy"><span><b>${d[0]}</b>${d[1]}</span></button>`).join('')}
 $('#chips').innerHTML=['Todos','Praia','Internacional','Parque'].map((c,i)=>`<button aria-pressed="${!i}">${c}</button>`).join('');
 $('#chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('#chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));mostra(b.textContent)};
 mostra('Todos');
@@ -364,20 +369,18 @@ $$('nav [data-tab]').forEach(a=>a.addEventListener('click',()=>aba(a.dataset.tab
 $('#ida').min=$('#vol').min=hoje;
 $('#ida').onchange=e=>{$('#vol').min=e.target.value||hoje;if($('#vol').value&&$('#vol').value<e.target.value)$('#vol').value=''};
 $('#sem').onchange=e=>['#ida','#vol'].forEach(i=>{$(i).disabled=e.target.checked;$(i).parentNode.classList.toggle('off',e.target.checked)});
-$('#busca').onsubmit=e=>{e.preventDefault();const v=i=>$(i).value.trim(),l=['Oi, Shirlene! Vim pelo site e quero um orçamento:','','O que preciso: '+tipo];
+$('#busca').onsubmit=e=>{e.preventDefault();const v=i=>$(i).value.trim(),l=['Oi! Vim pelo site e quero um orçamento:','','O que preciso: '+tipo];
  if(tipo!=='Só hospedagem'&&v('#ori'))l.push('Saindo de: '+v('#ori'));
  l.push('Destino: '+(v('#des')||'quero sugestões'));
  if($('#sem').checked||!v('#ida'))l.push('Data: ainda não defini');else l.push('Ida: '+br(v('#ida')),'Volta: '+(v('#vol')?br(v('#vol')):'a definir'));
  l.push('Viajantes: '+v('#via'));abre(l.join('\n'))};
 
-function abre(t){$('#msg').value=t;$('#st').textContent='';
- $('#dp').textContent=WHATS?'Confira, mude o que quiser e envie para a Oceantour.':'Confira e mude o que quiser. No site oficial, este botão abre o WhatsApp da Oceantour.';
- $('#go').textContent=WHATS?'Enviar no WhatsApp':'Copiar mensagem';$('#dlg').showModal()}
+$('#vd').innerHTML=VENDEDORAS.map(v=>`<a class="btn dark" target="_blank" rel="noopener"><svg class="i"><use href="#chat"/></svg><span><small>Falar com a</small>${v[0]}</span></a>`).join('');
+/* cada botão leva a mensagem da caixa, já com o nome da vendedora */
+function links(){const t=$('#msg').value;$$('#vd a').forEach((a,i)=>{const[n,z]=VENDEDORAS[i];a.href='https://wa.me/'+z+'?text='+encodeURIComponent(t.replace(/^Oi!/,`Oi, ${n}!`))})}
+function abre(t){$('#msg').value=t;links();$('#dlg').showModal()}
+$('#msg').oninput=links;
 document.addEventListener('click',e=>{const b=e.target.closest('[data-msg]');if(b)abre(b.dataset.msg)});
-$('#go').onclick=()=>{const t=$('#msg').value;
- if(WHATS){window.open('https://wa.me/'+WHATS+'?text='+encodeURIComponent(t),'_blank','noopener');return}
- $('#msg').select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}
- $('#st').textContent=ok?'Mensagem copiada.':'Selecione e copie o texto acima.'};
 $('.x').onclick=()=>$('#dlg').close();
 $('#dlg').onclick=e=>{if(e.target===e.currentTarget)e.currentTarget.close()};
 addEventListener('scroll',()=>$('header').classList.toggle('on',scrollY>60),{passive:true});
