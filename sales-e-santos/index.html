@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales & Santos Advocacia e Consultoria Jurídica | Cível, Criminal e Consumidor</title>
+<meta name="description" content="Escritório de advocacia em Minas Gerais, com atendimento online. Direito do Consumidor, Cível, Criminal, Família e Sucessões e Imobiliário.">
+<meta name="theme-color" content="#540B1F">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Sales & Santos Advocacia · prévia do novo site">
+<meta property="og:description" content="Advocacia estratégica e acessível em Minas Gerais. Cível, Criminal e Consumidor, com atendimento online.">
+<meta property="og:image" content="https://smartmidiasonline-coder.github.io/previas/sales-e-santos/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" rel="stylesheet">
+<style>
+:root{--vinho:#540B1F;--vinho2:#6E1530;--noite:#2B0510;--rose:#F1B7C6;--rose2:#F8E6EA;--papel:#FCF9FA;--tinta:#2A1219;--cinza:#6B5259;--linha:#E9D8DD;
+--disp:"Bodoni Moda",Didot,"Times New Roman",serif;--txt:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--w:1160px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 17px/1.65 var(--txt);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3,blockquote,.selo b{font-variation-settings:"opsz" 22}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(33px,5vw,54px);letter-spacing:-.012em}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.claro :focus-visible{outline-color:var(--vinho2)}
+.w{width:100%;max-width:var(--w);margin:0 auto;padding:0 20px}
+section{padding:88px 0}
+.cab{max-width:680px;margin-bottom:44px}
+.cab p{margin-top:16px;color:var(--cinza);font-size:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:13px 26px;border:1px solid transparent;border-radius:999px;font-weight:600;line-height:1.2;text-align:center;transition:background .2s,color .2s,border-color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.b-branco{background:#fff;color:var(--vinho)}.b-branco:hover{background:var(--rose)}
+.b-vinho{background:var(--vinho);color:#fff}.b-vinho:hover{background:var(--vinho2)}
+.b-linha{border-color:rgba(255,255,255,.45);color:#fff}.b-linha:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.b-sm{min-height:46px;padding:10px 20px;font-size:15px}
+
+/* faixa da prévia */
+.pv{background:#16040a;color:#f3dde3;font-size:14px;line-height:1.45;text-align:center;padding:10px 52px 10px 16px;position:relative;z-index:60}
+.pv[hidden]{display:none}
+.pv a{color:var(--rose);font-weight:600;white-space:nowrap;display:inline-block;padding:4px 0}
+.pv button{position:absolute;right:4px;top:50%;transform:translateY(-50%);background:none;border:0;font-size:22px;width:44px;height:44px}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:50;background:var(--vinho);color:#fff;transition:background .3s,box-shadow .3s}
+.topo.rola{background:rgba(84,11,31,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(255,255,255,.12)}
+.topo .w{display:flex;align-items:center;gap:20px;min-height:74px}
+.marca{display:flex;align-items:center;gap:12px;margin-right:auto;min-height:44px}
+.marca .m{height:52px;width:auto}.marca .n{width:146px;height:auto}
+.menu{display:none;gap:26px;font-size:15.5px}
+.menu a{padding:10px 0;border-bottom:1px solid transparent}.menu a:hover{border-color:var(--rose)}
+.topo .cta{display:none}
+.ham{width:46px;height:46px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.35);border-radius:50%;background:none;padding:0}
+.ham svg{width:20px;height:20px}
+.mob{background:var(--noite)}.mob.hidden{display:none}
+.mob a{display:flex;align-items:center;min-height:52px;padding:0 20px;border-top:1px solid rgba(255,255,255,.1)}
+
+/* hero */
+.hero{background:var(--vinho);color:#fff;padding:44px 0 72px;position:relative;overflow:hidden}
+.hero .w{display:grid;gap:52px;align-items:center;position:relative}
+.hero h1{font-size:clamp(41px,6.1vw,72px);line-height:1.04;letter-spacing:-.018em}
+.hero h1 em{font-style:normal;color:var(--rose)}
+.hero .sub{margin-top:22px;font-size:19px;line-height:1.6;color:#f3dfe4;max-width:33em}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.fatos{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:34px;font-size:15.5px;color:#eccfd7}
+.fatos li{display:flex;align-items:center;gap:9px}
+.fatos svg{width:18px;height:18px;color:var(--rose);flex:none}
+.oval{position:relative;width:min(100%,440px);margin:0 auto;aspect-ratio:4/5}
+.oval img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;border-radius:50%}
+.oval::before,.oval::after{content:"";position:absolute;border:1px solid rgba(255,255,255,.6);border-radius:50%;pointer-events:none}
+.oval::before{inset:-16px -8px}.oval::after{inset:-16px 4px;border-color:rgba(241,183,198,.65)}
+.selo{position:absolute;z-index:2;background:rgba(43,5,16,.74);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:10px 16px;line-height:1.3;font-size:14px;color:#f3dfe4}
+.selo b{display:block;font:400 19px/1.2 var(--disp);color:#fff}
+.selo.f{left:-4px;bottom:15%}.selo.c{right:-4px;bottom:3%}
+
+/* faixa correndo */
+.tick{background:var(--noite);color:#f1d5dc;overflow:hidden;padding:17px 0;font-size:16px}
+.tick div{display:flex;width:max-content;animation:corre 46s linear infinite}
+.tick span{padding:0 26px;white-space:nowrap;position:relative}
+.tick span::after{content:"";position:absolute;right:-3px;top:50%;width:5px;height:5px;margin-top:-2px;background:var(--rose);border-radius:50%}
+.tick:hover div{animation-play-state:paused}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* áreas: cantos côncavos, como nos posts do escritório */
+.areas{display:grid;gap:18px}
+.area{--r:20px;position:relative;background:var(--linha);padding:1px;-webkit-mask:radial-gradient(circle var(--r) at 0 0,#0000 98%,#000) 0 0/51% 51% no-repeat,radial-gradient(circle var(--r) at 100% 0,#0000 98%,#000) 100% 0/51% 51% no-repeat,radial-gradient(circle var(--r) at 0 100%,#0000 98%,#000) 0 100%/51% 51% no-repeat,radial-gradient(circle var(--r) at 100% 100%,#0000 98%,#000) 100% 100%/51% 51% no-repeat;mask:radial-gradient(circle var(--r) at 0 0,#0000 98%,#000) 0 0/51% 51% no-repeat,radial-gradient(circle var(--r) at 100% 0,#0000 98%,#000) 100% 0/51% 51% no-repeat,radial-gradient(circle var(--r) at 0 100%,#0000 98%,#000) 0 100%/51% 51% no-repeat,radial-gradient(circle var(--r) at 100% 100%,#0000 98%,#000) 100% 100%/51% 51% no-repeat;background:var(--rose2);display:flex;flex-direction:column;padding:34px 28px 26px;transition:background .25s,color .25s}
+.area svg.i{width:34px;height:34px;color:var(--vinho);margin-bottom:20px;transition:color .25s}
+.area h3{font-size:28px}
+.area>p{margin-top:10px;color:var(--cinza);transition:color .25s}
+.area ul{margin:18px 0 22px;display:grid;gap:8px;font-size:16px}
+.area li{display:grid;grid-template-columns:14px 1fr;gap:10px}
+.area li::before{content:"";width:6px;height:6px;background:currentColor;opacity:.7;border-radius:50%;margin-top:10px}
+.area .ir{margin-top:auto;display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;background:none;border:0;padding:0;align-self:flex-start;color:var(--vinho);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.area.dark{background:var(--vinho);color:#fff}
+.area.dark svg.i,.area.dark .ir{color:var(--rose)}.area.dark>p{color:#eccfd7}
+.area.dark :focus-visible{outline-color:var(--rose)}
+@media(hover:hover){.area:not(.dark):hover{background:#f3d6dd}}
+
+/* sócios */
+.socios{background:#fff;border-block:1px solid var(--linha)}
+.perfis{display:grid;gap:64px}
+.perfil{display:grid;gap:30px}
+.ret{position:relative;width:min(78%,300px);aspect-ratio:4/5;margin:14px auto 0}
+.ret img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.ret::before,.ret::after{content:"";position:absolute;border:1px solid var(--vinho);border-radius:50%;pointer-events:none}
+.ret::before{inset:-13px -7px;opacity:.55}.ret::after{inset:-13px 4px;opacity:.35}
+.perfil h3{font-size:34px}
+.perfil .papel{color:var(--vinho2);font-weight:500;margin-top:4px}
+.perfil ul{margin-top:18px;border-top:1px solid var(--linha)}
+.perfil li{padding:12px 0;border-bottom:1px solid var(--linha);font-size:16px;line-height:1.5}
+.perfil li b{font-weight:600}
+
+/* citação */
+.banner{padding:0;background:#c6cccc;position:relative}
+.banner img{width:100%;height:440px;object-fit:cover;object-position:52% 30%}
+.banner div.t{background:var(--noite);color:#fff;padding:44px 20px}
+.banner blockquote{font:400 clamp(27px,3.5vw,42px)/1.22 var(--disp);max-width:16em;text-wrap:balance}
+.banner cite{display:block;margin-top:18px;font:400 15.5px/1.5 var(--txt);color:#eccfd7}
+
+/* simulador */
+.caso{background:var(--rose2)}
+.sim{display:grid;gap:26px}
+.form{background:#fff;border-radius:24px;padding:28px 22px}
+.form fieldset{border:0;margin:0 0 26px;padding:0;min-width:0}
+.form legend,.form label.l{display:block;font-weight:600;margin-bottom:10px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:flex;align-items:center;min-height:46px;padding:9px 18px;border:1px solid #d9bfc7;border-radius:999px;font-size:16px;line-height:1.25;transition:background .15s,color .15s}
+.chips input:hover+span{border-color:var(--vinho)}
+.chips input:checked+span{background:var(--vinho);border-color:var(--vinho);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--vinho2);outline-offset:2px}
+.form .duo{display:grid;gap:18px;margin-bottom:24px}
+.form input[type=text],.form textarea{width:100%;min-height:52px;border:1px solid #c9a9b3;border-radius:14px;background:var(--papel);padding:12px 16px;font:400 17px/1.5 var(--txt);color:var(--tinta);box-shadow:none}
+.form input[type=text]:focus,.form textarea:focus{border-color:var(--vinho);outline:2px solid var(--vinho);outline-offset:0;box-shadow:none}
+.form ::placeholder{color:#82686f;opacity:1}
+.form textarea{min-height:104px;resize:vertical;display:block}
+.nota{font-size:14.5px;line-height:1.5;color:var(--cinza);margin-top:10px}
+.alerta{background:var(--rose2);border-radius:14px;padding:14px 18px;margin:-10px 0 26px;font-size:16px;line-height:1.5}
+.alerta[hidden]{display:none}
+.zap{background:var(--vinho);border-radius:24px;padding:24px 20px;color:#fff;display:flex;flex-direction:column;align-self:start}
+.zap .quem{display:flex;align-items:center;gap:12px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.18)}
+.zap .av{width:46px;height:46px;border-radius:50%;background:var(--noite);display:grid;place-items:center;flex:none}
+.zap .av img{height:36px;width:auto}
+.zap .quem b{display:block;font-weight:600;line-height:1.3}.zap .quem small{font-size:14.5px;color:#eccfd7}
+.bolha{background:#fff;color:var(--tinta);border-radius:18px 18px 4px 18px;padding:16px 18px;margin:22px 0 22px 18px;white-space:pre-line;overflow-wrap:anywhere;font-size:16px;line-height:1.55}
+.zap .nota{color:#eccfd7;text-align:center;margin-top:14px}
+
+/* publicações */
+.pubs{display:grid;gap:40px}
+.pub{display:grid;grid-template-columns:112px 1fr;gap:20px;align-items:start}
+.pub figure{background:#fff;border:1px solid var(--linha);border-radius:6px;overflow:hidden;aspect-ratio:3/4}
+.pub figure img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pub figure.liv img{object-fit:contain;object-position:center;padding:6px}
+.pub small{font-size:15px;color:var(--vinho2);font-weight:500}
+.pub h3{font-size:24px;line-height:1.18;margin:4px 0 8px}
+.pub p{font-size:16px;line-height:1.55;color:var(--cinza)}
+
+/* dúvidas em chat */
+.duv{background:var(--noite);color:#fff}
+.duv .cab p{color:#e3c5cd}
+.chat{max-width:780px;display:grid;gap:14px}
+.p{justify-self:end;max-width:92%;text-align:left;background:var(--vinho2);border:1px solid rgba(255,255,255,.14);border-radius:20px 20px 5px 20px;padding:14px 20px;min-height:52px;line-height:1.4;font-weight:500;transition:background .2s}
+.p:hover{background:#832041}
+.r{justify-self:start;max-width:92%;background:#fff;color:var(--tinta);border-radius:20px 20px 20px 5px;padding:16px 20px;line-height:1.6}
+.r[hidden]{display:none}
+.pts{display:flex;gap:5px;padding:6px 0}.pts i{width:8px;height:8px;border-radius:50%;background:var(--vinho2);animation:pt 1s infinite}
+.pts i:nth-child(2){animation-delay:.15s}.pts i:nth-child(3){animation-delay:.3s}
+@keyframes pt{0%,60%,100%{opacity:.25}30%{opacity:1}}
+.duv .fim{margin-top:30px;font-size:15px;color:#e3c5cd;max-width:46em}
+
+/* contato */
+.cont{display:grid;gap:34px}
+.canais{border-top:1px solid var(--linha)}
+.canais a{display:grid;grid-template-columns:26px 1fr;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--linha);min-height:64px}
+.canais svg{width:24px;height:24px;color:var(--vinho)}
+.canais small{display:block;font-size:15px;color:var(--cinza);line-height:1.3}
+.canais b{font-weight:600;overflow-wrap:anywhere;line-height:1.35}
+.canais a:hover b{color:var(--vinho2);text-decoration:underline;text-underline-offset:4px}
+.passos{counter-reset:n;display:grid;gap:24px;margin-top:30px}
+.passos li{counter-increment:n;display:grid;grid-template-columns:44px 1fr;gap:16px}
+.passos li::before{content:counter(n);width:38px;height:50px;border:1px solid var(--vinho);border-radius:50%;display:grid;place-items:center;font:400 21px var(--disp);color:var(--vinho)}
+.passos b{display:block;font-weight:600}.passos span{color:var(--cinza)}
+
+.final{background:var(--vinho);color:#fff;text-align:center}
+.final img{height:190px;width:auto;margin:0 auto 30px}
+.final p{margin:18px auto 30px;max-width:34em;color:#f3dfe4;font-size:18px}
+.rod{background:var(--noite);color:#e3c5cd;padding:56px 0 40px;font-size:15.5px}
+.gig{font-family:var(--disp);line-height:1;white-space:nowrap;background:linear-gradient(180deg,#fff,#b3637c);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:13vw;padding-bottom:.12em}
+.rcol{display:grid;gap:26px;margin-top:28px;padding-top:28px;border-top:1px solid rgba(255,255,255,.15)}
+.rcol b{display:block;color:#fff;font-weight:600;margin-bottom:4px}
+.rcol a{display:inline-flex;align-items:center;min-height:44px}.rcol a:hover{color:#fff;text-decoration:underline}
+.cred{margin-top:30px;font-size:14.5px}
+.fixa{position:fixed;inset:auto 0 0;z-index:45;display:grid;grid-template-columns:1fr auto;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(43,5,16,.94);transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility .3s}
+.fixa.on{transform:none;visibility:visible}.fixa .btn{min-height:50px}.fixa .b-linha{width:54px;padding:0}
+
+.js .e{opacity:0;transform:translateY(18px)}.js .e.v{opacity:1;transform:none;transition:opacity .7s,transform .7s}
+@media(max-width:899px){.rod{padding-bottom:110px}}
+@media(max-width:480px){.acoes .btn{width:100%}}
+@media(min-width:640px){.form,.zap{padding:34px 32px}.form .duo{grid-template-columns:1fr 1fr}.rcol{grid-template-columns:repeat(3,1fr)}.perfil{grid-template-columns:260px 1fr;gap:44px;align-items:center}.ret{width:240px}}
+@media(min-width:700px){.areas{grid-template-columns:repeat(6,1fr)}.area{grid-column:span 3}.area.gr{grid-column:span 6}.area.gr ul{grid-template-columns:1fr 1fr;gap:8px 30px}.area{padding:40px 36px 30px}.area.gr h3{font-size:40px}}
+@media(min-width:900px){section{padding:120px 0}.ham,.fixa,.mob{display:none!important}.menu{display:flex}.topo .cta{display:inline-flex}
+.hero{padding:60px 0 100px}.hero .w{grid-template-columns:1.16fr .84fr;gap:72px}
+.perfis{grid-template-columns:1fr 1fr;gap:72px}.perfil{grid-template-columns:190px 1fr;gap:34px;align-items:start}.ret{width:184px;margin:14px 0 0 6px}.perfil h3{font-size:31px}
+.banner{height:600px;overflow:hidden}.banner img{height:100%;object-position:50% 24%;width:100%}
+.banner div.t{position:absolute;left:0;top:0;bottom:0;width:38%;display:flex;flex-direction:column;justify-content:center;padding:40px 4vw 40px max(20px,calc((100vw - var(--w))/2 + 20px))}
+.banner img{margin-left:38%;width:62%;object-position:56% 20%}
+.sim{grid-template-columns:1.25fr .85fr}.zap{position:sticky;top:100px}
+.pubs{grid-template-columns:repeat(3,1fr);gap:36px}.pub{grid-template-columns:1fr;align-content:start}.pub figure{width:100%;aspect-ratio:1}
+.cont{grid-template-columns:1fr 1fr;gap:90px}}
+@media(min-width:1000px){.area{grid-column:span 3}.gig{font-size:min(13.4vw,172px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .e{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+<div class="pv" id="pv">Prévia do novo site de Sales &amp; Santos Advocacia, feita pela <b>Smart Mídias</b>. Ainda não é o site oficial. <a href="https://wa.me/5531983638538?text=Oi%20Matheus!%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20Sales%20%26%20Santos%20Advocacia%20e%20quero%20saber%20mais.">Quero este site →</a><button type="button" aria-label="Fechar aviso" onclick="this.parentNode.hidden=true">×</button></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="zap" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2a8.200 8.200 0 0 1-4.200-1.150l-.3-.18-3.080.81.82-3-.2-.31A8.200 8.200 0 1 1 12 20.200Zm4.500-6.140c-.25-.12-1.460-.72-1.690-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06a6.700 6.700 0 0 1-3.350-2.930c-.25-.43.25-.4.72-1.330.08-.17.04-.31-.02-.43l-.76-1.830c-.2-.48-.4-.41-.56-.42h-.47a.91.91 0 0 0-.66.31 2.770 2.770 0 0 0-.87 2.060c0 1.220.89 2.390 1.010 2.560.12.16 1.750 2.670 4.230 3.740 1.570.68 2.190.74 2.970.62.48-.07 1.460-.6 1.670-1.170.2-.58.2-1.070.14-1.180-.06-.1-.22-.16-.47-.29Z"/></symbol>
+<symbol id="sacola" viewBox="0 0 32 32"><path d="M7 11h18l1.500 16h-21zM11.500 14V9a4.500 4.500 0 0 1 9 0v5M12 20l3 3 5-5"/></symbol>
+<symbol id="doc" viewBox="0 0 32 32"><path d="M8 4h11l6 6v18H8zM19 4v6h6M12 15h9M12 19h9M12 23h5"/></symbol>
+<symbol id="bal" viewBox="0 0 32 32"><path d="M16 4v23M10 27h12M6 9h20M6 9l-4 10h8zM26 9l-4 10h8zM2 19a4 3.500 0 0 0 8 0M22 19a4 3.500 0 0 0 8 0"/></symbol>
+<symbol id="fam" viewBox="0 0 32 32"><circle cx="10" cy="9" r="4"/><circle cx="22" cy="9" r="4"/><circle cx="16" cy="18" r="3"/><path d="M3 25v-3a6 6 0 0 1 7-6M29 25v-3a6 6 0 0 0-7-6M10 28a6 5 0 0 1 12 0"/></symbol>
+<symbol id="casa" viewBox="0 0 32 32"><path d="M4 28h24M7 28V13l9-8 9 8v15M13 28v-8h6v8"/></symbol>
+</svg>
+
+<header class="topo" id="topo">
+  <div class="w">
+    <a class="marca" href="#inicio" aria-label="Sales & Santos Advocacia e Consultoria Jurídica, início"><img class="m" src="img/monograma.webp" alt="" width="28" height="52"><img class="n" src="img/nome.webp" alt="Sales & Santos Advocacia e Consultoria Jurídica" width="146" height="30"></a>
+    <nav class="menu" aria-label="Principal"><a href="#areas">Áreas</a><a href="#socios">Os advogados</a><a href="#publicacoes">Publicações</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
+    <a class="btn b-branco b-sm cta" href="#caso">Contar meu caso</a>
+    <button class="ham" type="button" data-collapse-toggle="mob" aria-controls="mob" aria-expanded="false" aria-label="Abrir menu"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
+  </div>
+  <nav class="mob hidden" id="mob" aria-label="Menu do celular"><a href="#areas">Áreas de atuação</a><a href="#socios">Os advogados</a><a href="#publicacoes">Publicações</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="w">
+    <div>
+      <h1>Advocacia estratégica, explicada <em>em português claro.</em></h1>
+      <p class="sub">Flávia Sales e Carlos Diego atuam em causas cíveis, criminais e do consumidor. Você entende o seu caso, os caminhos possíveis e os riscos antes de decidir.</p>
+      <div class="acoes"><a class="btn b-branco" href="#caso">Contar meu caso</a><a class="btn b-linha" data-zap href="https://wa.me/5531996124068"><svg aria-hidden="true"><use href="#zap"/></svg>Chamar no WhatsApp</a></div>
+      <ul class="fatos">
+        <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.500" aria-hidden="true"><path d="M10 18s6-5.500 6-10a6 6 0 0 0-12 0c0 4.500 6 10 6 10Z"/><circle cx="10" cy="8" r="2"/></svg>Minas Gerais</li>
+        <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.500" aria-hidden="true"><rect x="2" y="4" width="16" height="10" rx="1.500"/><path d="M7 17h6"/></svg>Atendimento online</li>
+        <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.500" aria-hidden="true"><circle cx="10" cy="10" r="7.500"/><path d="M10 5.500V10l3 2"/></svg>Escritório desde 2022</li>
+      </ul>
+    </div>
+    <div class="oval"><img src="img/socios.webp" width="800" height="797" alt="Flávia Sales e Carlos Diego, sócios do escritório Sales & Santos" fetchpriority="high">
+      <div class="selo f"><b>Flávia Sales</b>Cível, família e sucessões</div>
+      <div class="selo c"><b>Carlos Diego</b>Criminal e cível</div>
+    </div>
+  </div>
+</section>
+
+<div class="tick" aria-hidden="true"><div id="tick"><span>Nome negativado</span><span>Imóvel na planta em atraso</span><span>Inventário em cartório</span><span>Defesa criminal</span><span>Guarda e pensão</span><span>Usucapião</span><span>Compra não entregue</span><span>Crimes contra a honra</span><span>Divórcio</span></div></div>
+
+<section id="areas" class="claro">
+  <div class="w">
+    <div class="cab e"><h2>Em que podemos ajudar</h2><p>Encontre a situação mais parecida com a sua. Se não achar, conte o que aconteceu e a gente orienta o próximo passo.</p></div>
+    <div class="areas">
+      <article class="area gr dark e"><svg class="i" fill="none" stroke="currentColor" stroke-width="1.300" stroke-linejoin="round" aria-hidden="true"><use href="#sacola"/></svg><h3>Direito do Consumidor</h3><p>Para quando a empresa não entrega o que prometeu ou cobra o que não deve.</p><ul><li>Nome negativado indevidamente</li><li>Reserva ou hospedagem não cumprida</li><li>Produto impróprio ou com defeito</li><li>Cobranças e práticas abusivas</li></ul><button class="ir" type="button" data-area="Consumidor">Falar sobre consumidor</button></article>
+      <article class="area e"><svg class="i" fill="none" stroke="currentColor" stroke-width="1.300" stroke-linejoin="round" aria-hidden="true"><use href="#bal"/></svg><h3>Direito Criminal</h3><p>Para quem precisa de defesa ou quer conhecer seus direitos.</p><ul><li>Defesa em inquéritos e processos</li><li>Orientação em abordagem policial</li><li>Calúnia, difamação e injúria</li></ul><button class="ir" type="button" data-area="Criminal">Falar sobre criminal</button></article>
+      <article class="area e"><svg class="i" fill="none" stroke="currentColor" stroke-width="1.300" stroke-linejoin="round" aria-hidden="true"><use href="#fam"/></svg><h3>Família e Sucessões</h3><p>Assuntos delicados, tratados com cuidado e discrição.</p><ul><li>Divórcio, guarda e convivência</li><li>Pensão alimentícia</li><li>Inventário judicial ou em cartório</li></ul><button class="ir" type="button" data-area="Família e Sucessões">Falar sobre família</button></article>
+      <article class="area e"><svg class="i" fill="none" stroke="currentColor" stroke-width="1.300" stroke-linejoin="round" aria-hidden="true"><use href="#casa"/></svg><h3>Direito Imobiliário</h3><p>Segurança para quem comprou, herdou ou mora no imóvel.</p><ul><li>Atraso na entrega de imóvel na planta</li><li>Análise de contrato com construtora</li><li>Usucapião</li></ul><button class="ir" type="button" data-area="Imobiliário">Falar sobre imóvel</button></article>
+      <article class="area e"><svg class="i" fill="none" stroke="currentColor" stroke-width="1.300" stroke-linejoin="round" aria-hidden="true"><use href="#doc"/></svg><h3>Direito Cível</h3><p>Conflitos do dia a dia que precisam de solução jurídica.</p><ul><li>Indenização por danos</li><li>Cobranças e execuções</li><li>Contratos e acordos</li></ul><button class="ir" type="button" data-area="Cível">Falar sobre cível</button></article>
+    </div>
+  </div>
+</section>
+
+<section class="socios claro" id="socios">
+  <div class="w">
+    <div class="cab e"><h2>Quem vai cuidar do seu caso</h2><p>Dois sócios, com formações que se completam: família e patrimônio de um lado, defesa criminal do outro.</p></div>
+    <div class="perfis">
+      <article class="perfil e"><div class="ret"><img src="img/flavia-sales.webp" width="800" height="1056" loading="lazy" alt="Retrato da advogada Flávia Sales" style="object-position:50% 10%"></div><div><h3>Flávia Sales</h3><p class="papel">Advogada e sócia</p><ul><li><b>Graduada em Direito</b> pela Univale</li><li><b>Especialista em Direito Privado, Família e Sucessões</b> pela Ucam</li><li><b>Especialista em divórcio, usucapião e inventários extrajudiciais</b> pela Esnor</li><li><b>Especialista em Direito Empresarial</b> pela Univale e em <b>compliance jurídico</b> pela Cedin</li></ul></div></article>
+      <article class="perfil e"><div class="ret"><img src="img/carlos-diego.webp" width="800" height="972" loading="lazy" alt="Retrato do advogado Carlos Diego dos Santos" style="object-position:56% 0"></div><div><h3>Carlos Diego dos Santos</h3><p class="papel">Advogado e sócio</p><ul><li><b>Graduado em Direito</b> pela Famig</li><li><b>Especialista em Direito Penal e Processo Penal</b> pela Fumec</li><li><b>Coautor</b> do livro “Entendendo os Princípios Penais”</li><li><b>Atuação</b> nas áreas criminal e cível</li></ul></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="banner"><img src="img/socios-largo.webp" width="1500" height="908" loading="lazy" alt="Flávia Sales e Carlos Diego lado a lado"><div class="t"><blockquote>“Cada causa é única, cada cliente é especial.”</blockquote><cite>Sales &amp; Santos, no Dia do Advogado</cite></div></section>
+
+<section class="caso claro" id="caso">
+  <div class="w">
+    <div class="cab e"><h2>Conte o que aconteceu</h2><p>Responda o básico e a mensagem sai pronta para o WhatsApp do escritório. Você revisa antes de enviar.</p></div>
+    <div class="sim">
+      <form class="form" id="form" onsubmit="return false">
+        <fieldset><legend>Qual é o assunto?</legend><div class="chips" id="cArea"></div></fieldset>
+        <fieldset><legend>Já existe processo, prazo ou audiência marcada?</legend><div class="chips" id="cPrazo"></div></fieldset>
+        <p class="alerta" id="alerta" role="status" hidden></p>
+        <div class="duo"><div><label class="l" for="nome">Seu nome</label><input type="text" id="nome" maxlength="60" autocomplete="name" placeholder="Como podemos te chamar"></div><div><label class="l" for="cid">Sua cidade</label><input type="text" id="cid" maxlength="60" placeholder="Ex.: Belo Horizonte"></div></div>
+        <label class="l" for="res">Resumo em poucas linhas</label><textarea id="res" maxlength="400" placeholder="O que aconteceu e quando"></textarea>
+        <p class="nota">Não coloque senhas, número de documentos ou detalhes íntimos aqui. Isso fica para a conversa com o advogado.</p>
+      </form>
+      <aside class="zap" aria-label="Prévia da mensagem">
+        <div class="quem"><span class="av"><img src="img/monograma.webp" alt=""></span><div><b>Sales &amp; Santos</b><small>(31) 99612-4068</small></div></div>
+        <p class="bolha" id="bolha"></p>
+        <a class="btn b-branco" id="envia" target="_blank" rel="noopener" href="https://wa.me/5531996124068"><svg aria-hidden="true"><use href="#zap"/></svg>Abrir no WhatsApp</a>
+        <p class="nota">O envio não gera contratação. É o primeiro contato.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="publicacoes" class="claro">
+  <div class="w">
+    <div class="cab e"><h2>Também escrevemos sobre isso</h2><p>Artigos e livro assinados pelos sócios, para quem gosta de entender antes de decidir.</p></div>
+    <div class="pubs">
+      <article class="pub e"><figure><img src="img/artigo-consumidor.webp" loading="lazy" width="272" height="271" alt="Imagem do artigo dos sócios na Revista Bemvinda"></figure><div><small>Revista Bemvinda, maio de 2025</small><h3>Direitos do consumidor ao encontrar corpos estranhos em alimentos</h3><p>O que o Código de Defesa do Consumidor prevê quando o produto chega impróprio para consumo.</p></div></article>
+      <article class="pub e"><figure><img src="img/revista-exclusive.webp" loading="lazy" width="596" height="788" alt="Página da Revista Exclusive com artigo sobre inventário extrajudicial"></figure><div><small>Revista Exclusive, 2023</small><h3>Inventário extrajudicial: a praticidade do inventário em cartório</h3><p>Como funciona o inventário fora da Justiça e por que o acompanhamento de advogado é obrigatório.</p></div></article>
+      <article class="pub e"><figure class="liv"><img src="img/livro.webp" loading="lazy" width="640" height="589" alt="Livro Entendendo os Princípios Penais"></figure><div><small>Livro, 2022</small><h3>Entendendo os Princípios Penais</h3><p>Carlos Diego assina o capítulo sobre a irretroatividade da lei penal.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="duv" id="duvidas">
+  <div class="w">
+    <div class="cab e"><h2>Dúvidas comuns</h2><p>Toque na pergunta para ver a resposta.</p></div>
+    <div class="chat" id="chat"></div>
+    <p class="fim">Conteúdo informativo. Cada caso tem detalhes que mudam a resposta e precisa de análise individual.</p>
+  </div>
+</section>
+
+<section id="contato" class="claro">
+  <div class="w cont">
+    <div class="e"><h2>Como funciona o atendimento</h2>
+      <ol class="passos"><li><div><b>Você conta o caso</b><span>Pelo WhatsApp, com as suas palavras.</span></div></li><li><div><b>O advogado analisa</b><span>Ele pede os documentos necessários e tira as dúvidas iniciais.</span></div></li><li><div><b>Você decide com clareza</b><span>Caminhos, riscos e honorários explicados antes de qualquer contratação.</span></div></li></ol></div>
+    <div class="e"><h2 style="font-size:clamp(28px,3.4vw,38px);margin-bottom:24px">Fale com o escritório</h2>
+      <div class="canais">
+        <a data-zap href="https://wa.me/5531996124068"><svg aria-hidden="true"><use href="#zap"/></svg><span><small>WhatsApp</small><b>(31) 99612-4068</b></span></a>
+        <a href="mailto:salesesantosadvogados@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.500" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span><small>E-mail</small><b>salesesantosadvogados@gmail.com</b></span></a>
+        <a href="https://www.instagram.com/sales_e_santos_advogados" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.500" aria-hidden="true"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor"/></svg><span><small>Instagram</small><b>@sales_e_santos_advogados</b></span></a>
+      </div></div>
+  </div>
+</section>
+
+<section class="final"><div class="w e"><img src="img/monograma.webp" alt="" loading="lazy"><h2>Entender seus direitos é o primeiro passo.</h2><p>Conte o que está acontecendo. A conversa começa pelo WhatsApp, com atendimento online.</p><a class="btn b-branco" href="#caso">Contar meu caso</a></div></section>
+</main>
+
+<footer class="rod"><div class="w"><div class="gig" id="gig">Sales &amp; Santos</div>
+  <div class="rcol"><div><b>Sales &amp; Santos Advocacia e Consultoria Jurídica</b>Minas Gerais, com atendimento online.<br>Inscrições OAB/MG dos sócios entram aqui na versão final.</div><div><b>Contato</b><a data-zap href="https://wa.me/5531996124068">(31) 99612-4068</a><br><a href="mailto:salesesantosadvogados@gmail.com">Enviar e-mail</a></div><div><b>Navegue</b><a href="#areas">Áreas de atuação</a><br><a href="#socios">Os advogados</a></div></div>
+  <p class="cred">Site e anúncios por <a href="https://wa.me/5531983638538" style="color:var(--rose);display:inline-block;padding:10px 0">Smart Mídias</a></p></div></footer>
+
+<div class="fixa" id="fixa"><a class="btn b-branco" href="#caso">Contar meu caso</a><a class="btn b-linha" data-zap href="https://wa.me/5531996124068" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#zap"/></svg></a></div>
+
+<script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js" defer></script>
+<script>
+(function(){
+var $=function(s){return document.getElementById(s)},Z='https://wa.me/5531996124068?text=',calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+document.querySelectorAll('[data-zap]').forEach(function(a){a.href=Z+encodeURIComponent('Olá! Vim pelo site da Sales & Santos e gostaria de uma orientação.');a.target='_blank';a.rel='noopener'});
+$('tick').innerHTML+=$('tick').innerHTML;
+// simulador
+var est={area:'',prazo:''};
+function chips(id,nome,ops,k){ops.forEach(function(o){var l=document.createElement('label'),i=document.createElement('input'),s=document.createElement('span');i.type='radio';i.name=nome;i.value=o;s.textContent=o;i.onchange=function(){est[k]=o;monta()};l.append(i,s);$(id).append(l)})}
+chips('cArea','area',['Consumidor','Criminal','Família e Sucessões','Imobiliário','Cível','Não sei dizer'],'area');
+chips('cPrazo','prazo',['Ainda não','Sim, tem prazo','É urgente'],'prazo');
+function monta(){
+  var n=$('nome').value.trim(),c=$('cid').value.trim(),r=$('res').value.trim(),m='Olá! '+(n?'Meu nome é '+n+(c?', de '+c:'')+'. ':(c?'Sou de '+c+'. ':''))+'Vim pelo site e gostaria de uma orientação.';
+  if(est.area)m+='\n\nAssunto: '+(est.area==='Não sei dizer'?'não sei ao certo a área':est.area);
+  if(est.prazo)m+='\nProcesso ou prazo em andamento: '+est.prazo.toLowerCase();
+  if(r)m+='\n\nResumo: '+r;
+  $('bolha').textContent=m;$('envia').href=Z+encodeURIComponent(m);
+  var a='';
+  if(est.prazo==='É urgente')a=est.area==='Criminal'?'Em situação criminal urgente, como prisão ou intimação, prefira ligar: (31) 99612-4068. A pessoa tem direito a ficar em silêncio e a ser assistida por advogado.':'Se for urgente, vale ligar além de mandar mensagem: (31) 99612-4068.';
+  else if(est.prazo==='Sim, tem prazo')a='Prazo perdido pode prejudicar o caso. Separe a intimação ou o número do processo para mostrar ao advogado.';
+  $('alerta').hidden=!a;if($('alerta').textContent!==a)$('alerta').textContent=a;
+}
+['nome','cid','res'].forEach(function(i){$(i).addEventListener('input',monta)});monta();
+document.querySelectorAll('[data-area]').forEach(function(b){b.onclick=function(){var i=[].find.call(document.querySelectorAll('input[name=area]'),function(x){return x.value===b.dataset.area});i.checked=true;est.area=i.value;monta();$('caso').scrollIntoView({behavior:calmo?'auto':'smooth'});i.focus({preventScroll:true})}});
+// dúvidas
+[['Meu nome foi negativado sem eu dever. E agora?','Guarde o comprovante da inscrição e dos pagamentos. Você pode pedir a correção do cadastro e, em regra, a negativação indevida gera direito a indenização. Se já existia outra inscrição legítima antes, o cancelamento continua possível, mas a indenização pode ser afastada (Súmula 385 do STJ).'],
+['A construtora atrasou a entrega do meu imóvel. Tenho algum direito?','Pode ter. Muitos contratos preveem uma tolerância de até 180 dias. Passado esse prazo, a lei prevê consequências para a construtora, que variam conforme o contrato e a sua escolha de manter ou desfazer a compra. O primeiro passo é analisar o contrato.'],
+['A polícia pode exigir a senha do meu celular?','O aparelho pode ser apreendido em certas situações, mas isso não dá acesso automático ao conteúdo. Em regra, é preciso autorização judicial ou consentimento. Você também não é obrigado a produzir prova contra si mesmo.'],
+['Dá para fazer inventário em cartório?','Sim, quando há acordo entre os herdeiros, e sempre com advogado. Desde 2024, as regras do CNJ admitem o cartório também em alguns casos com herdeiro menor ou testamento, com exigências extras.'],
+['Pensão atrasada pode levar à prisão?','Pode. A prisão civil alcança até as três últimas parcelas anteriores ao pedido e as que vencerem durante o processo. Quem não consegue pagar deve buscar a revisão na Justiça, e não simplesmente parar.'],
+['Vocês atendem online?','Sim. A conversa, o envio de documentos e as reuniões podem ser feitos a distância.']
+].forEach(function(q,k){var b=document.createElement('button'),r=document.createElement('div');b.className='p';b.type='button';b.textContent=q[0];b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','r'+k);r.className='r';r.id='r'+k;r.hidden=true;r.setAttribute('aria-live','polite');
+b.onclick=function(){if(!r.hidden){r.hidden=true;b.setAttribute('aria-expanded','false');return}b.setAttribute('aria-expanded','true');r.hidden=false;if(calmo||r.dataset.ok){r.textContent=q[1];return}r.innerHTML='<div class="pts"><i></i><i></i><i></i></div>';setTimeout(function(){r.textContent=q[1];r.dataset.ok=1},800)};$('chat').append(b,r)});
+// rolagem
+function rola(){var y=scrollY;$('topo').classList.toggle('rola',y>60);$('fixa').classList.toggle('on',y>620&&!perto)}
+var perto=false;addEventListener('scroll',rola,{passive:true});
+if('IntersectionObserver' in window){new IntersectionObserver(function(e){perto=e[0].isIntersecting;rola()}).observe($('caso'));
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('v');io.unobserve(x.target)}})},{rootMargin:'0px 0px -40px'});document.querySelectorAll('.e').forEach(function(x){io.observe(x)})}else document.documentElement.classList.remove('js');
+rola();
+// menu do celular fecha ao escolher
+document.querySelectorAll('#mob a').forEach(function(a){a.addEventListener('click',function(){$('mob').classList.add('hidden');document.querySelector('.ham').setAttribute('aria-expanded','false')})});
+// nome gigante ajustado à largura
+function gig(){var g=$('gig');g.style.display='inline-block';g.style.fontSize='100px';var w=g.parentNode.clientWidth-40;g.style.fontSize=Math.floor(100*w/g.offsetWidth)+'px'}
+gig();addEventListener('resize',gig);document.fonts&&document.fonts.ready.then(gig);
+})();
+</script>
+</body>
+</html>
