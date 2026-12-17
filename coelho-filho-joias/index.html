@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coelho Filho Joias · Joias em ouro 18k feitas à mão</title>
+<meta name="description" content="Alianças, anéis de formatura e joias sob encomenda em ouro 18k e prata 925, feitas à mão. Gravação manual ou a laser. Grande BH e envio para todo o Brasil.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Coelho Filho Joias · prévia do novo site">
+<meta property="og:description" content="Joias em ouro 18k feitas à mão. Veja como pode ficar o novo site.">
+<meta property="og:image" content="https://smartmidiasonline-coder.github.io/previas/coelho-filho-joias/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#10141C">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="fonts/forum.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Forum;src:url(fonts/forum.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:"Pinyon Script";src:url(fonts/pinyon.woff2) format("woff2");font-display:swap}
+:root{--nevoa:#E4E8EA;--papel:#F4F6F6;--tinta:#10141C;--tinta2:#1B212C;--ouro:#D9A94F;--ouro-l:#F0D08A;--ouro-t:#7A5314;--aco:#4F5B65;--linha:rgba(16,20,28,.14);--r:22px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--nevoa);color:var(--tinta);font:400 17px/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ouro-t);outline-offset:3px}
+.esc :focus-visible{outline-color:var(--ouro-l)}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:Forum,serif;font-weight:400;margin:0;line-height:1.04;text-wrap:balance}
+h1{font-size:clamp(44px,6.3vw,82px)}
+h2{font-size:clamp(36px,4.8vw,60px)}
+h3{font-size:27px;line-height:1.12}
+p{margin:0}
+.lead{color:var(--aco);font-size:18px;max-width:52ch}
+section{padding:clamp(72px,9vw,120px) 0}
+.esc{background:var(--tinta);color:#E9ECEF}
+.esc .lead{color:#AEB7C0}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;text-decoration:none;font-weight:600;border:1px solid transparent;cursor:pointer;transition:background .2s,border-color .2s}
+.bt svg{width:20px;height:20px;flex:none}
+.bt.o{background:var(--ouro);color:var(--tinta)}.bt.o:hover{background:var(--ouro-l)}
+.bt.l{border-color:rgba(16,20,28,.3)}.bt.l:hover{border-color:var(--tinta)}
+.esc .bt.l{border-color:rgba(255,255,255,.3)}.esc .bt.l:hover{border-color:#fff}
+.cab{display:grid;gap:18px;margin-bottom:clamp(34px,5vw,56px)}
+
+.pv{background:#05070B;color:#DCE2E8;font-size:14px;line-height:1.4;text-align:center;padding:10px 48px 10px 16px;position:relative;z-index:30}
+.pv a{color:var(--ouro-l);font-weight:600;white-space:nowrap}
+.pv button{position:absolute;right:2px;top:50%;transform:translateY(-50%);background:none;border:0;color:#DCE2E8;font-size:22px;width:44px;height:44px;cursor:pointer}
+
+.topo{position:sticky;top:0;z-index:20;transition:background .3s,box-shadow .3s}
+.topo.v{background:rgba(228,232,234,.84);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--linha)}
+.topo .w{display:flex;align-items:center;justify-content:space-between;gap:20px;height:84px}
+.topo img{height:62px;width:auto}
+.topo nav{display:flex;gap:28px}
+.topo nav a{text-decoration:none;font-size:16px;font-weight:500;padding:10px 0;white-space:nowrap}
+.topo nav a:hover{color:var(--ouro-t)}
+.topo .bt{min-height:46px;padding:0 22px;font-size:16px;white-space:nowrap}
+
+.hero{overflow-x:clip;padding:clamp(24px,4vw,48px) 0 clamp(64px,8vw,104px)}
+.hero .w{display:grid;grid-template-columns:1.02fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1 b{font-weight:400;color:var(--ouro-t)}
+.hero .tx{display:grid;gap:26px;justify-items:start}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.fatos{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:15.5px;color:var(--aco);border-top:1px solid var(--linha);padding-top:20px;width:100%}
+
+.anel{position:relative;aspect-ratio:1;width:min(100%,560px);justify-self:center;border-radius:50%;
+ background:conic-gradient(from 210deg,#A87A30,#E9C479 8%,#FFF1C6 13%,#D6A44A 20%,#A97B33 31%,#DDB05B 41%,#FBE6B0 48%,#C08F3A 56%,#A4752B 68%,#E3B964 79%,#FFF3CE 85%,#B98633 93%,#A87A30);
+ box-shadow:0 40px 70px -30px rgba(16,20,28,.5),inset 0 0 0 2px rgba(255,246,214,.65),inset 0 0 0 5px rgba(94,62,14,.25)}
+.anel .ft{position:absolute;inset:11.5%;border-radius:50%;overflow:hidden;box-shadow:0 0 0 2px rgba(255,243,206,.8),0 0 0 4px rgba(94,62,14,.3)}
+.anel .ft img{width:100%;height:100%;object-fit:cover}
+.anel .ft::after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 14px 34px rgba(10,12,18,.5)}
+.anel svg{position:absolute;inset:0;width:100%;height:100%;animation:gira 90s linear infinite}
+.anel text{font:25.5px Forum,serif;letter-spacing:.135em;fill:#4A2F08}
+@keyframes gira{to{transform:rotate(360deg)}}
+
+.fita{background:var(--tinta);color:var(--ouro-l);overflow:hidden;padding:20px 0}
+.fita div{display:flex;width:max-content;animation:corre 46s linear infinite}
+.fita span{font:24px/1.2 Forum,serif;padding-right:56px;white-space:nowrap}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.cd{position:relative;background:var(--papel);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;grid-column:span 4;text-decoration:none}
+.cd .im{overflow:hidden;aspect-ratio:4/3}
+.cd .im img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.cd:hover .im img{transform:scale(1.05)}
+.cd .t{padding:22px 24px 26px;display:grid;gap:8px}
+.cd p{color:var(--aco);font-size:16px;line-height:1.5}
+.cd.g{grid-column:span 8;background:var(--tinta);color:#fff;min-height:470px;justify-content:flex-end}
+.cd.g .im{position:absolute;inset:0 0 0 38%;aspect-ratio:auto}
+.cd.g .im::after{content:"";position:absolute;inset:0;background:linear-gradient(to right,#10141C,rgba(16,20,28,.1) 45%)}
+.cd.g .t{position:relative;padding:34px;gap:12px}
+.cd.g h3{font-size:clamp(32px,3.8vw,46px)}
+.cd.g p{color:#D5DBE1;max-width:38ch;font-size:17px}
+
+.sf{display:flex;gap:10px;height:540px}
+.sf button{position:relative;flex:1;min-width:0;border:0;padding:0;border-radius:var(--r);overflow:hidden;cursor:pointer;background:var(--tinta);transition:flex .6s cubic-bezier(.2,.7,.2,1)}
+.sf img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
+.sf button[aria-expanded=true]{flex:6.2}
+.sf .lg{position:absolute;inset:auto 0 0 0;padding:70px 26px 24px;text-align:left;color:#fff;background:linear-gradient(to top,rgba(8,10,15,.9),transparent);opacity:0;transition:opacity .25s;width:440px;max-width:100%;min-width:300px}
+.sf button::after{content:"";position:absolute;inset:0;pointer-events:none}
+.sf [aria-expanded=true] .lg{opacity:1;transition-delay:.25s}
+.lg b{display:block;font:400 28px/1.15 Forum,serif}
+.lg span{font-size:16px;color:#D5DBE1}
+
+.sim{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(28px,4vw,56px);align-items:start}
+.palco{background:radial-gradient(120% 90% at 50% 20%,#2A323F,#151A24 70%);border-radius:var(--r);padding:26px 18px 18px;position:sticky;top:100px}
+.palco .par{display:grid;gap:6px;width:min(100%,370px);margin-inline:auto}
+.palco .r{font-size:15px;color:#AEB7C0;text-align:center;padding:10px 8px 6px}
+.palco svg{width:100%;height:auto}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.cp{display:grid;gap:24px}
+.cp legend,.cp label.n{display:block;font-weight:600;font-size:16px;margin-bottom:9px;padding:0}
+.op{display:flex;flex-wrap:wrap;gap:8px}
+.op label{position:relative;cursor:pointer}
+.op input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.op span{display:flex;align-items:center;min-height:46px;padding:0 18px;border:1px solid rgba(255,255,255,.28);border-radius:999px;font-size:16px}
+.op input:checked+span{background:var(--ouro-l);border-color:var(--ouro-l);color:var(--tinta);font-weight:600}
+.op input:focus-visible+span{outline:2px solid #fff;outline-offset:3px}
+.dois{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.in{width:100%;min-height:50px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.28);border-radius:14px;padding:0 16px;font-size:17px}
+.in::placeholder{color:#98A2AC}
+select.in{color:#E9ECEF;background-color:#222835}
+select.in option{color:#10141C}
+.obs{font-size:15px;color:#AEB7C0}
+
+.med{display:grid;grid-template-columns:.82fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.med>img{border-radius:var(--r);width:100%;aspect-ratio:4/5;object-fit:cover}
+.passos{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.passos li{padding-left:22px;position:relative}
+.passos li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;border:2px solid var(--ouro-t)}
+.regua{background:var(--papel);border-radius:var(--r);padding:26px}
+.regua label{font-weight:600;display:flex;justify-content:space-between;gap:12px}
+.regua input{width:100%;height:44px;accent-color:var(--ouro-t);margin:6px 0 10px}
+.res{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.res strong{font:400 64px/.9 Forum,serif;font-variant-numeric:tabular-nums}
+.res small{display:block;color:var(--aco);font-size:15px}
+
+.mat{display:grid;grid-template-columns:.72fr 1fr;gap:clamp(28px,5vw,72px)}
+.mat dl{margin:0}
+.mat dl>div{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:24px 0;border-top:1px solid var(--linha)}
+.mat dl>div:last-child{border-bottom:1px solid var(--linha)}
+.mat dt{font:27px/1.15 Forum,serif}
+.mat dd{margin:0;color:var(--aco)}
+
+.quem{display:grid;grid-template-columns:.8fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}
+.quem .rt{border-radius:50%;width:min(100%,400px);aspect-ratio:1;object-fit:cover;justify-self:center;border:9px solid var(--ouro);box-shadow:0 0 0 2px var(--ouro-l)}
+.val{font:clamp(30px,3.6vw,46px)/1.22 Forum,serif;color:var(--ouro-l)}
+
+.faq{display:grid;grid-template-columns:.75fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}
+.chat{display:grid;gap:10px}
+.chat button{justify-self:end;text-align:left;border:0;background:var(--tinta);color:#fff;border-radius:20px 20px 5px 20px;padding:13px 20px;min-height:48px;cursor:pointer;max-width:88%}
+.chat button:hover{background:var(--tinta2)}
+.rs{justify-self:start;background:var(--papel);border-radius:20px 20px 20px 5px;padding:14px 20px;max-width:90%;margin-bottom:8px}
+.rs[hidden]{display:none}
+.dg{display:inline-flex;gap:5px;padding:6px 0}.dg i{width:7px;height:7px;border-radius:50%;background:var(--aco);animation:dg 1s infinite}.dg i:nth-child(2){animation-delay:.15s}.dg i:nth-child(3){animation-delay:.3s}
+@keyframes dg{50%{opacity:.25;transform:translateY(-3px)}}
+
+.ped{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ped a,.ped div{background:var(--papel);border-radius:var(--r);padding:26px;text-decoration:none;display:grid;gap:6px;align-content:start}
+.ped a:hover h3{color:var(--ouro-t)}
+.ped p{color:var(--aco);overflow-wrap:anywhere}
+
+.fim{background:var(--ouro);padding:clamp(64px,8vw,104px) 0}
+.fim .w{display:grid;gap:26px;justify-items:start}
+.fim .bt{background:var(--tinta);color:#fff}.fim .bt:hover{background:var(--tinta2)}
+.fim p{font-size:19px;max-width:46ch}
+
+footer{background:var(--tinta);color:#AEB7C0;padding:72px 0 36px;font-size:16px}
+footer .lo{width:min(100%,520px);margin:0 auto 56px}
+footer .c3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;border-top:1px solid rgba(255,255,255,.14);padding-top:30px}
+footer b{display:block;color:#fff;font-weight:600;margin-bottom:6px}
+footer a{display:inline-block;padding:6px 0}
+footer .cr{margin-top:36px;font-size:15px}
+
+.barra{display:none}
+.an{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.an.on{opacity:1;transform:none}
+
+@media(max-width:980px){.topo nav{display:none}}
+@media(max-width:860px){
+ .hero .w,.sim,.med,.mat,.quem,.faq{grid-template-columns:minmax(0,1fr)}
+ .anel{width:min(100%,440px)}
+ .cd,.cd.g{grid-column:span 12}
+ .cd.g{min-height:560px}.cd.g .t{padding:26px}
+ .sf{flex-direction:column;height:auto}
+ .sf button{flex:none!important;height:92px;width:100%;transition:height .5s cubic-bezier(.2,.7,.2,1)}
+ .sf button[aria-expanded=true]{height:420px}
+ .sf .lg{width:100%;padding:18px 22px 20px;background:var(--tinta)}
+ .sf [aria-expanded=true] img{height:calc(100% - 96px)}
+ .cd.g .im{inset:0 0 auto 0;height:330px}.cd.g .im::after{background:linear-gradient(to top,#10141C,rgba(16,20,28,0) 45%)}
+ .palco{position:static}
+ .med>img{aspect-ratio:1;object-position:50% 40%}
+ .ped,footer .c3{grid-template-columns:1fr}
+ .quem .rt{width:260px}
+ footer{padding-bottom:116px}
+ .barra{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;inset:auto 0 0 0;z-index:25;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(16,20,28,.94)}
+ .barra .bt{min-height:48px;padding:0 10px;color:#fff}.barra .bt.o{color:var(--tinta)}.barra .bt.l{border-color:rgba(255,255,255,.35)}
+}
+@media(max-width:560px){
+ .topo .w{height:72px}.topo img{height:52px}.topo .bt{padding:0 18px}
+ .acoes,.acoes .bt{width:100%}
+ .palco .par{width:min(100%,250px)}
+ .regua{padding:22px}.regua .acoes{flex-wrap:nowrap}.regua .bt{padding:0 18px;font-size:16px;white-space:nowrap}
+ .mat dl>div{grid-template-columns:1fr;gap:6px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.an{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="pv">Prévia do novo site da Coelho Filho Joias, feita pela <b>Smart Mídias</b>. Ainda não é o site oficial. <a href="https://wa.me/5531983638538?text=Oi%20Matheus!%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20Coelho%20Filho%20Joias%20e%20quero%20saber%20mais.">Quero este site →</a><button type="button" aria-label="Fechar aviso" onclick="this.parentNode.hidden=true;this.parentNode.style.display='none'">×</button></div>
+
+<header class="topo" id="topo"><div class="w">
+ <a href="#inicio" aria-label="Coelho Filho Joias, início"><img src="img/logo-tinta.webp" width="916" height="624" alt="Coelho Filho Joias"></a>
+ <nav aria-label="Principal"><a href="#servicos">O que fazemos</a><a href="#pecas">Peças</a><a href="#gravacao">Grave sua aliança</a><a href="#medida">Sua medida</a><a href="#duvidas">Dúvidas</a></nav>
+ <a class="bt o" data-wa="Oi! Vim pelo site e quero fazer um orçamento.">Orçamento</a>
+</div></header>
+
+<main id="inicio">
+<section class="hero"><div class="w">
+ <div class="tx">
+  <h1>Sua ideia vira joia, <b>feita à mão em ouro 18k.</b></h1>
+  <p class="lead">Alianças, anéis de formatura e peças sob encomenda. Você conta a história ou manda uma foto, e a peça nasce na bancada.</p>
+  <div class="acoes"><a class="bt o" href="#gravacao">Montar minha aliança</a><a class="bt l" data-wa="Oi! Vim pelo site e quero transformar uma ideia em joia."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8.300 18.900z"/></svg>Chamar no WhatsApp</a></div>
+  <div class="fatos"><span>Ouro 18k e prata 925</span><span>Gravação manual ou a laser</span><span>Grande BH e envio para todo o Brasil</span></div>
+ </div>
+ <div class="anel">
+  <div class="ft"><img src="img/aliancas-renata.webp" width="786" height="786" alt="Par de alianças de ouro sobre a bancada, uma delas com o nome Renata gravado por dentro" fetchpriority="high"></div>
+  <svg viewBox="0 0 600 600" aria-hidden="true"><defs><path id="vt" d="M300 300m-258 0a258 258 0 1 1 516 0a258 258 0 1 1 -516 0"/></defs><text><textPath href="#vt" textLength="1605">Honestidade ✦ Seriedade ✦ Confiabilidade ✦ Feito à mão em ouro 18k ✦ Coelho Filho Joias ✦ </textPath></text></svg>
+ </div>
+</div></section>
+
+<div class="fita" aria-hidden="true"><div id="fita"><span>Alianças</span><span>Solitários</span><span>Anéis de formatura</span><span>Cordões</span><span>Pingentes</span><span>Brincos</span><span>Pulseiras</span><span>Gravação a laser</span><span>Redução de anel</span><span>Polimento e manutenção</span></div></div>
+
+<section id="servicos"><div class="w">
+ <div class="cab an"><h2>Da primeira ideia ao último polimento</h2><p class="lead">Fazemos a peça nova e cuidamos da que você já tem.</p></div>
+ <div class="bento">
+  <a class="cd g an" data-wa="Oi! Vim pelo site. Tenho uma ideia (ou uma foto) e quero transformar em joia."><div class="im"><img src="img/cruz.webp" loading="lazy" alt="Cordão de ouro 18k com pingente de cruz e Cristo, pingente criado com exclusividade"></div><div class="t"><h3>Joia sob encomenda</h3><p>Uma avó trouxe a foto de um brinco e pediu um igual para a neta. Fizemos o par, com pérolas e ouro 18k. Se você tem uma foto, um desenho ou só uma ideia, dá para começar.</p></div></a>
+  <a class="cd an" data-wa="Oi! Vim pelo site e quero um orçamento de alianças."><div class="im"><img src="img/aliancas-bicolor.webp" loading="lazy" alt="Par de alianças em dois tons sobre a bancada"></div><div class="t"><h3>Alianças</h3><p>Noivado, casamento e bodas, no modelo e na largura que combinam com vocês.</p></div></a>
+  <a class="cd an" data-wa="Oi! Vim pelo site e quero saber sobre gravação em aliança."><div class="im"><img src="img/laser.webp" loading="lazy" alt="Aliança presa na máquina enquanto o laser grava um nome por dentro"></div><div class="t"><h3>Gravação interna</h3><p>Nomes, datas, frases ou símbolos. À mão, com traço único, ou a laser, com traço nítido.</p></div></a>
+  <a class="cd an" data-wa="Oi! Vim pelo site e quero um orçamento de anel de formatura. Meu curso é: "><div class="im"><img src="img/formatura.webp" loading="lazy" alt="Anel de formatura de Psicologia com pedra azul em gota"></div><div class="t"><h3>Anel de formatura</h3><p>Com os símbolos do seu curso, em ouro 18k e prata 925. Este é de Psicologia.</p></div></a>
+  <a class="cd an" data-wa="Oi! Vim pelo site e quero restaurar uma joia. Vou mandar a foto dela."><div class="im"><img src="img/nossa-senhora.webp" loading="lazy" alt="Anel de ouro de Nossa Senhora Aparecida com pedras pretas, depois da manutenção"></div><div class="t"><h3>Manutenção</h3><p>Limpeza ultrassônica, polimento e ajuste das garras. Também reduzimos anéis.</p></div></a>
+ </div>
+</div></section>
+
+<section id="pecas" style="padding-top:0"><div class="w">
+ <div class="cab an"><h2>Peças que já passaram por aqui</h2></div>
+ <div class="sf an" id="sf"></div>
+</div></section>
+
+<section class="esc" id="gravacao"><div class="w">
+ <div class="cab an"><h2>Escreva e veja dentro da aliança</h2><p class="lead">Coloque os nomes, escolha o material e mande o pedido pronto no WhatsApp.</p></div>
+ <form class="sim" id="sim">
+  <div class="palco" aria-hidden="true"><div class="par"><div id="r1"></div><div id="r2"></div></div><p class="r">Simulação ilustrativa. O modelo final é combinado com você.</p></div>
+  <div class="cp">
+   <div class="dois">
+    <div><label class="n" for="g1">Gravar na 1ª</label><input class="in" id="g1" maxlength="20" placeholder="Nome ou data" autocomplete="off"></div>
+    <div><label class="n" for="g2">Gravar na 2ª</label><input class="in" id="g2" maxlength="20" placeholder="Nome ou data" autocomplete="off"></div>
+   </div>
+   <fieldset><legend>Material</legend><div class="op"><label><input type="radio" name="m" value="Ouro 18k" checked><span>Ouro 18k</span></label><label><input type="radio" name="m" value="Prata 925"><span>Prata 925</span></label></div></fieldset>
+   <fieldset><legend>Tipo de gravação</legend><div class="op"><label><input type="radio" name="t" value="Manual" checked><span>Manual</span></label><label><input type="radio" name="t" value="A laser"><span>A laser</span></label></div></fieldset>
+   <fieldset><legend>Para quê?</legend><div class="op"><label><input type="radio" name="o" value="Namoro"><span>Namoro</span></label><label><input type="radio" name="o" value="Noivado"><span>Noivado</span></label><label><input type="radio" name="o" value="Casamento" checked><span>Casamento</span></label><label><input type="radio" name="o" value="Bodas"><span>Bodas</span></label></div></fieldset>
+   <div class="dois">
+    <div><label class="n" for="a1">Aro da 1ª</label><select class="in" id="a1"></select></div>
+    <div><label class="n" for="a2">Aro da 2ª</label><select class="in" id="a2"></select></div>
+   </div>
+   <p class="obs">Não sabe o aro? <a href="#medida">Descubra logo abaixo</a>.</p>
+   <button class="bt o" type="submit">Pedir orçamento desta aliança</button>
+  </div>
+ </form>
+</div></section>
+
+<section id="medida"><div class="w med">
+ <img class="an" src="img/aneleira.webp" loading="lazy" alt="Anel com pedra verde no medidor de aros, entre os números 19 e 21">
+ <div class="an" style="display:grid;gap:24px">
+  <h2>Qual é o seu aro?</h2>
+  <ul class="passos"><li>Enrole um barbante na base do dedo, sem apertar.</li><li>Marque onde as pontas se encontram.</li><li>Estique na régua e conte os milímetros.</li></ul>
+  <div class="regua"><label for="mm"><span>Medida do barbante</span><output id="mmv">58 mm</output></label><input type="range" id="mm" min="48" max="75" value="58"><div class="res"><div><small>Seu aro aproximado</small><strong id="aro">18</strong></div><div class="acoes" style="width:auto"><button class="bt l" type="button" data-usa="1" style="width:auto">Usar na 1ª</button><button class="bt l" type="button" data-usa="2" style="width:auto">Usar na 2ª</button></div></div></div>
+  <p class="lead" id="usado" role="status" style="font-size:16px">Meça no fim do dia, quando o dedo está mais cheio. A medida certa é confirmada antes de fazer a peça.</p>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="w mat">
+ <div class="an" style="display:grid;gap:18px;align-content:start"><h2>Qual material é para você?</h2><p class="lead">Trabalhamos com quatro. A escolha depende do uso e do quanto você quer investir.</p></div>
+ <dl class="an">
+  <div><dt>Ouro 18k</dt><dd>75% de ouro puro, o padrão da joalheria no Brasil. Dá para polir, ajustar e passar para a próxima geração.</dd></div>
+  <div><dt>Prata 925</dt><dd>92,5% de prata. Brilho claro e preço mais leve, em alianças, solitários, correntes e conjuntos.</dd></div>
+  <div><dt>Semijoia</dt><dd>Metal com banho de ouro. Boa para variar o visual e para presentear.</dd></div>
+  <div><dt>Aço inox</dt><dd>Não escurece e aguenta água, suor e treino. Muito usado em cruzes e medalhas.</dd></div>
+ </dl>
+</div></section>
+
+<section class="esc"><div class="w quem">
+ <img class="rt an" src="img/retrato.webp" loading="lazy" width="786" height="800" alt="Retrato do responsável pela Coelho Filho Joias">
+ <div class="an" style="display:grid;gap:24px;justify-items:start"><p class="val">Honestidade, seriedade e confiabilidade.</p><p class="lead">Joia é compra de confiança. Por isso a conversa é direta: você explica o que quer, recebe o orçamento e acompanha cada escolha, do material à gravação.</p><a class="bt l" href="https://www.instagram.com/coelhofilhojoias/" target="_blank" rel="noopener">Ver o trabalho no Instagram</a></div>
+</div></section>
+
+<section id="duvidas"><div class="w faq">
+ <div class="an" style="display:grid;gap:18px"><h2>Pergunte antes de encomendar</h2><p class="lead">Toque em uma pergunta para ver a resposta.</p></div>
+ <div class="chat an" id="chat"></div>
+</div></section>
+
+<section style="padding-top:0"><div class="w">
+ <div class="cab an"><h2>Fale com a gente</h2></div>
+ <div class="ped an">
+  <a data-wa="Oi! Vim pelo site e quero fazer um orçamento."><h3>WhatsApp</h3><p>(31) 97584-7697</p><p>Mande a foto ou a ideia da peça.</p></a>
+  <a href="https://www.instagram.com/coelhofilhojoias/" target="_blank" rel="noopener"><h3>Instagram</h3><p>@coelhofilhojoias</p><p>Peças novas e bastidores.</p></a>
+  <div><h3>Onde atendemos</h3><p>Grande Belo Horizonte</p><p>Envio para todo o Brasil.</p></div>
+ </div>
+</div></section>
+
+<section class="fim"><div class="w"><h2>Tem uma data chegando?</h2><p>Peça feita à mão precisa de tempo na bancada. Chame com antecedência e conte para quando você precisa.</p><a class="bt" data-wa="Oi! Vim pelo site. Preciso de uma joia para o dia: ">Contar minha ideia no WhatsApp</a></div></section>
+</main>
+
+<footer><div class="w">
+ <img class="lo" src="img/logo-ouro.webp" loading="lazy" width="916" height="624" alt="Coelho Filho Joias">
+ <div class="c3"><div><b>Coelho Filho Joias</b>Joias em ouro 18k e prata 925, feitas à mão.</div><div><b>Contato</b><a data-wa="Oi! Vim pelo site.">(31) 97584-7697</a><br><a href="https://www.instagram.com/coelhofilhojoias/" target="_blank" rel="noopener">@coelhofilhojoias</a></div><div><b>Atendimento</b>Grande Belo Horizonte e envio para todo o Brasil.</div></div>
+ <p class="cr">Site e anúncios por Smart Mídias</p>
+</div></footer>
+
+<div class="barra"><a class="bt l" href="#gravacao">Montar aliança</a><a class="bt o" data-wa="Oi! Vim pelo site e quero fazer um orçamento.">WhatsApp</a></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const WA='5531975847697',wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+$$('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+const topo=$('#topo'),vid=()=>topo.classList.toggle('v',scrollY>50);addEventListener('scroll',vid,{passive:true});vid();
+$('#fita').innerHTML+=$('#fita').innerHTML;
+
+/* galeria */
+const P=[['ametista','Colar com ametista','Pedra quadrada e diamantes em volta','50% 100%'],['terco','Colar terço','Ouro 18k, com dez ave-marias','50% 75%'],['cruz','Cruz com Cristo','Ouro 18k, pingente criado em modelagem 3D','50% 78%'],['solitario','Solitário','Prata 925 com moissanite','50% 22%'],['aliancas-cravadas','Alianças com friso','Par com fileiras de pedras cravadas'],['berloques','Pulseira de berloques','Cada pingente conta uma parte da história','50% 100%'],['prata','Alianças e solitário','O trio para o pedido e para o sim'],['groumet','Conjunto groumet','Colar e pulseira']];
+const sf=$('#sf');
+P.forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-expanded',i==0);b.innerHTML=`<img src="img/${p[0]}.webp" loading="lazy" alt="${p[1]}" style="object-position:${p[3]||'50% 55%'}"><span class="lg"><b>${p[1]}</b><span>${p[2]}</span></span>`;
+ const ab=()=>[...sf.children].forEach(x=>x.setAttribute('aria-expanded',x==b));b.onclick=ab;b.onpointerenter=e=>{if(e.pointerType=='mouse'&&innerWidth>860)ab()};sf.append(b)});
+
+/* aliança */
+const svgNS='http://www.w3.org/2000/svg';
+const COR={'Ouro 18k':{f:['#7A5216','#E2B65F','#FFF0C2','#C8963F','#8A5F1F','#E8C06C','#7A5216'],a:'#F6DC9C',i:['#6B4713','#B98736','#D9AC56','#B07E2E','#5E3D0F'],t:'#3F2706',h:'#F3D490'},
+ 'Prata 925':{f:['#6D747B','#D5DADE','#FFFFFF','#AEB6BC','#7B838A','#E1E5E8','#6D747B'],a:'#F4F6F7',i:['#646B72','#A9B1B8','#CBD1D6','#A0A8AF','#5A6168'],t:'#2B3138',h:'#EEF1F3'}};
+function anel(el,n,txt,mat,tip){
+ const c=COR[mat],g=(id,a)=>`<linearGradient id="${id}${n}">${a.map((x,i)=>`<stop offset="${i/(a.length-1)}" stop-color="${x}"/>`).join('')}</linearGradient>`;
+ const sz=txt.length>14?25:txt.length>9?30:36;
+ el.innerHTML=`<svg viewBox="0 0 400 290" xmlns="${svgNS}"><defs>${g('f',c.f)}${g('i',c.i)}<clipPath id="c${n}"><ellipse cx="200" cy="112" rx="166" ry="86"/></clipPath><path id="p${n}" d="M42 166A158 82 0 0 1 358 166"/><radialGradient id="s${n}"><stop offset="0" stop-color="#05070b" stop-opacity=".75"/><stop offset="1" stop-color="#05070b" stop-opacity="0"/></radialGradient></defs>
+ <ellipse cx="200" cy="204" rx="196" ry="80" fill="url(#s${n})"/>
+ <path d="M20 112V176A180 97 0 0 0 380 176V112Z" fill="url(#f${n})"/>
+ <ellipse cx="200" cy="112" rx="180" ry="97" fill="${c.a}"/>
+ <ellipse cx="200" cy="112" rx="166" ry="86" fill="url(#i${n})"/>
+ <g clip-path="url(#c${n})"><ellipse cx="200" cy="176" rx="166" ry="86" fill="#171D27"/><ellipse cx="200" cy="176" rx="166" ry="86" fill="none" stroke="${c.a}" stroke-opacity=".55" stroke-width="2"/></g>
+ <path d="M20 112A180 97 0 0 0 380 112" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/>
+ ${[['h',1.2],['t',0]].map(([k,d])=>`<text transform="translate(0 ${d})" text-anchor="middle" fill="${c[k]}" style="font:${tip=='Manual'?`${sz+12}px 'Pinyon Script',cursive;stroke:${c[k]};stroke-width:.7px`:`${sz-8}px Forum,serif`};letter-spacing:${tip=='Manual'?0:'.06em'}"><textPath href="#p${n}" startOffset="50%"></textPath></text>`).join('')}</svg>`;
+ el.querySelectorAll('textPath').forEach(t=>t.textContent=txt);
+}
+const v=n=>$(`input[name=${n}]:checked`).value;
+function des(){anel($('#r1'),1,$('#g1').value.trim()||'Renata',v('m'),v('t'));anel($('#r2'),2,$('#g2').value.trim()||'Marcos',v('m'),v('t'))}
+['a1','a2'].forEach(id=>{let h='<option value="">Não sei ainda</option>';for(let i=8;i<=35;i++)h+=`<option>${i}</option>`;$('#'+id).innerHTML=h});
+$('#sim').addEventListener('input',des);des();
+$('#sim').addEventListener('submit',e=>{e.preventDefault();const g=[$('#g1').value.trim(),$('#g2').value.trim()],a=x=>$(x).value||'não sei ainda';
+ open(wa(['Oi! Montei minha aliança no site e quero um orçamento.','','Ocasião: '+v('o'),'Material: '+v('m'),'Gravação: '+(g[0]||g[1]?v('t')+' ('+g.filter(Boolean).join(' e ')+')':v('t')+', texto a combinar'),'Aro da 1ª: '+a('#a1'),'Aro da 2ª: '+a('#a2')].join('\n')),'_blank','noopener')});
+
+/* aro brasileiro = circunferência interna em mm menos 40 */
+const mm=$('#mm'),ar=()=>{$('#mmv').textContent=mm.value+' mm';$('#aro').textContent=mm.value-40};mm.oninput=ar;ar();
+$$('[data-usa]').forEach(b=>b.onclick=()=>{$('#a'+b.dataset.usa).value=mm.value-40;$('#usado').textContent=`Pronto: aro ${mm.value-40} marcado na ${b.dataset.usa}ª aliança do simulador.`});
+
+/* dúvidas */
+const Q=[['Vocês fazem uma joia a partir de foto?','Sim. Mande a foto, o desenho ou a descrição no WhatsApp. A partir dela a gente conversa sobre material, tamanho e orçamento.'],['O que dá para gravar na aliança?','Nomes, datas, frases curtas e símbolos. A gravação pode ser manual, com traço artesanal, ou a laser, com traço mais nítido.'],['Minha aliança está riscada e sem brilho. Tem jeito?','Na maioria das vezes, sim. Fazemos limpeza ultrassônica, polimento e revisão das garras e pedras. Mande uma foto para uma primeira avaliação.'],['Meu anel ficou largo. Vocês ajustam?','Fazemos redução de anéis. Como cada modelo tem um limite, o ideal é avaliar a peça antes.'],['Vocês entregam fora de BH?','Sim, enviamos para todo o Brasil. Prazo e frete são combinados no WhatsApp.']];
+const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+Q.forEach(([q,r],i)=>{const b=document.createElement('button'),d=document.createElement('div');b.type='button';b.textContent=q;b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','r_'+i);d.id='r_'+i;d.className='rs';d.hidden=true;d.setAttribute('aria-live','polite');let tm;
+ b.onclick=()=>{clearTimeout(tm);const ab=d.hidden;d.hidden=!ab;b.setAttribute('aria-expanded',ab);if(ab){if(red)d.textContent=r;else{d.innerHTML='<span class="dg"><i></i><i></i><i></i></span>';tm=setTimeout(()=>d.textContent=r,750)}}};$('#chat').append(b,d)});
+$('#chat button').click();
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});$$('.an').forEach(e=>io.observe(e));
+</script>
+</body>
+</html>
