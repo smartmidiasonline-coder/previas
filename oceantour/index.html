@@ -111,6 +111,9 @@ header :focus-visible{outline-color:#fff}
 .pr .btn{width:100%;margin-top:14px}
 #cards .ph{aspect-ratio:4/3}#cards .ph:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(rgba(3,26,58,0),rgba(3,26,58,.82))}
 #cards .ph h3{position:absolute;z-index:1;left:22px;right:22px;bottom:16px;color:#fff;font-size:2rem;font-weight:800;letter-spacing:-.03em;line-height:1.05}#cards .tag{z-index:1}#cards .card{box-shadow:0 14px 40px rgba(5,44,88,.12)}
+.duo .btn{gap:12px;text-align:left;line-height:1.15}.duo small{display:block;font-weight:500;font-size:.8rem}.duo svg{flex:none}
+.fale{display:grid;grid-template-columns:1fr auto;align-items:center;gap:24px 40px;background:linear-gradient(#03336a,#0468b0);color:#fff;border-radius:28px;padding:34px 40px}.fale p{color:#e3f3fd;margin-top:8px}.fale .duo{display:flex;gap:14px}.fale .btn{min-height:66px;min-width:190px;font-size:1.15rem}
+@media(max-width:760px){.fale{width:calc(100% - 32px);margin-inline:auto;grid-template-columns:1fr;padding:26px 22px}.fale .duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fale .btn{min-width:0;padding:10px 14px;font-size:1.05rem}}
 .note{color:var(--mute);font-size:.92rem;margin-top:18px;max-width:80ch}
 
 .chips{display:flex;gap:8px;flex-wrap:wrap}
@@ -270,6 +273,8 @@ dialog .x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-ra
  <p class="note">Sujeito a disponibilidade e alteração sem aviso prévio. Consulte condições e outras datas de saída.</p>
 </div></section>
 
+<section id="contato"><div class="w fale"><div><h2>Fale direto com a gente</h2><p>Escolha quem vai atender você e a conversa já abre no WhatsApp.</p></div><div class="duo"><a class="btn gold" target="_blank" rel="noopener" href="https://wa.me/5531988077030?text=Oi%2C%20Shirlene%21%20Vim%20pelo%20site%20e%20quero%20planejar%20uma%20viagem."><svg class="i"><use href="#chat"/></svg><span><small>WhatsApp</small>Shirlene</span></a><a class="btn gold" target="_blank" rel="noopener" href="https://wa.me/5531983685290?text=Oi%2C%20Priscila%21%20Vim%20pelo%20site%20e%20quero%20planejar%20uma%20viagem."><svg class="i"><use href="#chat"/></svg><span><small>WhatsApp</small>Priscila</span></a></div></div></section>
+
 <section id="viagens"><div class="w">
  <div class="top"><div><h2>Que viagem combina com você?</h2><p>Escolha um estilo e conte o que imagina. A Shirlene monta as opções.</p></div></div>
  <div class="cards">
@@ -327,7 +332,7 @@ dialog .x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-ra
  <div class="end"><img src="img/logo-original.png" width="1441" height="213" alt="Oceantour" loading="lazy"><span>Site e anúncios por Smart Mídias</span></div>
 </div></footer>
 
-<div class="mb"><a class="btn line" href="#pacotes">Ver pacotes</a><button class="btn gold" data-msg="Oi! Vim pelo site e quero um orçamento de viagem.">Orçamento</button></div>
+<div class="mb duo"><a class="btn dark" target="_blank" rel="noopener" href="https://wa.me/5531988077030?text=Oi%2C%20Shirlene%21%20Vim%20pelo%20site%20e%20quero%20planejar%20uma%20viagem."><svg class="i"><use href="#chat"/></svg><span><small>WhatsApp</small>Shirlene</span></a><a class="btn dark" target="_blank" rel="noopener" href="https://wa.me/5531983685290?text=Oi%2C%20Priscila%21%20Vim%20pelo%20site%20e%20quero%20planejar%20uma%20viagem."><svg class="i"><use href="#chat"/></svg><span><small>WhatsApp</small>Priscila</span></a></div>
 
 <dialog id="dlg" aria-labelledby="dt"><button class="x" type="button" aria-label="Fechar">×</button>
  <h2 id="dt">Com quem você quer falar?</h2><p>Sua mensagem já está pronta. Mude o que quiser e escolha quem vai atender você.</p>
