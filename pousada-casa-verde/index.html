@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hotel &amp; Pousada Casa Verde · Cordisburgo, MG</title>
+<meta name="description" content="Pousada no centro de Cordisburgo, a poucos passos do Museu Casa Guimarães Rosa e perto da Gruta de Maquiné. Café da manhã incluso, piscina, bar e aceita pets.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hotel &amp; Pousada Casa Verde · prévia do novo site">
+<meta property="og:description" content="Descanso no coração do Grande Sertão: café da manhã incluso, piscina e nota 4,9 no Google, no centro de Cordisburgo.">
+<meta property="og:image" content="https://smartmidiasonline-coder.github.io/previas/pousada-casa-verde/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c2f1e">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: pousada mineira acolhedora, elegante sem ser fria
+   IDEA: o verde da casa e o dourado do sertão de Guimarães Rosa
+   COLOUR and TYPE: verde-floresta da logo, creme, dourado; Marcellus (mesma família de serifa da marca) + Manrope leve */
+:root{--bg:#f7f3ea;--bg2:#efe8d9;--ink:#17261d;--soft:#5d6b61;--verde:#104c2f;--verde2:#1d6a44;--noite:#0c2f1e;--ouro:#c29a48;--ouro2:#e0c07c;--card:#fffdf8;--line:rgba(16,76,47,.12);--r:24px;--hd:Marcellus,Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}img{height:auto}a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px;border-radius:8px}
+.w{max-width:1160px;margin:0 auto;padding:0 max(4.5vw,18px)}
+section{padding:clamp(70px,10vw,118px) 0}
+h1,h2,h3{font-family:var(--hd);font-weight:400;margin:0;text-wrap:balance;letter-spacing:.005em}
+.tag{display:inline-flex;align-items:center;gap:10px;font:600 12.5px/1 Manrope,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--verde2)}
+.tag::before{content:"";width:26px;height:1px;background:var(--ouro)}
+.tt{font-size:clamp(34px,5vw,56px);line-height:1.06;margin:16px 0 16px;max-width:740px}
+.tt em{font-style:normal;color:var(--verde2);background:linear-gradient(transparent 68%,rgba(194,154,72,.28) 68%)}
+.ld{color:var(--soft);max-width:600px;margin:0;font-size:18px;font-weight:300}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-2px)}
+.b1{background:var(--verde);color:#fff;box-shadow:0 12px 30px -12px rgba(16,76,47,.7)}
+.b1:hover{background:var(--verde2)}
+.b2{background:transparent;color:var(--verde);border:1.5px solid rgba(16,76,47,.3)}
+.b2:hover{border-color:var(--verde);background:rgba(16,76,47,.05)}
+.bo{background:var(--ouro);color:var(--noite)}
+.btn svg{width:20px;height:20px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* topo */
+.top{position:sticky;top:0;z-index:20;transition:background .3s,box-shadow .3s,backdrop-filter .3s}
+.top.s{background:rgba(247,243,234,.78);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 1px 0 var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:74px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:62px;height:auto}
+.brand span{font:400 19px/1.05 var(--hd);color:var(--verde)}
+.brand small{display:block;font:600 10.5px/1.4 Manrope,sans-serif;letter-spacing:.22em;color:var(--ouro);text-transform:uppercase}
+.menu{display:flex;gap:28px;font-size:15px;font-weight:500}
+.menu a{text-decoration:none;color:var(--soft);padding:10px 0}
+.menu a:hover{color:var(--verde)}
+.nav .btn{min-height:46px;padding:0 20px;font-size:15px}
+@media (max-width:900px){.menu{display:none}}
+@media (max-width:520px){.nav .btn{display:none}}
+
+/* hero */
+.hero{padding:clamp(28px,5vw,60px) 0 clamp(70px,9vw,110px);position:relative}
+.hg{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,70px);align-items:center}
+.hero h1{font-size:clamp(40px,6.4vw,76px);line-height:1.02;margin:18px 0 22px}
+.hero h1 em{font-style:normal;color:var(--verde2);display:inline-block;position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.02em;height:.12em;background:var(--ouro);opacity:.45;border-radius:4px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 30px}
+.gnote{display:flex;align-items:center;gap:14px;font-size:15px;color:var(--soft)}
+.gnote b{font:400 34px/1 var(--hd);color:var(--ink)}
+.stars{color:var(--ouro);letter-spacing:2px;font-size:17px}
+.arch{position:relative;aspect-ratio:4/5;border-radius:999px 999px var(--r) var(--r);overflow:hidden;background:linear-gradient(170deg,#1d6a44 0%,#104c2f 52%,#0c2f1e 100%);box-shadow:0 40px 80px -40px rgba(12,47,30,.7)}
+.arch svg.scene{position:absolute;inset:0;width:100%;height:100%}
+.arch .lg{position:absolute;height:auto;left:50%;top:58%;transform:translate(-50%,-50%);width:74%}
+.glass{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:18px;background:rgba(255,253,248,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.7);box-shadow:0 18px 40px -20px rgba(12,47,30,.5);font-size:13.5px;line-height:1.3;color:var(--soft);animation:fl 6s ease-in-out infinite}
+.glass b{display:block;font:400 21px/1.1 var(--hd);color:var(--verde)}
+.glass i{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--verde);color:var(--ouro2);font-style:normal;flex:none}
+.glass i svg{width:21px;height:21px}
+.g1{left:-22px;top:16%}.g2{right:-18px;bottom:-20px;animation-delay:-3s}
+@keyframes fl{50%{transform:translateY(-10px)}}
+@media (max-width:900px){.hg{grid-template-columns:1fr}.arch{max-width:440px;width:100%;margin:10px auto 0}.g1{left:0}.g2{right:0}}
+
+/* ticker */
+.tick{background:var(--noite);color:#e9e2cf;overflow:hidden;padding:18px 0;border-block:1px solid rgba(194,154,72,.25)}
+.tk{display:flex;width:max-content;animation:tk 38s linear infinite}
+.tk span{display:inline-flex;align-items:center;gap:26px;padding-right:26px;white-space:nowrap;font:400 19px var(--hd);letter-spacing:.03em}
+.tk span::after{content:"✦";color:var(--ouro);font-size:13px}
+@keyframes tk{to{transform:translateX(-50%)}}
+
+/* bento */
+.hd{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px;transition:transform .35s,border-color .35s,box-shadow .35s}
+.c:hover{transform:translateY(-4px);border-color:rgba(16,76,47,.35);box-shadow:0 22px 44px -28px rgba(12,47,30,.45)}
+.c .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:rgba(16,76,47,.07);color:var(--verde);margin-bottom:20px;transition:background .35s,color .35s}
+.c:hover .ic{background:var(--verde);color:var(--ouro2)}
+.c .ic svg{width:26px;height:26px}
+.c h3{font-size:24px;margin-bottom:8px}
+.c p{margin:0;color:var(--soft);font-size:15.5px}
+.c.big{grid-row:span 2;background:linear-gradient(160deg,var(--verde) 0%,var(--noite) 100%);color:#f2ecdc;border:0;display:flex;flex-direction:column;position:relative;overflow:hidden;padding:36px}
+.c.big p{color:#c9d6cc;font-size:16.5px}
+.c.big h3{font-size:clamp(28px,3vw,36px);margin:auto 0 12px}
+.c.big .ic{background:rgba(224,192,124,.15);color:var(--ouro2)}
+.c.big ul{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px;font-size:15px;color:#e5ddc8}
+.c.big li{display:flex;gap:10px}.c.big li::before{content:"✦";color:var(--ouro)}
+.badge{position:absolute;top:26px;right:26px;background:var(--ouro);color:var(--noite);font:700 11.5px/1 Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:9px 13px;border-radius:999px}
+.c.big .sv{position:absolute;right:-40px;top:70px;width:260px;opacity:.13}
+@media (max-width:900px){.bento{grid-template-columns:1fr 1fr}.c.big{grid-column:1/-1;grid-row:auto;min-height:380px}}
+@media (max-width:560px){.bento{grid-template-columns:1fr}}
+
+/* galeria sanfona */
+.acc{display:flex;gap:12px;height:500px}
+.ap{position:relative;flex:1;border-radius:var(--r);overflow:hidden;cursor:pointer;transition:flex .7s cubic-bezier(.2,.7,.2,1);background:var(--verde);border:0;padding:0;text-align:left;color:#fff}
+.ap.on,.ap:hover{flex:3.2}
+.ap svg{position:absolute;inset:0;width:100%;height:100%}
+.ap .cap{position:absolute;left:0;right:0;bottom:0;padding:26px 24px;background:linear-gradient(transparent,rgba(8,30,19,.85))}
+.ap .cap b{display:block;font:400 25px/1.15 var(--hd)}
+.ap:not(.on):not(:hover) .cap b{font-size:19px}
+.ap .cap span{display:block;font-size:14.5px;color:#d7e0d8;max-height:0;opacity:0;overflow:hidden;transition:max-height .6s,opacity .6s}
+.ap.on .cap span,.ap:hover .cap span{max-height:80px;opacity:1;margin-top:6px}
+@media (max-width:760px){.acc{flex-direction:column;height:auto}.ap,.ap.on,.ap:hover{flex:none;height:210px}.ap .cap span{max-height:80px;opacity:1;margin-top:6px}}
+
+/* perto */
+.near{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+.nr{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;position:relative}
+.nr .d{display:inline-block;font:600 12.5px/1 Manrope,sans-serif;letter-spacing:.08em;color:var(--verde);background:rgba(16,76,47,.08);padding:9px 12px;border-radius:999px;margin-bottom:18px}
+.nr h3{font-size:23px;margin-bottom:8px}.nr p{margin:0;color:var(--soft);font-size:15.5px}
+@media (max-width:820px){.near{grid-template-columns:1fr}}
+
+/* simulador */
+.simw{background:var(--bg2)}
+.sim{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start}
+.form{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,3.5vw,36px)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f{display:block;margin-bottom:16px}
+.f>span{display:block;font-size:13.5px;font-weight:600;color:var(--soft);margin-bottom:7px}
+.f input,.f select,.f textarea{width:100%;min-height:50px;border:1.5px solid rgba(16,76,47,.16);border-radius:14px;background:#fff;padding:12px 14px;font-size:16px;transition:border-color .2s}
+.f textarea{min-height:84px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--verde)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(16,76,47,.18);font-size:14.5px;font-weight:500;cursor:pointer;transition:all .2s;background:#fff}
+.chips input:checked+span{background:var(--verde);color:#fff;border-color:var(--verde)}
+.chips input:focus-visible+span{outline:3px solid var(--ouro);outline-offset:2px}
+.step{display:flex;align-items:center;border:1.5px solid rgba(16,76,47,.16);border-radius:14px;background:#fff;min-height:50px;overflow:hidden}
+.step button{width:48px;height:48px;border:0;background:none;font-size:22px;color:var(--verde);cursor:pointer}
+.step output{flex:1;text-align:center;font-weight:600}
+.res{position:sticky;top:94px;background:var(--noite);color:#e9e2cf;border-radius:var(--r);padding:clamp(24px,3.5vw,34px);overflow:hidden}
+.res h3{font-size:26px;color:#fff;margin-bottom:4px}
+.res .sub{color:#a9bcae;font-size:14px;margin:0 0 20px}
+.bub{background:#1a4a32;border-radius:18px 18px 18px 6px;padding:16px 18px;font-size:15px;line-height:1.55;white-space:pre-line;color:#eef2ea;min-height:150px}
+.nights{display:flex;gap:10px;margin:18px 0}
+.nights div{flex:1;background:rgba(255,255,255,.05);border:1px solid rgba(224,192,124,.2);border-radius:16px;padding:12px 14px}
+.nights b{display:block;font:400 28px/1.1 var(--hd);color:var(--ouro2)}
+.nights small{color:#a9bcae;font-size:12.5px}
+.alert{display:none;gap:10px;align-items:flex-start;background:rgba(224,192,124,.12);border:1px solid rgba(224,192,124,.35);color:#f1e3bd;border-radius:14px;padding:12px 14px;font-size:14px;margin-bottom:16px}
+.alert.on{display:flex}
+.res .btn{width:100%}
+@media (max-width:900px){.sim{grid-template-columns:1fr}.res{position:static}}
+@media (max-width:420px){.row{grid-template-columns:1fr}}
+
+/* avaliações */
+.rev{background:var(--noite);color:#e9e2cf;position:relative;overflow:hidden}
+.rev .tag{color:var(--ouro2)}
+.rev .tt{color:#fff}
+.rg{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,70px);align-items:center}
+.score b{display:block;font:400 clamp(96px,14vw,168px)/.9 var(--hd);color:#fff}
+.score .stars{font-size:24px;margin:10px 0 8px}
+.score p{color:#a9bcae;margin:0 0 26px}
+.quotes{display:grid;gap:16px}
+.q{background:rgba(255,255,255,.04);border:1px solid rgba(224,192,124,.18);border-radius:var(--r);padding:24px 26px}
+.q p{margin:0 0 12px;font:400 21px/1.4 var(--hd);color:#f4efe2}
+.q small{color:#a9bcae;font-size:14px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.pills span{border:1px solid rgba(224,192,124,.35);color:#eadcb6;border-radius:999px;padding:9px 15px;font-size:14px}
+@media (max-width:860px){.rg{grid-template-columns:1fr}}
+
+/* faq chat */
+.chat{max-width:760px;margin:0 auto;display:grid;gap:14px}
+.qq{justify-self:end;max-width:88%;min-height:48px;background:var(--verde);color:#fff;border:0;border-radius:22px 22px 6px 22px;padding:14px 20px;font-size:16px;font-weight:500;text-align:left;cursor:pointer;transition:background .2s}
+.qq:hover{background:var(--verde2)}
+.qq[aria-expanded=true]{background:var(--noite)}
+.aa{justify-self:start;max-width:88%;background:var(--card);border:1px solid var(--line);border-radius:22px 22px 22px 6px;padding:14px 20px;font-size:16px;color:var(--ink)}
+.aa[hidden]{display:none}
+.dots{display:inline-flex;gap:5px;padding:4px 0}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--soft);opacity:.4;animation:dt 1s infinite}
+.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes dt{50%{opacity:1;transform:translateY(-3px)}}
+
+/* local */
+.loc{display:grid;grid-template-columns:.85fr 1.15fr;gap:20px}
+.info{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,3.5vw,36px)}
+.info dl{margin:24px 0 26px;display:grid;gap:18px}
+.info dt{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ouro)}
+.info dd{margin:4px 0 0;font-size:16.5px}
+.info dd a{color:var(--verde);font-weight:600;text-decoration:none}
+.map{border-radius:var(--r);overflow:hidden;min-height:420px;border:1px solid var(--line);background:var(--bg2)}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+@media (max-width:860px){.loc{grid-template-columns:1fr}}
+
+/* cta final */
+.fin{background:linear-gradient(140deg,var(--verde2),var(--verde) 55%,var(--noite));color:#fff;border-radius:clamp(24px,4vw,40px);padding:clamp(40px,7vw,84px);text-align:center;position:relative;overflow:hidden}
+.fin h2{font-size:clamp(34px,5vw,58px);line-height:1.06;max-width:760px;margin:14px auto 16px}
+.fin p{color:#cfdcd2;max-width:540px;margin:0 auto 30px;font-weight:300;font-size:18px}
+.fin .tag{color:var(--ouro2)}
+.fin .cta{justify-content:center;margin:0}
+.fin .b2{color:#fff;border-color:rgba(255,255,255,.45)}
+.fin .b2:hover{background:rgba(255,255,255,.08)}
+
+/* rodapé */
+footer{background:var(--noite);color:#b9c7bd;padding:70px 0 120px;margin-top:clamp(70px,10vw,110px);overflow:hidden}
+.fbig{font:400 13.4vw/.9 var(--hd);text-align:center;white-space:nowrap;background:linear-gradient(180deg,#e0c07c,rgba(224,192,124,.08));-webkit-background-clip:text;background-clip:text;color:transparent;margin:0 0 50px;letter-spacing:-.01em}
+.fc{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;font-size:15px;border-top:1px solid rgba(224,192,124,.18);padding-top:36px}
+.fc h4{margin:0 0 10px;color:#fff;font:400 18px var(--hd)}
+.fc p{margin:0}.fc a{color:#e9e2cf;text-decoration:none}
+.cred{margin-top:40px;font-size:13.5px;color:#7f9486;text-align:center}
+.cred a{color:var(--ouro2);text-decoration:none}
+@media (min-width:761px){footer{padding-bottom:60px}}
+@media (max-width:760px){.fc{grid-template-columns:1fr}}
+
+/* barra mobile */
+.mbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:25;display:none;gap:8px;padding:8px;border-radius:999px;background:rgba(12,47,30,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 14px 34px -12px rgba(0,0,0,.5)}
+.mbar .btn{flex:1;min-height:48px;padding:0 14px;font-size:15px}
+.mbar .wa{flex:none;width:48px;padding:0;background:#25d366;color:#fff}
+@media (max-width:760px){.mbar{display:flex}}
+</style>
+</head>
+<body>
+<style>.pv{background:#0f1530;color:#e3e8fb;font:14px/1.4 system-ui,sans-serif;text-align:center;padding:10px 44px 10px 14px;position:relative;z-index:30}.pv a{color:#f4a3c4;font-weight:700;white-space:nowrap}.pv button{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;color:#e3e8fb;font-size:22px;width:40px;height:40px;cursor:pointer}</style>
+<div class="pv">Prévia do novo site do Hotel &amp; Pousada Casa Verde, feita pela <b>Smart Mídias</b>. Ainda não é o site oficial. <a href="https://wa.me/5531983638538?text=Oi%20Matheus!%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20Pousada%20Casa%20Verde%20e%20quero%20saber%20mais.">Quero este site →</a><button type="button" aria-label="Fechar aviso" onclick="this.parentNode.hidden=true">×</button></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18V7M21 18v-5a3 3 0 0 0-3-3h-7v6M3 14h18M3 18h18M7 11.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9ZM16 10h1.5a2.5 2.5 0 0 1 0 5H16M8 3v3M12 3v3M3 21h14"/></symbol>
+  <symbol id="i-pool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17c1.7 0 1.7-1 3.3-1s1.7 1 3.4 1 1.6-1 3.3-1 1.7 1 3.3 1 1.7-1 3.4-1 1.6 1 3.3 1M2 21c1.7 0 1.7-1 3.3-1s1.7 1 3.4 1 1.6-1 3.3-1 1.7 1 3.3 1 1.7-1 3.4-1M8 14V5a2 2 0 0 1 4 0M16 14V5a2 2 0 0 0-4 0M8 8h8M8 11h8"/></symbol>
+  <symbol id="i-glass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l-1 6a5 5 0 0 1-10 0L6 3ZM12 14v7M8 21h8M6.5 7h11"/></symbol>
+  <symbol id="i-paw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="10" r="1.8"/><circle cx="9.5" cy="6" r="1.8"/><circle cx="14.5" cy="6" r="1.8"/><circle cx="18" cy="10" r="1.8"/><path d="M12 11c-2.5 0-5 3.5-5 6a2.5 2.5 0 0 0 3 2.4c1.3-.3 2.7-.3 4 0A2.5 2.5 0 0 0 17 17c0-2.5-2.5-6-5-6Z"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M3 17v-4l2-5h14l2 5v4h-2M5 17H3M7 17a2 2 0 1 0 0 0ZM6.5 20a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6ZM17.5 20a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6ZM3 13h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11.5a7 7 0 0 0-14 0C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15ZM5 19l8-8"/></symbol>
+</svg>
+
+<header class="top" id="top">
+  <div class="w nav">
+    <a class="brand" href="#inicio" aria-label="Casa Verde, início">
+      <img src="img/emblema.webp" alt="" width="62" height="25">
+      <span>Casa Verde<small>Cordisburgo · MG</small></span>
+    </a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#estrutura">Estrutura</a><a href="#galeria">A casa</a><a href="#arredores">Arredores</a><a href="#reservar">Reservar</a><a href="#local">Como chegar</a>
+    </nav>
+    <a class="btn b1" href="#reservar">Consultar datas</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="w hg">
+    <div class="rv">
+      <span class="tag">Pousada · Centro de Cordisburgo</span>
+      <h1>Descanso no coração do <em>Grande Sertão</em></h1>
+      <p class="ld">Quartos com ar-condicionado, café da manhã incluso, piscina e bar, a poucos passos do Museu Casa Guimarães Rosa e pertinho da Gruta de Maquiné.</p>
+      <div class="cta">
+        <a class="btn b1" href="#reservar">Ver disponibilidade</a>
+        <a class="btn b2 wa-link" href="#" data-msg="Olá! Vim pelo site e gostaria de saber sobre disponibilidade e valores de hospedagem na Pousada Casa Verde."><svg><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
+      </div>
+      <div class="gnote"><b><span class="count" data-to="4.9">4,9</span></b><div><div class="stars" aria-hidden="true">★★★★★</div>nota no Google · 104 avaliações</div></div>
+    </div>
+    <div class="rv" style="position:relative">
+      <div class="arch" role="img" aria-label="Logo do Hotel e Pousada Casa Verde sobre ilustração das serras de Cordisburgo">
+        <svg class="scene" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><radialGradient id="sun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#e0c07c" stop-opacity=".55"/><stop offset="1" stop-color="#e0c07c" stop-opacity="0"/></radialGradient></defs>
+          <circle cx="250" cy="150" r="150" fill="url(#sun)"/>
+          <circle cx="250" cy="150" r="34" fill="#e0c07c" opacity=".85"/>
+          <path d="M0 330 Q70 250 130 290 T260 260 T400 300 V500 H0Z" fill="#0c2f1e" opacity=".55"/>
+          <path d="M0 380 Q90 320 170 360 T330 340 T400 360 V500 H0Z" fill="#0a2619" opacity=".75"/>
+          <path d="M-10 300 Q80 230 150 275 T290 240 T410 285" stroke="#e0c07c" stroke-width="1.2" fill="none" opacity=".5"/>
+          <g fill="#f7f3ea" opacity=".9"><circle cx="70" cy="80" r="1.2"/><circle cx="120" cy="50" r="1"/><circle cx="340" cy="70" r="1.3"/><circle cx="360" cy="190" r="1"/><circle cx="40" cy="170" r="1"/></g>
+        </svg>
+        <img class="lg" src="img/logo-claro.webp" alt="Hotel &amp; Pousada Casa Verde" width="746" height="524">
+      </div>
+      <div class="glass g1"><i><svg><use href="#i-star"/></svg></i><span><b>4,9 no Google</b>104 avaliações</span></div>
+      <div class="glass g2"><i><svg><use href="#i-pin"/></svg></i><span><b>~350 m</b>do Museu Guimarães Rosa</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="tick" aria-label="Comodidades">
+  <div class="tk" aria-hidden="true">
+    <span>Café da manhã incluso</span><span>Piscina externa</span><span>Bar</span><span>Ar-condicionado</span><span>Wi-Fi grátis</span><span>Estacionamento grátis</span><span>Aceita pets</span><span>Serviço de quarto</span><span>Acessível</span>
+    <span>Café da manhã incluso</span><span>Piscina externa</span><span>Bar</span><span>Ar-condicionado</span><span>Wi-Fi grátis</span><span>Estacionamento grátis</span><span>Aceita pets</span><span>Serviço de quarto</span><span>Acessível</span>
+  </div>
+</div>
+
+<section id="estrutura">
+  <div class="w">
+    <div class="hd rv">
+      <div><span class="tag">Estrutura</span><h2 class="tt">Tudo o que você precisa para <em>desacelerar</em></h2></div>
+      <p class="ld" style="max-width:400px">Uma casa pequena e bem cuidada, com atendimento de quem recebe hóspede como visita.</p>
+    </div>
+    <div class="bento">
+      <article class="c big rv">
+        <span class="badge">Mais elogiado</span>
+        <svg class="sv" aria-hidden="true"><use href="#i-cup"/></svg>
+        <div class="ic"><svg><use href="#i-cup"/></svg></div>
+        <h3>Café da manhã incluso, do jeito mineiro</h3>
+        <p>Mesa farta e variada para começar o dia antes de explorar a gruta, o museu e as trilhas da região.</p>
+        <ul><li>Incluso em todas as diárias</li><li>Citado pelos hóspedes no Google</li></ul>
+      </article>
+      <article class="c rv"><div class="ic"><svg><use href="#i-bed"/></svg></div><h3>Quartos confortáveis</h3><p>Ar-condicionado, Wi-Fi e banheiro privativo, para dormir bem depois de um dia de passeio.</p></article>
+      <article class="c rv"><div class="ic"><svg><use href="#i-pool"/></svg></div><h3>Piscina externa</h3><p>Para o calor do sertão mineiro: um mergulho no fim da tarde.</p></article>
+      <article class="c rv"><div class="ic"><svg><use href="#i-glass"/></svg></div><h3>Bar na pousada</h3><p>Um dos poucos hotéis da cidade com bar. A cerveja gelada fica a poucos passos do quarto.</p></article>
+      <article class="c rv"><div class="ic"><svg><use href="#i-paw"/></svg></div><h3>Pet é bem-vindo</h3><p>Viaje com seu bichinho. É só avisar na reserva.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="galeria" style="padding-top:0">
+  <div class="w">
+    <div class="hd rv"><div><span class="tag">A casa</span><h2 class="tt">Conheça a <em>Casa Verde</em></h2></div><p class="ld" style="max-width:380px">Toque em cada espaço para ver de perto.</p></div>
+    <div class="acc rv" id="acc">
+      <button class="ap on" type="button"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="500" fill="#1d6a44"/><rect x="60" y="250" width="280" height="110" rx="14" fill="#f7f3ea" opacity=".92"/><rect x="60" y="210" width="280" height="56" rx="14" fill="#e0c07c"/><rect x="90" y="222" width="90" height="34" rx="10" fill="#fffdf8"/><rect x="220" y="222" width="90" height="34" rx="10" fill="#fffdf8"/><rect x="60" y="355" width="16" height="40" fill="#0c2f1e"/><rect x="324" y="355" width="16" height="40" fill="#0c2f1e"/><rect x="140" y="80" width="120" height="90" rx="60" fill="#0c2f1e" opacity=".35"/></svg><span class="cap"><b>Quartos</b><span>Ar-condicionado, Wi-Fi e banheiro espaçoso.</span></span></button>
+      <button class="ap" type="button"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="500" fill="#104c2f"/><circle cx="300" cy="110" r="46" fill="#e0c07c" opacity=".8"/><rect x="40" y="250" width="320" height="170" rx="22" fill="#5fb3a3"/><path d="M60 300 Q100 285 140 300 T220 300 T300 300 T360 300M60 340 Q100 325 140 340 T220 340 T300 340 T360 340" stroke="#e8f5ef" stroke-width="3" fill="none" opacity=".7"/><path d="M80 250V170a16 16 0 0 1 32 0" stroke="#f7f3ea" stroke-width="5" fill="none"/></svg><span class="cap"><b>Piscina</b><span>Área externa para relaxar no sol.</span></span></button>
+      <button class="ap" type="button"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="500" fill="#0c2f1e"/><rect x="40" y="300" width="320" height="20" rx="6" fill="#c29a48"/><path d="M120 300v-60a30 30 0 0 1 60 0v60" fill="#f7f3ea"/><path d="M180 250h14a16 16 0 0 1 0 32h-14" stroke="#f7f3ea" stroke-width="7" fill="none"/><circle cx="270" cy="270" r="30" fill="#e0c07c"/><circle cx="262" cy="262" r="5" fill="#c29a48"/><circle cx="280" cy="275" r="5" fill="#c29a48"/><path d="M135 210q8-18 0-34M160 210q8-18 0-34" stroke="#e0c07c" stroke-width="3" fill="none" stroke-linecap="round"/></svg><span class="cap"><b>Café da manhã</b><span>Variado e caprichado, incluso na diária.</span></span></button>
+      <button class="ap" type="button"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="500" fill="#173d2a"/><rect x="40" y="320" width="320" height="18" rx="6" fill="#c29a48"/><path d="M150 210h50l-6 80h-38Z" fill="#e0c07c" opacity=".9"/><path d="M150 210h50v22h-50Z" fill="#fffdf8"/><path d="M240 220h40l-20 40v50" stroke="#f7f3ea" stroke-width="5" fill="none" stroke-linejoin="round"/><circle cx="110" cy="110" r="4" fill="#e0c07c"/><circle cx="300" cy="90" r="4" fill="#e0c07c"/><circle cx="200" cy="70" r="4" fill="#e0c07c"/><path d="M60 120 Q200 60 340 100" stroke="#e0c07c" stroke-width="1.5" fill="none" opacity=".6"/></svg><span class="cap"><b>Bar</b><span>Para fechar o dia com um brinde.</span></span></button>
+      <button class="ap" type="button"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="500" fill="#2a7a50"/><path d="M0 330 Q100 280 200 320 T400 300V500H0Z" fill="#104c2f"/><path d="M200 330V200" stroke="#0c2f1e" stroke-width="8"/><circle cx="200" cy="180" r="70" fill="#0c2f1e" opacity=".85"/><circle cx="160" cy="200" r="40" fill="#104c2f"/><circle cx="240" cy="195" r="44" fill="#1d6a44"/><path d="M90 340q20-40 40 0M290 330q20-40 40 0" fill="#e0c07c" opacity=".7"/></svg><span class="cap"><b>Área verde</b><span>Jardim e espaço ao ar livre.</span></span></button>
+    </div>
+  </div>
+</section>
+
+<section id="arredores" style="padding-top:0">
+  <div class="w">
+    <div class="hd rv"><div><span class="tag">Arredores</span><h2 class="tt">A terra de <em>Guimarães Rosa</em> fica logo ali</h2></div><p class="ld" style="max-width:420px">Hospede-se no centro e faça boa parte dos passeios a pé.</p></div>
+    <div class="near">
+      <article class="nr rv"><span class="d">A pé · ~350 m</span><h3>Museu Casa Guimarães Rosa</h3><p>A casa onde nasceu o autor de Grande Sertão: Veredas, a poucos minutos de caminhada.</p></article>
+      <article class="nr rv"><span class="d">A pé</span><h3>Portal Grande Sertão</h3><p>Ponto de encontro e cartão-postal da cidade, pertinho da pousada.</p></article>
+      <article class="nr rv"><span class="d">Poucos minutos de carro</span><h3>Gruta de Maquiné</h3><p>Uma das grutas mais famosas do Brasil, ideal para o passeio da manhã depois do café.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="simw" id="reservar">
+  <div class="w">
+    <div class="hd rv"><div><span class="tag">Reserva rápida</span><h2 class="tt">Monte sua estadia e fale <em>direto com a pousada</em></h2></div><p class="ld" style="max-width:380px">Sem intermediário. A mensagem já vai pronta para o WhatsApp.</p></div>
+    <div class="sim">
+      <form class="form rv" id="fm" onsubmit="return false">
+        <div class="row">
+          <label class="f"><span>Entrada</span><input type="date" id="ci" required></label>
+          <label class="f"><span>Saída</span><input type="date" id="co" required></label>
+        </div>
+        <div class="row">
+          <div class="f"><span id="la">Adultos</span><div class="step" role="group" aria-labelledby="la"><button type="button" data-s="ad" data-d="-1" aria-label="Menos adultos">−</button><output id="ad">2</output><button type="button" data-s="ad" data-d="1" aria-label="Mais adultos">+</button></div></div>
+          <div class="f"><span id="lc">Crianças</span><div class="step" role="group" aria-labelledby="lc"><button type="button" data-s="cr" data-d="-1" aria-label="Menos crianças">−</button><output id="cr">0</output><button type="button" data-s="cr" data-d="1" aria-label="Mais crianças">+</button></div></div>
+        </div>
+        <div class="f"><span>Motivo da viagem</span>
+          <div class="chips" id="mot">
+            <label><input type="radio" name="m" value="Passeio e turismo" checked><span>Turismo</span></label>
+            <label><input type="radio" name="m" value="Descanso" ><span>Descanso</span></label>
+            <label><input type="radio" name="m" value="Semana Rosiana / evento"><span>Evento</span></label>
+            <label><input type="radio" name="m" value="Trabalho"><span>Trabalho</span></label>
+          </div>
+        </div>
+        <div class="f"><span>Vai levar pet?</span>
+          <div class="chips">
+            <label><input type="radio" name="p" value="não" checked><span>Não</span></label>
+            <label><input type="radio" name="p" value="sim"><span>Sim, vou levar 🐾</span></label>
+          </div>
+        </div>
+        <label class="f" style="margin-bottom:0"><span>Seu nome</span><input type="text" id="nm" placeholder="Como podemos te chamar?" autocomplete="given-name" maxlength="60"></label>
+      </form>
+      <aside class="res rv" aria-live="polite">
+        <h3>Sua mensagem</h3>
+        <p class="sub">Atualiza enquanto você preenche</p>
+        <div class="nights"><div><b id="nn">–</b><small>noites</small></div><div><b id="hh">2</b><small>hóspedes</small></div></div>
+        <div class="alert" id="al"><span>✦</span><span id="alt"></span></div>
+        <div class="bub" id="msg"></div>
+        <a class="btn bo" id="send" href="#" style="margin-top:18px"><svg><use href="#i-wa"/></svg>Enviar pelo WhatsApp</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="rev">
+  <div class="w rg">
+    <div class="score rv">
+      <span class="tag">Avaliações</span>
+      <b><span class="count" data-to="4.9">4,9</span></b>
+      <div class="stars" aria-label="5 estrelas">★★★★★</div>
+      <p>Excelente · 104 avaliações no Google</p>
+      <a class="btn bo" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Pousada+Casa+Verde+Cordisburgo" target="_blank" rel="noopener">Ler avaliações no Google</a>
+    </div>
+    <div class="rv">
+      <h2 class="tt" style="margin-top:0">Quem se hospeda, <em style="color:var(--ouro2);background:none">volta</em></h2>
+      <div class="quotes">
+        <figure class="q" style="margin:0"><p>“Café da manhã com uma boa variedade e tudo gostoso!”</p><small>Ayeska · Google</small></figure>
+        <figure class="q" style="margin:0"><p>“Local tranquilo e agradável, quarto com ar condicionado, banheiro espaçoso.”</p><small>Rogério · Google</small></figure>
+      </div>
+      <div class="pills" style="margin-top:18px"><span>Café da manhã</span><span>Tranquilidade</span><span>Recepção</span><span>Localização</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="w">
+    <div class="hd rv" style="justify-content:center;text-align:center"><div><span class="tag">Dúvidas</span><h2 class="tt">Pergunte pra gente</h2></div></div>
+    <div class="chat" id="chat">
+      <button class="qq" type="button" aria-expanded="false">O café da manhã está incluso?</button>
+      <div class="aa" hidden>Sim! O café da manhã está incluso na diária, servido todas as manhãs.</div>
+      <button class="qq" type="button" aria-expanded="false">Posso levar meu cachorro?</button>
+      <div class="aa" hidden>Pode sim, a pousada aceita pets. Só avise na hora de reservar para a gente preparar tudo.</div>
+      <button class="qq" type="button" aria-expanded="false">Tem estacionamento?</button>
+      <div class="aa" hidden>Tem, e é gratuito para hóspedes.</div>
+      <button class="qq" type="button" aria-expanded="false">A pousada fica longe da Gruta de Maquiné?</button>
+      <div class="aa" hidden>Não. São poucos minutos de carro. Já o Museu Casa Guimarães Rosa e o Portal Grande Sertão dá para ir a pé.</div>
+      <button class="qq" type="button" aria-expanded="false">Qual o horário de check-in e check-out?</button>
+      <div class="aa" hidden>Os horários são confirmados na reserva. Chame a gente no WhatsApp que combinamos tudo, inclusive chegada mais cedo se tiver disponibilidade.</div>
+    </div>
+  </div>
+</section>
+
+<section id="local" style="padding-top:0">
+  <div class="w">
+    <div class="hd rv"><div><span class="tag">Como chegar</span><h2 class="tt">No centro de <em>Cordisburgo</em></h2></div></div>
+    <div class="loc">
+      <div class="info rv">
+        <img src="img/logo.webp" alt="Hotel &amp; Pousada Casa Verde" width="746" height="524" style="width:190px">
+        <dl>
+          <div><dt>Endereço</dt><dd>R. Dr. Idelfonso Mascarenhas, 304/316<br>Centro, Cordisburgo · MG</dd></div>
+          <div><dt>WhatsApp</dt><dd><a class="wa-link" href="#" data-msg="Olá! Vim pelo site e gostaria de informações sobre hospedagem.">(31) 99858-8721</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/pousadacasaverdecordisburgo/" target="_blank" rel="noopener">@pousadacasaverdecordisburgo</a></dd></div>
+        </dl>
+        <a class="btn b1" href="https://www.google.com/maps/dir/?api=1&amp;destination=Hotel+Pousada+Casa+Verde+Cordisburgo" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Traçar rota</a>
+      </div>
+      <div class="map rv"><iframe title="Mapa da Pousada Casa Verde" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?output=embed&amp;q=Hotel+Pousada+Casa+Verde,+R.+Dr.+Idelfonso+Mascarenhas,+304,+Cordisburgo+MG"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<div class="w"><div class="fin rv">
+  <span class="tag">Sua próxima viagem</span>
+  <h2>Cordisburgo te espera. A Casa Verde também.</h2>
+  <p>Consulte as datas livres e garanta seu quarto, principalmente em feriados e fins de semana.</p>
+  <div class="cta"><a class="btn bo" href="#reservar">Consultar datas</a><a class="btn b2 wa-link" href="#" data-msg="Olá! Vim pelo site e quero reservar na Pousada Casa Verde."><svg><use href="#i-wa"/></svg>WhatsApp</a></div>
+</div></div>
+</main>
+
+<footer>
+  <div class="fbig" id="big">CASA VERDE</div>
+  <div class="w">
+    <div class="fc">
+      <div><h4>Hotel &amp; Pousada Casa Verde</h4><p>R. Dr. Idelfonso Mascarenhas, 304/316<br>Centro, Cordisburgo · MG</p></div>
+      <div><h4>Reservas</h4><p><a class="wa-link" href="#" data-msg="Olá! Vim pelo site e gostaria de fazer uma reserva.">WhatsApp (31) 99858-8721</a></p></div>
+      <div><h4>Redes</h4><p><a href="https://www.instagram.com/pousadacasaverdecordisburgo/" target="_blank" rel="noopener">Instagram</a></p></div>
+    </div>
+    <p class="cred">© <span id="yr"></span> Hotel &amp; Pousada Casa Verde · Site e anúncios por <a href="https://smartmidiasonline-coder.github.io/previas/smart-midias/" target="_blank" rel="noopener">Smart Mídias</a></p>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn bo" href="#reservar">Consultar datas</a><a class="btn wa wa-link" href="#" aria-label="WhatsApp" data-msg="Olá! Vim pelo site e gostaria de informações sobre hospedagem."><svg><use href="#i-wa"/></svg></a></div>
+
+<script>
+(function(){
+var WA='5531998588721';
+function wa(t){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(t)}
+document.querySelectorAll('.wa-link').forEach(function(a){a.href=wa(a.getAttribute('data-msg')||'Olá!');a.target='_blank';a.rel='noopener'});
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+var top=document.getElementById('top');
+function sc(){top.classList.toggle('s',scrollY>10)}addEventListener('scroll',sc,{passive:true});sc();
+
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function count(el){var to=parseFloat(el.dataset.to),t0=null;if(reduce){el.textContent=to.toFixed(1).replace('.',',');return}
+  function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1);p=1-Math.pow(1-p,3);el.textContent=(to*p).toFixed(1).replace('.',',');if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');e.target.querySelectorAll('.count').forEach(count);io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+}else{document.querySelectorAll('.rv').forEach(function(el){el.classList.add('on')});document.querySelectorAll('.count').forEach(count)}
+
+/* sanfona */
+var aps=document.querySelectorAll('.ap');
+aps.forEach(function(b){function on(){aps.forEach(function(x){x.classList.remove('on')});b.classList.add('on')}b.addEventListener('click',on);b.addEventListener('focus',on)});
+
+/* simulador */
+var ci=document.getElementById('ci'),co=document.getElementById('co'),nm=document.getElementById('nm');
+function iso(d){return new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)}
+var td=new Date();ci.min=iso(td);co.min=iso(new Date(td.getTime()+864e5));
+function br(s){if(!s)return '';var p=s.split('-');return p[2]+'/'+p[1]+'/'+p[0]}
+var cnt={ad:2,cr:0};
+document.querySelectorAll('.step button').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.s,mn=k==='ad'?1:0;cnt[k]=Math.max(mn,Math.min(12,cnt[k]+ +b.dataset.d));document.getElementById(k).textContent=cnt[k];up()})});
+function up(){
+  if(ci.value){var nx=new Date(ci.value+'T12:00');nx.setDate(nx.getDate()+1);co.min=iso(nx);if(co.value&&co.value<=ci.value)co.value=''}
+  var n=0,wk=false;
+  if(ci.value&&co.value){var a=new Date(ci.value+'T12:00'),b=new Date(co.value+'T12:00');n=Math.round((b-a)/864e5);
+    for(var d=new Date(a);d<b;d.setDate(d.getDate()+1)){var w=d.getDay();if(w===5||w===6)wk=true}}
+  var mot=(document.querySelector('input[name=m]:checked')||{}).value,pet=(document.querySelector('input[name=p]:checked')||{}).value;
+  document.getElementById('nn').textContent=n>0?n:'–';
+  document.getElementById('hh').textContent=cnt.ad+cnt.cr;
+  var al=[];if(wk)al.push('Sua estadia inclui fim de semana, quando os quartos costumam esgotar primeiro. Vale garantir logo.');
+  if(pet==='sim')al.push('Pet confirmado na mensagem para a pousada se preparar.');
+  var ab=document.getElementById('al');ab.classList.toggle('on',al.length>0);document.getElementById('alt').textContent=al.join(' ');
+  var nome=nm.value.trim();
+  var t='Olá! '+(nome?'Meu nome é '+nome+'. ':'')+'Vim pelo site e gostaria de consultar disponibilidade na Pousada Casa Verde.\n\n'+
+    '📅 Entrada: '+(ci.value?br(ci.value):'a definir')+'\n'+
+    '📅 Saída: '+(co.value?br(co.value):'a definir')+(n>0?' ('+n+(n>1?' noites':' noite')+')':'')+'\n'+
+    '👥 '+cnt.ad+(cnt.ad>1?' adultos':' adulto')+(cnt.cr?' e '+cnt.cr+(cnt.cr>1?' crianças':' criança'):'')+'\n'+
+    '🧭 Motivo: '+mot+'\n'+
+    '🐾 Pet: '+pet;
+  document.getElementById('msg').textContent=t;
+  document.getElementById('send').href=wa(t);
+}
+document.getElementById('fm').addEventListener('input',up);document.getElementById('fm').addEventListener('change',up);up();
+document.getElementById('send').target='_blank';document.getElementById('send').rel='noopener';
+
+/* faq chat */
+document.querySelectorAll('.qq').forEach(function(q){q.addEventListener('click',function(){
+  var a=q.nextElementSibling,open=q.getAttribute('aria-expanded')==='true';
+  if(open){q.setAttribute('aria-expanded','false');a.hidden=true;return}
+  q.setAttribute('aria-expanded','true');
+  if(!a.dataset.t)a.dataset.t=a.textContent;
+  a.hidden=false;
+  if(reduce){a.textContent=a.dataset.t;return}
+  a.innerHTML='<span class="dots" aria-label="digitando"><i></i><i></i><i></i></span>';
+  setTimeout(function(){a.textContent=a.dataset.t},850);
+})});
+
+/* nome gigante ajustado à largura */
+var big=document.getElementById('big');
+function fit(){big.style.fontSize='100px';var w=big.parentNode.clientWidth*0.94;big.style.fontSize=(100*w/big.scrollWidth)+'px'}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('resize',fit);fit();
+})();
+</script>
+</body>
+</html>
