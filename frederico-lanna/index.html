@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Frederico Lanna Magalhães · Advocacia Trabalhista em Belo Horizonte</title>
+<meta name="description" content="Advocacia trabalhista em defesa do trabalhador, em Belo Horizonte. Dr. Frederico Lanna Magalhães, OAB/MG 172.364.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dr. Frederico Lanna Magalhães · prévia do novo site">
+<meta property="og:description" content="Advocacia trabalhista em defesa do trabalhador, em Belo Horizonte.">
+<meta property="og:image" content="https://smartmidiasonline-coder.github.io/previas/frederico-lanna/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0e10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={corePlugins:{preflight:false},theme:{extend:{colors:{ouro:{DEFAULT:'#b8975a',claro:'#d9c49a',escuro:'#8c6f3c'},noite:{DEFAULT:'#0e0e10',2:'#17171b'},creme:'#f6f2ea'}}}};
+</script>
+<link href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" rel="stylesheet">
+<style>
+:root{--ouro:#b8975a;--ouro-c:#d9c49a;--ouro-e:#8c6f3c;--noite:#0e0e10;--noite2:#17171b;--creme:#f6f2ea;--fundo:#fbf9f5;--texto:#1d1c1a;--suave:#6b665d;--linha:#e7e0d3;--r:24px;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);background:var(--fundo);color:var(--texto);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ouro);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--ouro-e);font-weight:600}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(36px,5.4vw,60px)}
+h2 em,h1 em{font-style:italic;color:var(--ouro-e)}
+.lead{color:var(--suave);font-size:17px;max-width:560px}
+section{padding:96px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid transparent;cursor:pointer;transition:.25s}
+.btn-ouro{background:var(--noite);color:#fff;border-color:var(--noite)}
+.btn-ouro:hover{background:var(--ouro-e);border-color:var(--ouro-e)}
+.btn-linha{border-color:var(--linha);background:#fff}
+.btn-linha:hover{border-color:var(--ouro)}
+.btn svg{width:18px;height:18px}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:20;transition:.3s;border-bottom:1px solid transparent}
+.topo.vidro{background:rgba(251,249,245,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--linha)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.marca{display:flex;align-items:center;gap:12px}
+.mono{width:42px;height:42px;border-radius:50%;border:1px solid var(--ouro);display:grid;place-items:center;font-family:var(--serif);font-size:19px;color:var(--ouro-e);letter-spacing:.02em}
+.marca b{font-family:var(--serif);font-weight:500;font-size:20px;display:block;line-height:1}
+.marca small{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--suave)}
+.menu{display:flex;gap:30px;font-size:14px;color:var(--suave)}
+.menu a:hover{color:var(--texto)}
+.topo .btn{min-height:44px;padding:0 20px;font-size:14px}
+@media(max-width:900px){.menu{display:none}}
+@media(max-width:480px){.topo .btn{display:none}}
+
+/* hero */
+.hero{padding:56px 0 90px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(44px,6.6vw,84px);margin:22px 0 24px}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin:34px 0 40px}
+.credenciais{display:flex;flex-wrap:wrap;gap:34px;padding-top:28px;border-top:1px solid var(--linha)}
+.credenciais div{font-size:13px;color:var(--suave)}
+.credenciais strong{display:block;font-family:var(--serif);font-weight:400;font-size:34px;color:var(--texto);line-height:1.1}
+.arco-box{position:relative;justify-self:center;width:min(420px,100%)}
+.arco{aspect-ratio:4/5;border-radius:240px 240px var(--r) var(--r);background:radial-gradient(120% 80% at 50% 0%,#2a2722 0%,var(--noite) 62%);position:relative;overflow:hidden;display:grid;place-items:center;box-shadow:0 40px 80px -30px rgba(14,14,16,.45)}
+.arco::before{content:"";position:absolute;inset:14px;border-radius:226px 226px 14px 14px;border:1px solid rgba(217,196,154,.35)}
+.arco .balanca{width:58%;opacity:.95}
+.arco .nome-arco{position:absolute;bottom:34px;left:0;right:0;text-align:center;color:var(--ouro-c);font-family:var(--serif);font-style:italic;font-size:22px;letter-spacing:.02em}
+.selo{position:absolute;background:rgba(255,255,255,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.9);border-radius:18px;padding:12px 16px;box-shadow:0 18px 40px -18px rgba(0,0,0,.35);font-size:12px;color:var(--suave);animation:flutua 6s ease-in-out infinite}
+.selo b{display:block;font-size:15px;color:var(--texto)}
+.selo.s1{left:-34px;top:22%}
+.selo.s2{right:-26px;bottom:18%;animation-delay:-3s}
+@keyframes flutua{50%{transform:translateY(-10px)}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:56px}.selo.s1{left:-6px}.selo.s2{right:-6px}}
+
+/* ticker */
+.ticker{background:var(--noite);color:var(--ouro-c);overflow:hidden;padding:20px 0;font-family:var(--serif);font-size:24px;font-style:italic}
+.ticker .trilho{display:flex;width:max-content;animation:corre 38s linear infinite}
+.ticker span{padding:0 26px;white-space:nowrap;display:flex;align-items:center;gap:52px}
+.ticker span::after{content:"✦";font-style:normal;font-size:12px;color:var(--ouro)}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* bento */
+.cab{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:48px}
+.cab h2{margin-top:16px;max-width:640px}
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--linha);border-radius:var(--r);padding:32px;transition:.3s;position:relative}
+.card:hover{border-color:var(--ouro);transform:translateY(-4px);box-shadow:0 24px 50px -30px rgba(140,111,60,.5)}
+.card .ic{width:48px;height:48px;border-radius:14px;background:var(--creme);display:grid;place-items:center;margin-bottom:26px;color:var(--ouro-e);transition:.3s}
+.card:hover .ic{background:var(--ouro);color:#fff}
+.card .ic svg{width:24px;height:24px}
+.card h3{font-size:28px;margin-bottom:10px}
+.card p{color:var(--suave);font-size:15px}
+.card.destaque{grid-row:span 2;background:var(--noite);color:#fff;border-color:var(--noite);display:flex;flex-direction:column;justify-content:space-between;min-height:420px}
+.card.destaque p{color:#bdb6aa}
+.card.destaque .ic{background:rgba(217,196,154,.12);color:var(--ouro-c)}
+.card.destaque h3{font-size:38px}
+.etq{position:absolute;top:28px;right:28px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;border:1px solid rgba(217,196,154,.5);color:var(--ouro-c);border-radius:999px;padding:6px 12px}
+.card.destaque ul{list-style:none;margin-top:22px;display:grid;gap:10px;font-size:14px;color:#d8d2c6}
+.card.destaque li{display:flex;gap:10px}
+.card.destaque li::before{content:"";width:16px;height:1px;background:var(--ouro);margin-top:11px;flex:none}
+@media(max-width:900px){.bento{grid-template-columns:1fr 1fr}.card.destaque{grid-column:span 2;grid-row:auto;min-height:0}}
+@media(max-width:600px){.bento{grid-template-columns:1fr}.card.destaque{grid-column:auto}}
+
+/* sanfona */
+.etapas{background:var(--creme)}
+.sanfona{display:flex;gap:14px;height:440px}
+.painel{flex:1;border-radius:var(--r);background:var(--noite2);color:#fff;padding:30px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;cursor:pointer;transition:flex .6s cubic-bezier(.2,.8,.2,1),background .4s;position:relative;border:0;text-align:left;min-width:0}
+.painel.ativo{flex:3.2;background:var(--noite)}
+.painel .num{font-family:var(--serif);font-size:72px;line-height:1;color:var(--ouro);font-weight:300}
+.painel h3{font-size:30px;white-space:nowrap}
+.painel p{color:#bdb6aa;font-size:15px;max-width:420px;opacity:0;transform:translateY(10px);transition:.4s .15s;margin-top:12px}
+.painel.ativo p{opacity:1;transform:none}
+.painel:not(.ativo) h3{writing-mode:vertical-rl;transform:rotate(180deg);align-self:flex-start}
+@media(max-width:800px){.sanfona{flex-direction:column;height:auto}.painel,.painel.ativo{flex:none}.painel{padding:24px}.painel:not(.ativo) h3{writing-mode:horizontal-tb;transform:none}.painel p{opacity:1;transform:none}.painel .num{font-size:48px}.painel h3{white-space:normal}}
+
+/* simulador */
+.sim{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start}
+.form{background:#fff;border:1px solid var(--linha);border-radius:var(--r);padding:34px}
+.campo{margin-bottom:24px}
+.campo>label,.campo>.rot{display:block;font-size:13px;font-weight:600;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border:1px solid var(--linha);border-radius:999px;font-size:14px;cursor:pointer;transition:.2s;background:#fff}
+.chips input:checked+label{background:var(--noite);color:#fff;border-color:var(--noite)}
+.chips input:focus-visible+label{outline:2px solid var(--ouro);outline-offset:2px}
+.form select,.form textarea,.form input[type=text]{width:100%;min-height:50px;border:1px solid var(--linha);border-radius:14px;padding:12px 16px;background:var(--fundo);font-size:15px}
+.form textarea{min-height:110px;resize:vertical}
+.form select:focus,.form textarea:focus,.form input:focus{outline:none;border-color:var(--ouro);box-shadow:0 0 0 3px rgba(184,151,90,.18)}
+.resumo{background:var(--noite);color:#fff;border-radius:var(--r);padding:34px;position:sticky;top:100px}
+.resumo h3{font-size:30px;margin-bottom:6px}
+.resumo .sub{color:#9f988c;font-size:14px;margin-bottom:24px}
+.bolha{background:#1f2a22;border-radius:18px 18px 4px 18px;padding:18px;font-size:14px;line-height:1.65;white-space:pre-wrap;color:#e7efe8;min-height:150px;border:1px solid rgba(255,255,255,.06)}
+.alerta{display:none;margin-top:16px;padding:14px 16px;border-radius:14px;background:rgba(184,151,90,.14);border:1px solid rgba(184,151,90,.35);color:var(--ouro-c);font-size:13.5px}
+.alerta.on{display:block}
+.resumo .btn{width:100%;margin-top:20px;background:var(--ouro);color:var(--noite);border-color:var(--ouro)}
+.resumo .btn:hover{background:var(--ouro-c)}
+.nota{font-size:12px;color:#8e877b;margin-top:14px}
+@media(max-width:900px){.sim{grid-template-columns:1fr}.resumo{position:static}}
+
+/* principios */
+.faixa-escura{background:var(--noite);color:#fff}
+.faixa-escura .eyebrow{color:var(--ouro-c)}
+.faixa-escura h2 em{color:var(--ouro-c)}
+.princ{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.1);border-radius:var(--r);overflow:hidden;margin-top:52px}
+.princ div{background:var(--noite);padding:34px 28px}
+.princ b{font-family:var(--serif);font-weight:300;font-size:46px;color:var(--ouro);display:block;line-height:1}
+.princ h3{font-size:26px;margin:18px 0 8px}
+.princ p{color:#a9a296;font-size:14.5px}
+@media(max-width:900px){.princ{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.princ{grid-template-columns:1fr}}
+
+/* faq chat */
+.chat{max-width:780px;margin-inline:auto;display:grid;gap:14px}
+.pergunta{justify-self:end;max-width:88%;background:#1f5fd6;color:#fff;border:0;border-radius:22px 22px 6px 22px;padding:16px 20px;min-height:48px;text-align:left;cursor:pointer;font-size:15.5px;font-weight:500;display:flex;gap:12px;align-items:center;transition:.2s}
+.pergunta:hover{background:#174fb7}
+.pergunta::after{content:"+";font-size:20px;line-height:1;opacity:.8}
+.pergunta[aria-expanded=true]::after{content:"–"}
+.resposta{justify-self:start;max-width:88%;display:none}
+.resposta.on{display:flex;gap:10px;align-items:flex-end}
+.resposta .av{width:34px;height:34px;border-radius:50%;background:var(--noite);color:var(--ouro-c);font-family:var(--serif);display:grid;place-items:center;font-size:14px;flex:none}
+.resposta .txt{background:#fff;border:1px solid var(--linha);border-radius:22px 22px 22px 6px;padding:16px 20px;font-size:15px;color:#3a3732}
+.digitando{display:inline-flex;gap:5px;padding:6px 2px}
+.digitando i{width:7px;height:7px;border-radius:50%;background:#b9b2a5;animation:pula 1s infinite}
+.digitando i:nth-child(2){animation-delay:.15s}.digitando i:nth-child(3){animation-delay:.3s}
+@keyframes pula{30%{transform:translateY(-5px);opacity:.5}}
+
+/* contato */
+.contato .grade{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.info{background:#fff;border:1px solid var(--linha);border-radius:var(--r);padding:36px}
+.linha-info{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--linha)}
+.linha-info:last-child{border:0}
+.linha-info .ic{width:44px;height:44px;border-radius:12px;background:var(--creme);color:var(--ouro-e);display:grid;place-items:center;flex:none}
+.linha-info .ic svg{width:20px;height:20px}
+.linha-info small{display:block;font-size:12px;color:var(--suave);letter-spacing:.06em;text-transform:uppercase}
+.linha-info a,.linha-info span{font-weight:600;font-size:15.5px}
+.linha-info a{display:inline-block;padding:4px 0}
+.linha-info a:hover{color:var(--ouro-e)}
+.mapa{border-radius:var(--r);overflow:hidden;border:1px solid var(--linha);min-height:420px;position:relative;background:var(--creme)}
+.mapa iframe{width:100%;height:100%;min-height:420px;border:0;filter:grayscale(1) contrast(1.05)}
+@media(max-width:900px){.contato .grade{grid-template-columns:1fr}}
+
+/* cta */
+.cta{background:linear-gradient(135deg,#1a1814,var(--noite));color:#fff;border-radius:32px;padding:72px 40px;text-align:center;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 50% 0%,rgba(184,151,90,.28),transparent 70%)}
+.cta>*{position:relative}
+.cta h2{max-width:760px;margin:16px auto 18px}
+.cta h2 em{color:var(--ouro-c)}
+.cta p{color:#b4ada1;max-width:520px;margin:0 auto 32px}
+.cta .btn-ouro{background:var(--ouro);color:var(--noite);border-color:var(--ouro)}
+.cta .btn-ouro:hover{background:var(--ouro-c);border-color:var(--ouro-c)}
+
+/* rodape */
+footer{background:var(--noite);color:#a9a296;padding:80px 0 120px;margin-top:96px;overflow:hidden}
+.gigante{font-family:var(--serif);font-weight:300;font-size:clamp(40px,11.2vw,150px);line-height:.95;background:linear-gradient(180deg,var(--ouro-c),rgba(184,151,90,.15));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;letter-spacing:-.02em}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:56px 0 40px;font-size:14.5px}
+.cols h4{color:#fff;font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px;font-weight:600}
+.cols a{display:block;padding:5px 0}
+.cols a:hover{color:var(--ouro-c)}
+.base{border-top:1px solid rgba(255,255,255,.1);padding-top:26px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12.5px}
+.base a{color:var(--ouro-c)}
+@media(max-width:700px){.cols{grid-template-columns:1fr}}
+@media(min-width:901px){footer{padding-bottom:60px}}
+
+/* barra mobile */
+.barra{position:fixed;left:12px;right:12px;bottom:12px;z-index:25;display:none;gap:8px;padding:8px;border-radius:999px;background:rgba(14,14,16,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.barra a{flex:1;min-height:48px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:14px;color:#fff}
+.barra a.p{background:var(--ouro);color:var(--noite)}
+.barra svg{width:18px;height:18px}
+@media(max-width:900px){.barra{display:flex}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.vis{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<style>.pv{background:#0f1530;color:#e3e8fb;font:14px/1.4 system-ui,sans-serif;text-align:center;padding:10px 44px 10px 14px;position:relative;z-index:30}.pv a{color:#f4a3c4;font-weight:700;white-space:nowrap}.pv button{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;color:#e3e8fb;font-size:22px;width:40px;height:40px;cursor:pointer}</style>
+<div class="pv">Prévia do novo site de Dr. Frederico Lanna, feita pela <b>Smart Mídias</b>. Ainda não é o site oficial. <a href="https://wa.me/5531983638538?text=Oi%20Matheus!%20Vi%20a%20pr%C3%A9via%20do%20site%20do%20Dr.%20Frederico%20Lanna%20e%20quero%20saber%20mais.">Quero este site →</a><button type="button" aria-label="Fechar aviso" onclick="this.parentNode.hidden=true">×</button></div>
+
+<header class="topo" id="topo">
+  <div class="wrap">
+    <a href="#inicio" class="marca" aria-label="Início">
+      <span class="mono">FL</span>
+      <span><b>Frederico Lanna</b><small>Advocacia Trabalhista</small></span>
+    </a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#atuacao">Atuação</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#seu-caso">Seu caso</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a href="#seu-caso" class="btn btn-ouro">Falar sobre meu caso</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap">
+    <div class="rv">
+      <span class="eyebrow">Advocacia trabalhista · Belo Horizonte</span>
+      <h1>Seu trabalho tem valor. Seus direitos, <em>também.</em></h1>
+      <p class="lead">Atuação dedicada à defesa do trabalhador: análise cuidadosa do seu caso, orientação clara e acompanhamento próximo em cada etapa do processo.</p>
+      <div class="acoes">
+        <a href="#seu-caso" class="btn btn-ouro">Analisar meu caso
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-linha js-wa" data-msg="Olá, Dr. Frederico! Vim pelo site e gostaria de uma orientação sobre uma questão trabalhista." href="#">
+          <svg viewBox="0 0 24 24" fill="#1f9d55" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.7-1.2-4.4-3.9-4.6-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg>
+          WhatsApp</a>
+      </div>
+      <div class="credenciais">
+        <div><strong>OAB/MG</strong>172.364</div>
+        <div><strong>TRT-3</strong>Justiça do Trabalho em MG</div>
+        <div><strong>TST</strong>Atuação também em Brasília</div>
+      </div>
+    </div>
+    <div class="arco-box rv">
+      <div class="arco">
+        <svg class="balanca" viewBox="0 0 200 200" fill="none" stroke="#d9c49a" stroke-width="1.4" stroke-linecap="round" aria-hidden="true">
+          <path d="M100 28v140M70 168h60M82 176h36"/>
+          <circle cx="100" cy="24" r="4"/>
+          <path d="M34 52h132"/>
+          <path d="M34 52 16 104M34 52l18 52M166 52l-18 52M166 52l18 52"/>
+          <path d="M12 104c0 12 10 20 22 20s22-8 22-20Z"/>
+          <path d="M144 104c0 12 10 20 22 20s22-8 22-20Z"/>
+        </svg>
+        <div class="nome-arco">Dr. Frederico Lanna Magalhães</div>
+      </div>
+      <div class="selo s1"><b>OAB/MG 172.364</b>Advogado inscrito</div>
+      <div class="selo s2"><b>Defesa do trabalhador</b>Foco em quem é empregado</div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="trilho" id="trilho"></div>
+</div>
+
+<section id="atuacao">
+  <div class="wrap">
+    <div class="cab rv">
+      <div>
+        <span class="eyebrow">Áreas de atuação</span>
+        <h2>Direito do trabalho, <em>do lado de quem trabalha.</em></h2>
+      </div>
+      <p class="lead">Cada caso é analisado individualmente, com base nos documentos e na história de quem procura o escritório.</p>
+    </div>
+    <div class="bento">
+      <article class="card destaque rv">
+        <span class="etq">Atuação central</span>
+        <div>
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16v12H4zM9 7V5h6v2M4 12h16"/></svg></div>
+          <h3>Rescisão e verbas rescisórias</h3>
+          <p>Demissão, pedido de demissão, acordo ou rescisão indireta: conferência do que foi pago e do que ainda é devido.</p>
+        </div>
+        <ul>
+          <li>Saldo de salário, férias e 13º</li>
+          <li>Aviso prévio e multa do FGTS</li>
+          <li>Rescisão indireta por falta grave do empregador</li>
+        </ul>
+      </article>
+      <article class="card rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+        <h3>Horas extras e jornada</h3>
+        <p>Horas além do contratado, intervalo não concedido, adicional noturno e banco de horas irregular.</p>
+      </article>
+      <article class="card rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Assédio moral</h3>
+        <p>Situações de humilhação, cobrança abusiva ou perseguição no ambiente de trabalho.</p>
+      </article>
+      <article class="card rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01M10.3 3.9 2.6 17.2A2 2 0 0 0 4.3 20h15.4a2 2 0 0 0 1.7-2.8L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg></div>
+        <h3>Acidente e doença do trabalho</h3>
+        <p>Estabilidade, afastamento e responsabilidade do empregador em acidentes e doenças ocupacionais.</p>
+      </article>
+      <article class="card rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div>
+        <h3>Vínculo sem carteira</h3>
+        <p>Reconhecimento do vínculo de emprego para quem trabalhou sem registro ou como "PJ" de fachada.</p>
+      </article>
+      <article class="card rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11Z"/></svg></div>
+        <h3>Insalubridade e periculosidade</h3>
+        <p>Adicionais para quem trabalha exposto a agentes nocivos, inflamáveis, eletricidade ou risco à integridade.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="etapas" id="como-funciona">
+  <div class="wrap">
+    <div class="cab rv">
+      <div>
+        <span class="eyebrow">Como funciona</span>
+        <h2>Do primeiro contato <em>à decisão final.</em></h2>
+      </div>
+      <p class="lead">Um caminho claro, para você saber exatamente em que pé está o seu caso.</p>
+    </div>
+    <div class="sanfona rv" id="sanfona">
+      <button class="painel ativo" type="button" aria-expanded="true"><span class="num">01</span><span><h3>Primeira conversa</h3><p>Você conta o que aconteceu, pelo WhatsApp ou pessoalmente. Sem pressa e com total sigilo.</p></span></button>
+      <button class="painel" type="button" aria-expanded="false"><span class="num">02</span><span><h3>Análise dos documentos</h3><p>Carteira de trabalho, contracheques, termo de rescisão e conversas são analisados para entender o que é devido.</p></span></button>
+      <button class="painel" type="button" aria-expanded="false"><span class="num">03</span><span><h3>Estratégia</h3><p>Você recebe uma orientação honesta sobre os caminhos possíveis, os riscos e os prazos, antes de qualquer decisão.</p></span></button>
+      <button class="painel" type="button" aria-expanded="false"><span class="num">04</span><span><h3>Acompanhamento</h3><p>Audiências, recursos no TRT-3 e, quando necessário, no TST, com atualizações claras em cada etapa.</p></span></button>
+    </div>
+  </div>
+</section>
+
+<section id="seu-caso">
+  <div class="wrap">
+    <div class="cab rv">
+      <div>
+        <span class="eyebrow">Conte seu caso</span>
+        <h2>Organize sua história <em>em um minuto.</em></h2>
+      </div>
+      <p class="lead">Responda rapidinho e a mensagem chega pronta no WhatsApp do Dr. Frederico. Assim a primeira conversa já começa no ponto certo.</p>
+    </div>
+    <div class="sim">
+      <form class="form rv" id="formCaso" novalidate>
+        <div class="campo">
+          <span class="rot" id="r-assunto">Sobre o que é o seu caso?</span>
+          <div class="chips" role="radiogroup" aria-labelledby="r-assunto">
+            <input type="radio" name="assunto" id="a1" value="Rescisão / verbas rescisórias" checked><label for="a1">Rescisão</label>
+            <input type="radio" name="assunto" id="a2" value="Horas extras / jornada"><label for="a2">Horas extras</label>
+            <input type="radio" name="assunto" id="a3" value="Assédio moral"><label for="a3">Assédio moral</label>
+            <input type="radio" name="assunto" id="a4" value="Acidente ou doença do trabalho"><label for="a4">Acidente / doença</label>
+            <input type="radio" name="assunto" id="a5" value="Trabalho sem carteira assinada"><label for="a5">Sem carteira</label>
+            <input type="radio" name="assunto" id="a6" value="Insalubridade / periculosidade"><label for="a6">Insalubridade</label>
+            <input type="radio" name="assunto" id="a7" value="Outro assunto"><label for="a7">Outro</label>
+          </div>
+        </div>
+        <div class="campo">
+          <span class="rot" id="r-sit">Qual é a sua situação hoje?</span>
+          <div class="chips" role="radiogroup" aria-labelledby="r-sit">
+            <input type="radio" name="sit" id="s1" value="Ainda estou trabalhando na empresa" checked><label for="s1">Ainda trabalho lá</label>
+            <input type="radio" name="sit" id="s2" value="Fui demitido(a)"><label for="s2">Fui demitido(a)</label>
+            <input type="radio" name="sit" id="s3" value="Pedi demissão"><label for="s3">Pedi demissão</label>
+          </div>
+        </div>
+        <div class="campo" id="campoSaida" hidden>
+          <label for="saida">Há quanto tempo saiu da empresa?</label>
+          <select id="saida">
+            <option value="Menos de 6 meses">Menos de 6 meses</option>
+            <option value="Entre 6 meses e 1 ano">Entre 6 meses e 1 ano</option>
+            <option value="Entre 1 e 2 anos">Entre 1 e 2 anos</option>
+            <option value="Mais de 2 anos">Mais de 2 anos</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="nome">Seu nome</label>
+          <input type="text" id="nome" autocomplete="name" placeholder="Como podemos te chamar?">
+        </div>
+        <div class="campo" style="margin-bottom:0">
+          <label for="relato">Resumo do que aconteceu <span style="font-weight:400;color:var(--suave)">(opcional)</span></label>
+          <textarea id="relato" maxlength="500" placeholder="Ex.: trabalhei 3 anos fazendo hora extra sem receber e fui demitido mês passado."></textarea>
+        </div>
+      </form>
+      <aside class="resumo rv" aria-live="polite">
+        <h3>Sua mensagem</h3>
+        <p class="sub">Prévia do que será enviado no WhatsApp</p>
+        <div class="bolha" id="bolha"></div>
+        <div class="alerta" id="alerta"></div>
+        <a class="btn" id="enviar" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.7-1.2-4.4-3.9-4.6-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg>
+          Enviar pelo WhatsApp</a>
+        <p class="nota">Suas informações são tratadas com sigilo profissional. O envio não gera compromisso nem cobrança.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="faixa-escura">
+  <div class="wrap">
+    <div class="rv">
+      <span class="eyebrow">Como o escritório trabalha</span>
+      <h2 style="margin-top:16px;max-width:720px">Seriedade em cada detalhe, <em>respeito em cada conversa.</em></h2>
+    </div>
+    <div class="princ rv">
+      <div><b>I</b><h3>Sigilo</h3><p>Tudo o que você contar fica entre você e o advogado, desde a primeira mensagem.</p></div>
+      <div><b>II</b><h3>Clareza</h3><p>Explicações em linguagem simples, sem juridiquês, para você decidir com segurança.</p></div>
+      <div><b>III</b><h3>Transparência</h3><p>Honorários combinados por escrito, em contrato, antes de qualquer passo.</p></div>
+      <div><b>IV</b><h3>Proximidade</h3><p>Atendimento direto com o Dr. Frederico e atualizações a cada movimentação.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="duvidas">
+  <div class="wrap">
+    <div class="cab rv" style="justify-content:center;text-align:center">
+      <div>
+        <span class="eyebrow">Dúvidas frequentes</span>
+        <h2>Pergunte <em>sem receio.</em></h2>
+      </div>
+    </div>
+    <div class="chat" id="chat"></div>
+  </div>
+</section>
+
+<section class="contato" id="contato" style="padding-top:0">
+  <div class="wrap">
+    <div class="cab rv">
+      <div>
+        <span class="eyebrow">Contato</span>
+        <h2>Fale <em>diretamente</em> com o advogado.</h2>
+      </div>
+    </div>
+    <div class="grade">
+      <div class="info rv">
+        <div class="linha-info">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+          <div><small>WhatsApp</small>
+            <a class="js-wa" data-num="5531993500500" data-msg="Olá, Dr. Frederico! Vim pelo site." href="#">(31) 99350-0500</a><br>
+            <a class="js-wa" data-num="5531971262427" data-msg="Olá, Dr. Frederico! Vim pelo site." href="#">(31) 97126-2427</a><br>
+            <a class="js-wa" data-num="5531972033250" data-msg="Olá, Dr. Frederico! Vim pelo site." href="#">(31) 97203-3250</a>
+          </div>
+        </div>
+        <div class="linha-info">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+          <div><small>E-mail</small><a href="mailto:fredlanna@yahoo.com.br">fredlanna@yahoo.com.br</a></div>
+        </div>
+        <div class="linha-info">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+          <div><small>Atendimento</small><span>Belo Horizonte e região metropolitana</span></div>
+        </div>
+        <div class="linha-info">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></div>
+          <div><small>Instagram</small><a href="https://www.instagram.com/fredericolanna.lanna/" target="_blank" rel="noopener">@fredericolanna.lanna</a></div>
+        </div>
+      </div>
+      <div class="mapa rv">
+        <iframe title="Mapa de Belo Horizonte" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?output=embed&q=Belo+Horizonte,+MG&z=12"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding:0">
+  <div class="wrap">
+    <div class="cta rv">
+      <span class="eyebrow">Primeiro passo</span>
+      <h2>Na dúvida sobre seus direitos? <em>Converse com um advogado.</em></h2>
+      <p>Uma conversa inicial ajuda a entender sua situação e os prazos que se aplicam a ela.</p>
+      <a class="btn btn-ouro js-wa" data-msg="Olá, Dr. Frederico! Vim pelo site e gostaria de conversar sobre meu caso." href="#">Conversar pelo WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="gigante" id="gigante">Frederico Lanna</div>
+    <div class="cols">
+      <div><h4>Escritório</h4><p>Dr. Frederico Lanna Magalhães<br>Advogado · OAB/MG 172.364<br>Advocacia trabalhista em defesa do trabalhador</p></div>
+      <div><h4>Contato</h4><a class="js-wa" data-msg="Olá, Dr. Frederico! Vim pelo site." href="#">(31) 99350-0500</a><a href="mailto:fredlanna@yahoo.com.br">fredlanna@yahoo.com.br</a><a href="https://www.instagram.com/fredericolanna.lanna/" target="_blank" rel="noopener">Instagram</a></div>
+      <div><h4>Navegue</h4><a href="#atuacao">Áreas de atuação</a><a href="#como-funciona">Como funciona</a><a href="#seu-caso">Conte seu caso</a><a href="#duvidas">Dúvidas</a></div>
+    </div>
+    <div class="base">
+      <span>Conteúdo de caráter informativo, em conformidade com o Código de Ética da OAB e o Provimento 205/2021.</span>
+      <span>Site e anúncios por <a href="https://agenciasmartmidias.com.br" target="_blank" rel="noopener">Smart Mídias</a></span>
+    </div>
+  </div>
+</footer>
+
+<nav class="barra" aria-label="Ações rápidas">
+  <a href="#seu-caso" class="p">Contar meu caso</a>
+  <a class="js-wa" data-msg="Olá, Dr. Frederico! Vim pelo site." href="#">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>WhatsApp</a>
+</nav>
+
+<script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+<script>
+(function(){
+  var NUM='5531993500500';
+  function wa(n,msg){return 'https://wa.me/'+n+'?text='+encodeURIComponent(msg)}
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+
+  document.querySelectorAll('.js-wa').forEach(function(a){
+    a.href=wa(a.dataset.num||NUM,a.dataset.msg||'Olá!');a.target='_blank';a.rel='noopener';
+  });
+
+  var topo=document.getElementById('topo');
+  function onScroll(){topo.classList.toggle('vidro',window.scrollY>20)}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  var itens=['Rescisão indireta','Verbas rescisórias','Horas extras','Assédio moral','Acidente de trabalho','Vínculo de emprego','Insalubridade','Periculosidade','FGTS','Estabilidade'];
+  var t=document.getElementById('trilho'),h='';
+  for(var k=0;k<2;k++)itens.forEach(function(i){h+='<span>'+esc(i)+'</span>'});
+  t.innerHTML=h;
+
+  var paineis=document.querySelectorAll('.painel');
+  function ativa(p){paineis.forEach(function(x){x.classList.toggle('ativo',x===p);x.setAttribute('aria-expanded',x===p)})}
+  paineis.forEach(function(p){
+    p.addEventListener('click',function(){ativa(p)});
+    p.addEventListener('mouseenter',function(){if(window.matchMedia('(hover:hover)').matches)ativa(p)});
+  });
+
+  var form=document.getElementById('formCaso'),bolha=document.getElementById('bolha'),alerta=document.getElementById('alerta'),enviar=document.getElementById('enviar'),campoSaida=document.getElementById('campoSaida');
+  function val(n){var e=form.querySelector('input[name="'+n+'"]:checked');return e?e.value:''}
+  function monta(){
+    var assunto=val('assunto'),sit=val('sit'),saiu=sit!=='Ainda estou trabalhando na empresa';
+    campoSaida.hidden=!saiu;
+    var nome=document.getElementById('nome').value.trim(),relato=document.getElementById('relato').value.trim(),saida=document.getElementById('saida').value;
+    var m='Olá, Dr. Frederico! '+(nome?'Meu nome é '+nome+'. ':'')+'Vim pelo site e gostaria de uma orientação.\n\n';
+    m+='• Assunto: '+assunto+'\n• Situação: '+sit;
+    if(saiu)m+='\n• Saí da empresa há: '+saida.toLowerCase();
+    if(relato)m+='\n\nResumo: '+relato;
+    bolha.textContent=m;
+    enviar.href=wa(NUM,m);
+    var txt='';
+    if(saiu&&saida==='Mais de 2 anos')txt='Atenção: a lei prevê prazo de até 2 anos após o fim do contrato para entrar com ação trabalhista. Vale conversar o quanto antes para avaliar o seu caso.';
+    else if(saiu&&saida==='Entre 1 e 2 anos')txt='Bom saber: o prazo para entrar com ação trabalhista é de até 2 anos após a saída. Melhor não deixar para depois.';
+    else if(!saiu)txt='Ainda trabalhando lá? Tudo bem. A conversa é sigilosa e ajuda você a entender seus direitos antes de qualquer decisão.';
+    alerta.textContent=txt;alerta.classList.toggle('on',!!txt);
+  }
+  form.addEventListener('input',monta);form.addEventListener('change',monta);monta();
+
+  var faq=[
+    ['Quanto tempo eu tenho para entrar com uma ação trabalhista?','A lei prevê até 2 anos depois do fim do contrato para entrar com a ação, e ela pode cobrar direitos dos últimos 5 anos trabalhados. Por isso, quanto antes você buscar orientação, melhor.'],
+    ['Pedi demissão. Ainda tenho algum direito?','Sim. Mesmo pedindo demissão, você tem direito a verbas como saldo de salário, férias e 13º proporcionais. Vale conferir se tudo foi pago corretamente.'],
+    ['Ainda estou trabalhando. Posso buscar orientação?','Pode, e com total sigilo. Entender seus direitos antes de tomar qualquer decisão é o melhor caminho, inclusive em casos de rescisão indireta.'],
+    ['Que documentos devo separar?','Carteira de trabalho, contracheques, termo de rescisão (se houver), extrato do FGTS e prints de conversas ou mensagens que ajudem a contar o que aconteceu.'],
+    ['Como funcionam os honorários?','Os honorários são combinados de forma transparente na primeira conversa e formalizados em contrato escrito, conforme as regras da OAB.'],
+    ['Preciso ir até o escritório?','Não necessariamente. O primeiro contato pode ser feito pelo WhatsApp, e o atendimento é organizado da forma mais prática para você.']
+  ];
+  var chat=document.getElementById('chat'),html='';
+  faq.forEach(function(f,i){
+    html+='<button class="pergunta rv" type="button" aria-expanded="false" aria-controls="r'+i+'">'+esc(f[0])+'</button>'+
+      '<div class="resposta" id="r'+i+'"><span class="av" aria-hidden="true">FL</span><div class="txt" data-t="'+esc(f[1])+'"></div></div>';
+  });
+  chat.innerHTML=html;
+  var reduz=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  chat.querySelectorAll('.pergunta').forEach(function(b){
+    b.addEventListener('click',function(){
+      var r=document.getElementById(b.getAttribute('aria-controls')),tx=r.querySelector('.txt'),aberto=b.getAttribute('aria-expanded')==='true';
+      if(aberto){b.setAttribute('aria-expanded','false');r.classList.remove('on');return}
+      b.setAttribute('aria-expanded','true');r.classList.add('on');
+      if(reduz){tx.textContent=tx.dataset.t;return}
+      tx.innerHTML='<span class="digitando" aria-label="digitando"><i></i><i></i><i></i></span>';
+      setTimeout(function(){tx.textContent=tx.dataset.t},900);
+    });
+  });
+
+  var g=document.getElementById('gigante');
+  function ajusta(){g.style.fontSize='';var w=g.parentNode.clientWidth,s=parseFloat(getComputedStyle(g).fontSize);g.style.fontSize=Math.min(s*w/g.scrollWidth,190)+'px'}
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ajusta);
+  window.addEventListener('resize',ajusta);ajusta();
+
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window&&!reduz){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}})},{threshold:.12});
+    els.forEach(function(e){io.observe(e)});
+  }else els.forEach(function(e){e.classList.add('vis')});
+})();
+</script>
+</body>
+</html>
