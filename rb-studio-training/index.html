@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RB Studio Training · Personal trainer no João Pinheiro, BH</title>
+<meta name="description" content="Studio de treinamento com personal trainer no João Pinheiro, Belo Horizonte. Força, funcional e condicionamento com acompanhamento da Regiane Berardo.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RB Studio Training · prévia do novo site">
+<meta property="og:description" content="Personal trainer, funcional e força num studio amplo no João Pinheiro, BH.">
+<meta property="og:image" content="https://smartmidiasonline-coder.github.io/previas/rb-studio-training/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#121619">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,500&family=Manrope:wght@400;500;600;700&family=Outfit:wght@200;300;400;600&display=swap" rel="stylesheet">
+<style>
+/* VOZ: personal de bairro, próxima e firme — "a gente cuida do plano, você aparece"
+   IDEIA: studio claro, grama verde e luz natural; menta do logo como assinatura
+   COR e TIPO: off-white, noite grafite, menta #7fded4 do logo, toque coral; Outfit leve + Bodoni itálico (eco do "RB" serifado) */
+:root{--bg:#f5f7f6;--bg2:#eaf1ef;--ink:#14181a;--soft:#5b6664;--menta:#7fded4;--menta2:#bff0ea;--teal:#0c7d73;--noite:#121619;--noite2:#1b2124;--coral:#ff5a6e;--line:rgba(20,24,26,.1);--r:24px;--hd:Outfit,system-ui,sans-serif;--sr:"Bodoni Moda",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit}
+.w{max-width:1160px;margin:0 auto;padding:0 max(4vw,18px)}
+section{padding:clamp(64px,9vw,110px) 0}
+h1,h2,h3{text-wrap:balance;margin:0;font-family:var(--hd);font-weight:300;letter-spacing:-.02em}
+em.s{font-family:var(--sr);font-style:italic;font-weight:500;letter-spacing:0}
+.tag{display:inline-flex;align-items:center;gap:10px;font:600 13px var(--hd);letter-spacing:.2em;text-transform:uppercase;color:var(--teal)}
+.tag::before{content:"";width:22px;height:2px;background:var(--menta);border-radius:2px}
+.tt{font-size:clamp(34px,5vw,56px);line-height:1.04;margin:14px 0 16px;max-width:780px}
+.ld{color:var(--soft);max-width:600px;margin:0 0 42px;font-size:18px}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--noite);color:#fff;text-decoration:none;font:600 16px var(--hd);border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -14px rgba(18,22,25,.6)}
+.btn.m{background:var(--menta);color:var(--noite)}
+.btn.o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.o:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* topo */
+.top{position:sticky;top:0;z-index:20;transition:background .3s,box-shadow .3s,backdrop-filter .3s}
+.top.on{background:rgba(245,247,246,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.top .w{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 17px var(--hd);letter-spacing:.04em}
+.brand img{width:44px;height:44px;border-radius:12px;background:#fff;box-shadow:0 0 0 1px var(--line)}
+.nav{display:flex;gap:26px;font-weight:600;font-size:15px}
+.nav a{text-decoration:none;color:var(--soft);padding:10px 0}.nav a:hover{color:var(--ink)}
+.top .btn{min-height:44px;padding:0 20px;font-size:15px}
+@media(max-width:900px){.nav{display:none}}
+@media(max-width:480px){.top .btn{display:none}}
+
+/* hero */
+.hero{padding:clamp(28px,5vw,60px) 0 clamp(60px,8vw,96px)}
+.hero .w{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(30px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(40px,6.4vw,78px);line-height:1;margin:18px 0 20px}
+.hero h1 em.s{color:var(--teal)}
+.hero p.ld{margin-bottom:30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.rate{display:flex;align-items:center;gap:12px;margin-top:30px;color:var(--soft);font-size:15px}
+.rate b{font:300 40px/1 var(--hd);color:var(--ink)}
+.stars{color:#f5b50a;letter-spacing:2px;font-size:17px}
+.arch{position:relative;justify-self:center;width:min(100%,440px)}
+.arch .ph{aspect-ratio:4/5.3;border-radius:999px 999px var(--r) var(--r);overflow:hidden;background:var(--bg2);box-shadow:0 40px 80px -40px rgba(12,125,115,.45)}
+.arch .ph img{width:100%;height:100%;object-fit:cover}
+.arch::before{content:"";position:absolute;inset:-18px -18px auto auto;width:62%;aspect-ratio:1;background:var(--menta);border-radius:46% 54% 60% 40%/50% 42% 58% 50%;z-index:-1;opacity:.75}
+.glass{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:18px;background:rgba(255,255,255,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 18px 40px -20px rgba(0,0,0,.35);font-size:14px;line-height:1.25;animation:fl 6s ease-in-out infinite}
+.glass strong{display:block;font:600 18px var(--hd)}
+.glass i{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--noite);color:var(--menta);font-style:normal;flex:none}
+.glass i svg{width:20px;height:20px}
+.g1{left:-28px;bottom:16%}.g2{right:-18px;top:12%;animation-delay:-3s}
+@keyframes fl{50%{transform:translateY(-10px)}}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr}.arch{width:min(86%,380px);margin-top:10px}.g1{left:-14px}.g2{right:-10px}}
+
+/* ticker */
+.tick{background:var(--noite);color:#e9f3f1;overflow:hidden;padding:18px 0}
+.tick .tr{display:flex;width:max-content;animation:tk 34s linear infinite}
+.tick span{display:flex;align-items:center;gap:26px;padding-right:26px;font:300 clamp(20px,2.6vw,28px) var(--hd);white-space:nowrap}
+.tick span::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--menta)}
+@keyframes tk{to{transform:translateX(-50%)}}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{position:relative;background:#fff;border-radius:var(--r);padding:30px;box-shadow:0 0 0 1px var(--line);transition:transform .3s,box-shadow .3s,background .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 0 0 1.5px var(--menta),0 24px 40px -28px rgba(12,125,115,.5)}
+.card .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--bg2);color:var(--teal);margin-bottom:22px;transition:background .3s,color .3s}
+.card:hover .ic{background:var(--menta);color:var(--noite)}
+.card .ic svg{width:26px;height:26px}
+.card h3{font-size:24px;font-weight:400;margin-bottom:8px}
+.card p{margin:0;color:var(--soft);font-size:16px}
+.card.big{grid-row:span 2;background:var(--noite);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;min-height:420px;overflow:hidden;padding:0}
+.card.big img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+.card.big::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 20%,rgba(18,22,25,.95))}
+.card.big .in{position:relative;z-index:1;padding:32px}
+.card.big h3{font-size:34px}
+.card.big p{color:#c9d4d2}
+.badge{position:absolute;top:22px;left:22px;z-index:2;background:var(--menta);color:var(--noite);font:600 12px var(--hd);letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;border-radius:999px}
+@media(max-width:900px){.bento{grid-template-columns:1fr 1fr}.card.big{grid-column:span 2;grid-row:auto;min-height:380px}}
+@media(max-width:560px){.bento{grid-template-columns:1fr}.card.big{grid-column:auto}}
+
+/* faixa motivação */
+.moti{position:relative;color:#fff;padding:0;background:#05070c;overflow:hidden}
+.moti img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%;opacity:.7}
+.moti::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,7,12,.94) 30%,rgba(5,7,12,.2));z-index:1}
+.moti .w{position:relative;z-index:2;padding-top:clamp(80px,11vw,140px);padding-bottom:clamp(80px,11vw,140px)}
+.moti h2{font-size:clamp(34px,5vw,60px);line-height:1.05;max-width:620px}
+.moti h2 em.s{color:var(--menta)}
+.moti p{color:#c6d0d8;max-width:480px;margin:18px 0 30px;font-size:18px}
+
+/* sanfona */
+.acc{display:flex;gap:12px;height:clamp(380px,52vw,520px)}
+.acc figure{position:relative;flex:1;margin:0;border-radius:var(--r);overflow:hidden;cursor:pointer;transition:flex .6s cubic-bezier(.2,.8,.2,1);outline:none}
+.acc figure.on{flex:4}
+.acc img{width:100%;height:100%;object-fit:cover}
+.acc figcaption{position:absolute;left:16px;bottom:16px;right:16px;color:#fff;font:400 18px var(--hd);opacity:0;transform:translateY(8px);transition:.4s;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.acc figure.on figcaption{opacity:1;transform:none}
+@media(max-width:700px){.acc{flex-direction:column;height:auto}.acc figure,.acc figure.on{flex:none;height:240px}.acc figcaption{opacity:1;transform:none}}
+
+/* simulador */
+.sim{background:var(--bg2)}
+.simg{display:grid;grid-template-columns:1.25fr .75fr;gap:20px;align-items:start}
+.panel{background:#fff;border-radius:var(--r);padding:clamp(22px,3.4vw,36px);box-shadow:0 0 0 1px var(--line)}
+.q{margin:0 0 26px;border:0;padding:0}
+.q legend,.q label.lb{display:block;font:600 15px var(--hd);letter-spacing:.04em;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--bg);box-shadow:inset 0 0 0 1.5px var(--line);font:500 15px Manrope,sans-serif;color:var(--ink);cursor:pointer;transition:.2s}
+.chips button:hover{box-shadow:inset 0 0 0 1.5px var(--teal)}
+.chips button[aria-pressed=true]{background:var(--noite);color:#fff;box-shadow:none}
+.inp{width:100%;min-height:50px;border-radius:14px;border:0;box-shadow:inset 0 0 0 1.5px var(--line);background:var(--bg);padding:0 16px;font:500 16px Manrope,sans-serif;color:var(--ink)}
+.inp:focus{outline:none;box-shadow:inset 0 0 0 2px var(--teal)}
+.sum{position:sticky;top:96px;background:var(--noite);color:#fff;border-radius:var(--r);padding:28px}
+.sum h3{font-size:22px;margin-bottom:16px;font-weight:400}
+.sum dl{margin:0 0 20px;display:grid;gap:12px}
+.sum dt{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8da09d}
+.sum dd{margin:2px 0 0;font:400 18px var(--hd)}
+.sum dd.e{color:#66727a}
+.alert{display:none;gap:10px;align-items:flex-start;background:rgba(127,222,212,.12);color:var(--menta2);border-radius:14px;padding:12px 14px;font-size:14px;margin-bottom:18px}
+.alert.on{display:flex}
+.sum .btn{width:100%}
+@media(max-width:860px){.simg{grid-template-columns:1fr}.sum{position:static}}
+
+/* avaliações */
+.rev{background:var(--noite);color:#fff}
+.revg{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,70px);align-items:center}
+.big5{font:200 clamp(110px,16vw,180px)/.9 var(--hd);letter-spacing:-.05em}
+.rev .stars{font-size:26px}
+.rev .meta{color:#9aa8a6;margin-top:10px}
+.bars{display:grid;gap:10px;margin:0 0 30px}
+.bar{display:grid;grid-template-columns:28px 1fr 34px;gap:12px;align-items:center;font-size:14px;color:#9aa8a6}
+.bar span{height:8px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden}
+.bar span i{display:block;height:100%;background:var(--menta);border-radius:9px;width:0;transition:width 1.2s .2s}
+.quote{background:var(--noite2);border-radius:var(--r);padding:26px;margin-bottom:26px;box-shadow:0 0 0 1px rgba(255,255,255,.06)}
+.quote p{font:300 24px/1.3 var(--hd);margin:0 0 12px}
+.quote small{color:#9aa8a6}
+@media(max-width:800px){.revg{grid-template-columns:1fr}}
+
+/* faq chat */
+.chat{max-width:760px;display:grid;gap:14px}
+.qb{justify-self:end;max-width:86%;background:var(--teal);color:#fff;border:0;border-radius:22px 22px 6px 22px;padding:14px 20px;min-height:48px;font:600 16px Manrope,sans-serif;text-align:left;cursor:pointer;transition:transform .2s}
+.qb:hover{transform:translateY(-2px)}
+.qb[aria-expanded=true]{background:var(--noite)}
+.ab{justify-self:start;max-width:86%;background:#fff;box-shadow:0 0 0 1px var(--line);border-radius:22px 22px 22px 6px;padding:14px 20px;color:var(--ink)}
+.ab[hidden]{display:none}
+.dots{display:inline-flex;gap:5px;padding:4px 0}
+.dots i{width:8px;height:8px;border-radius:50%;background:#a9b5b3;animation:dt 1s infinite}
+.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes dt{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-5px);opacity:1}}
+
+/* local */
+.locg{display:grid;grid-template-columns:.85fr 1.15fr;gap:20px}
+.info{background:#fff;border-radius:var(--r);padding:32px;box-shadow:0 0 0 1px var(--line);display:grid;gap:22px;align-content:start}
+.row{display:flex;gap:14px}
+.row i{width:44px;height:44px;border-radius:14px;background:var(--bg2);color:var(--teal);display:grid;place-items:center;flex:none}
+.row i svg{width:22px;height:22px}
+.row b{display:block;font:600 15px var(--hd);letter-spacing:.04em}
+.row span,.row a{color:var(--soft);font-size:16px}
+.map{border-radius:var(--r);overflow:hidden;min-height:420px;background:var(--bg2);box-shadow:0 0 0 1px var(--line)}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+@media(max-width:860px){.locg{grid-template-columns:1fr}}
+
+/* cta final */
+.fin{padding-top:0}
+.finb{background:var(--menta);border-radius:calc(var(--r) + 8px);padding:clamp(40px,7vw,80px);display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;position:relative;overflow:hidden}
+.finb::after{content:"RB";position:absolute;right:-10px;bottom:-60px;font:500 clamp(160px,22vw,280px)/1 var(--sr);font-style:italic;color:rgba(18,22,25,.07);pointer-events:none}
+.finb h2{font-size:clamp(32px,4.6vw,54px);line-height:1.05;color:var(--noite)}
+.finb p{margin:12px 0 0;color:#1d4642;font-size:18px}
+.finb .cta{position:relative;z-index:1}
+@media(max-width:760px){.finb{grid-template-columns:1fr}}
+
+/* rodapé */
+footer{background:var(--noite);color:#c6d0ce;padding:70px 0 120px;overflow:hidden}
+.huge{font:600 clamp(60px,19.5vw,260px)/.85 var(--hd);letter-spacing:-.05em;background:linear-gradient(90deg,var(--menta),#ffffff 55%,var(--menta));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;margin:0 0 50px}
+.fcols{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;font-size:15px}
+.fcols b{display:block;color:#fff;font:600 14px var(--hd);letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+.fcols a{text-decoration:none}.fcols a:hover{color:var(--menta)}
+.cred{margin-top:50px;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);font-size:14px;color:#8a9896;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.cred a{color:var(--menta)}
+@media(max-width:700px){.fcols{grid-template-columns:1fr}}
+
+/* barra mobile */
+.mbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:25;display:none;gap:8px;padding:8px;border-radius:22px;background:rgba(18,22,25,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.mbar .btn{flex:1;min-height:50px;padding:0 12px;font-size:15px}
+@media(max-width:760px){.mbar{display:flex}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>.pv{background:#0f1530;color:#e3e8fb;font:14px/1.4 system-ui,sans-serif;text-align:center;padding:10px 44px 10px 14px;position:relative;z-index:30}.pv a{color:#f4a3c4;font-weight:700;white-space:nowrap}.pv button{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;color:#e3e8fb;font-size:22px;width:40px;height:40px;cursor:pointer}</style>
+<div class="pv">Prévia do novo site do RB Studio Training, feita pela <b>Smart Mídias</b>. Ainda não é o site oficial. <a href="https://wa.me/5531983638538?text=Oi%20Matheus!%20Vi%20a%20pr%C3%A9via%20do%20site%20do%20RB%20Studio%20Training%20e%20quero%20saber%20mais.">Quero este site →</a><button type="button" aria-label="Fechar aviso" onclick="this.parentNode.hidden=true">×</button></div>
+
+<header class="top" id="top">
+  <div class="w">
+    <a class="brand" href="#inicio"><img src="img/logo.webp" alt="Logo RB Studio Training" width="44" height="44">RB STUDIO</a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#treinos">Treinos</a><a href="#studio">O studio</a><a href="#comece">Comece</a><a href="#duvidas">Dúvidas</a><a href="#local">Como chegar</a>
+    </nav>
+    <a class="btn m wa" href="#" data-msg="Oi, Regiane! Vim pelo site e quero saber como começar a treinar no RB Studio.">Quero treinar</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="w">
+    <div class="rv">
+      <span class="tag">Personal trainer · João Pinheiro, BH</span>
+      <h1>Treino feito <em class="s">pra você</em>, com quem acompanha de perto.</h1>
+      <p class="ld">O RB Studio Training é o espaço da personal Regiane Berardo: força, funcional e condicionamento num studio amplo e iluminado, com o treino montado para o seu objetivo.</p>
+      <div class="cta">
+        <a class="btn" href="#comece">Montar meu treino</a>
+        <a class="btn o wa" href="#" data-msg="Oi, Regiane! Vim pelo site e queria tirar umas dúvidas sobre os treinos."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Chamar no WhatsApp</a>
+      </div>
+      <div class="rate"><b data-count="5">0,0</b><div><div class="stars" aria-hidden="true">★★★★★</div>Nota no Google</div></div>
+    </div>
+    <div class="arch rv">
+      <div class="ph"><img src="img/espaco.webp" alt="Espaço do RB Studio com grama sintética, bike e bolas de treino" width="558" height="992"></div>
+      <div class="glass g1"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><div><strong>7h às 20h</strong>segunda a sexta</div></div>
+      <div class="glass g2"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/></svg></i><div><strong>#RBTEAM</strong>treino com acompanhamento</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="tick" aria-hidden="true"><div class="tr" id="tr"><span>Personal trainer</span><span>Treino funcional</span><span>Força e musculação</span><span>Condicionamento</span><span>Emagrecimento</span><span>Mobilidade</span><span>#RBTEAM</span></div></div>
+
+<section id="treinos">
+  <div class="w">
+    <span class="tag rv">Treinos</span>
+    <h2 class="tt rv">Um studio, vários jeitos de <em class="s">evoluir</em>.</h2>
+    <p class="ld rv">Equipamento de força, área funcional com grama e espaço de sobra. O treino muda conforme você muda.</p>
+    <div class="bento">
+      <article class="card big rv">
+        <span class="badge">Atendimento principal</span>
+        <img src="img/studio.webp" alt="" loading="lazy">
+        <div class="in"><h3>Personal trainer</h3><p>Treino individual, montado pelo seu objetivo, sua rotina e seu nível. Correção de movimento e ajuste de carga a cada sessão.</p></div>
+      </article>
+      <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M7 20V9M12 20V4M17 20v-7"/></svg></div><h3>Funcional</h3><p>Escada de agilidade, corda naval, saltos e circuitos na área de grama.</p></article>
+      <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/></svg></div><h3>Força</h3><p>Bancos, barras e anilhas para ganhar força e massa muscular com segurança.</p></article>
+      <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></div><h3>Condicionamento</h3><p>Bike e intervalados para mais fôlego e disposição no dia a dia.</p></article>
+      <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></div><h3>Por objetivo</h3><p>Emagrecer, ganhar força ou voltar a treinar depois de um tempo parado.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="moti">
+  <img src="img/treino.webp" alt="" loading="lazy">
+  <div class="w rv">
+    <span class="tag" style="color:var(--menta)">#RBTEAM</span>
+    <h2>Constância vence motivação. <em class="s">A gente cuida do plano,</em> você aparece.</h2>
+    <p>Com alguém do lado conferindo execução, carga e frequência, fica muito mais fácil não desistir.</p>
+    <a class="btn m" href="#comece">Quero começar</a>
+  </div>
+</section>
+
+<section id="studio">
+  <div class="w">
+    <span class="tag rv">O studio</span>
+    <h2 class="tt rv">Amplo, claro e <em class="s">feito pra treinar</em>.</h2>
+    <p class="ld rv">Toque nas fotos para ver melhor o espaço.</p>
+    <div class="acc rv" id="acc">
+      <figure class="on" tabindex="0"><img src="img/studio.webp" alt="Salão do studio com piso emborrachado, passarela de madeira e grama sintética" loading="lazy"><figcaption>Salão principal</figcaption></figure>
+      <figure tabindex="0"><img src="img/forca.webp" alt="Área de força com bancos e anilhas" loading="lazy"><figcaption>Área de força</figcaption></figure>
+      <figure tabindex="0"><img src="img/espaco.webp" alt="Bike, bolas suíças e medicine ball" loading="lazy"><figcaption>Condicionamento</figcaption></figure>
+      <figure tabindex="0"><img src="img/funcional.webp" alt="Área funcional com grama, escada de agilidade e corda naval" loading="lazy"><figcaption>Funcional na grama</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sim" id="comece">
+  <div class="w">
+    <span class="tag rv">Comece por aqui</span>
+    <h2 class="tt rv">Monte seu primeiro passo <em class="s">em 30 segundos</em>.</h2>
+    <p class="ld rv">Escolha as opções e a mensagem vai prontinha para o WhatsApp da Regiane.</p>
+    <div class="simg">
+      <form class="panel rv" id="f" onsubmit="return false">
+        <fieldset class="q"><legend>Qual o seu objetivo?</legend><div class="chips" data-k="obj"><button type="button">Emagrecer</button><button type="button">Ganhar massa e força</button><button type="button">Condicionamento</button><button type="button">Saúde e qualidade de vida</button><button type="button">Voltar a treinar</button></div></fieldset>
+        <fieldset class="q"><legend>Como você está hoje?</legend><div class="chips" data-k="niv"><button type="button">Nunca treinei</button><button type="button">Parado há um tempo</button><button type="button">Já treino</button></div></fieldset>
+        <fieldset class="q"><legend>Melhor turno</legend><div class="chips" data-k="tur"><button type="button">Manhã</button><button type="button">Tarde</button><button type="button">Noite</button></div></fieldset>
+        <fieldset class="q"><legend>Quantas vezes por semana?</legend><div class="chips" data-k="dia"><button type="button">2x</button><button type="button">3x</button><button type="button">4x</button><button type="button">5x</button></div></fieldset>
+        <div class="q" style="margin:0"><label class="lb" for="nome">Seu nome</label><input class="inp" id="nome" maxlength="60" autocomplete="given-name" placeholder="Como podemos te chamar?"></div>
+      </form>
+      <aside class="sum rv" aria-live="polite">
+        <h3>Seu resumo</h3>
+        <dl>
+          <div><dt>Objetivo</dt><dd id="s-obj" class="e">escolha ao lado</dd></div>
+          <div><dt>Momento</dt><dd id="s-niv" class="e">—</dd></div>
+          <div><dt>Turno</dt><dd id="s-tur" class="e">—</dd></div>
+          <div><dt>Frequência</dt><dd id="s-dia" class="e">—</dd></div>
+        </dl>
+        <div class="alert" id="al"><span aria-hidden="true">💡</span><span id="alt"></span></div>
+        <a class="btn m" id="send" href="#" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="rev">
+  <div class="w revg">
+    <div class="rv">
+      <span class="tag" style="color:var(--menta)">Avaliações no Google</span>
+      <div class="big5">5,0</div>
+      <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+      <div class="meta">Todas as avaliações com nota máxima</div>
+    </div>
+    <div class="rv">
+      <div class="bars" id="bars">
+        <div class="bar">5★<span><i data-w="100"></i></span>100%</div>
+        <div class="bar">4★<span><i data-w="0"></i></span>0%</div>
+        <div class="bar">3★<span><i data-w="0"></i></span>0%</div>
+      </div>
+      <div class="quote"><p>“Ótimo lugar para se manter a forma.”</p><small>Tatiane E. · aluna, no Google</small></div>
+      <a class="btn m" href="https://search.google.com/local/reviews?placeid=ChIJm5yF2uOXpgARvs0zFn4sITM" target="_blank" rel="noopener">Ler avaliações no Google</a>
+    </div>
+  </div>
+</section>
+
+<section id="duvidas">
+  <div class="w">
+    <span class="tag rv">Dúvidas</span>
+    <h2 class="tt rv">Pergunta que a gente <em class="s">responde</em>.</h2>
+    <p class="ld rv">Toque numa pergunta.</p>
+    <div class="chat" id="chat">
+      <button class="qb" type="button" aria-expanded="false">Nunca treinei. Posso começar?</button>
+      <div class="ab" hidden>Pode sim! O treino é montado no seu ritmo e vai sendo ajustado conforme você evolui. Ninguém começa pronto.</div>
+      <button class="qb" type="button" aria-expanded="false">Qual o horário do studio?</button>
+      <div class="ab" hidden>Segunda a sexta, das 7h às 20h. Sábado e domingo o studio fica fechado.</div>
+      <button class="qb" type="button" aria-expanded="false">Quanto custa?</button>
+      <div class="ab" hidden>Os valores mudam conforme a frequência e o formato do treino. Chama no WhatsApp que a Regiane te passa os planos certinho.</div>
+      <button class="qb" type="button" aria-expanded="false">Onde fica?</button>
+      <div class="ab" hidden>Rua Mariano Procópio, 462, no João Pinheiro, em Belo Horizonte. O mapa está logo abaixo.</div>
+      <button class="qb" type="button" aria-expanded="false">O que levo no primeiro dia?</button>
+      <div class="ab" hidden>Roupa confortável, tênis, garrafinha de água e uma toalha. O resto é com a gente.</div>
+    </div>
+  </div>
+</section>
+
+<section id="local" style="padding-top:0">
+  <div class="w">
+    <span class="tag rv">Como chegar</span>
+    <h2 class="tt rv">No coração do <em class="s">João Pinheiro</em>.</h2>
+    <div class="locg">
+      <div class="info rv">
+        <div class="row"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></i><div><b>Endereço</b><span>R. Mariano Procópio, 462 · João Pinheiro, Belo Horizonte · MG, 30530-290</span></div></div>
+        <div class="row"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><div><b>Horário</b><span>Segunda a sexta, 7h às 20h<br>Sábado e domingo: fechado</span></div></div>
+        <div class="row"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></i><div><b>WhatsApp</b><a class="wa" href="#" data-msg="Oi, Regiane! Vim pelo site do RB Studio.">(31) 97302-7033</a></div></div>
+        <div class="row"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></i><div><b>Instagram</b><a href="https://www.instagram.com/rbstudioregianeberardo/" target="_blank" rel="noopener">@rbstudioregianeberardo</a></div></div>
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=R.+Mariano+Proc%C3%B3pio,+462+-+Jo%C3%A3o+Pinheiro,+Belo+Horizonte+-+MG" target="_blank" rel="noopener">Traçar rota</a>
+      </div>
+      <div class="map rv"><iframe title="Mapa do RB Studio Training" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?output=embed&q=R.+Mariano+Proc%C3%B3pio,+462+-+Jo%C3%A3o+Pinheiro,+Belo+Horizonte+-+MG,+30530-290"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section class="fin">
+  <div class="w">
+    <div class="finb rv">
+      <div><h2>Segunda-feira é um ótimo dia pra começar.</h2><p>Manda um oi e já sai com o seu horário marcado.</p></div>
+      <div class="cta"><a class="btn wa" href="#" data-msg="Oi, Regiane! Vim pelo site e quero marcar meu primeiro treino no RB Studio.">Marcar meu horário</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="w">
+    <p class="huge" id="huge" aria-hidden="true">RB STUDIO</p>
+    <div class="fcols">
+      <div><b>Endereço</b>R. Mariano Procópio, 462<br>João Pinheiro · Belo Horizonte/MG</div>
+      <div><b>Horário</b>Seg a sex · 7h às 20h<br>Sáb e dom · fechado</div>
+      <div><b>Contato</b><a class="wa" href="#" data-msg="Oi, Regiane! Vim pelo site do RB Studio.">(31) 97302-7033</a><br><a href="https://www.instagram.com/rbstudioregianeberardo/" target="_blank" rel="noopener">@rbstudioregianeberardo</a></div>
+    </div>
+    <div class="cred"><span>© RB Studio Training · Regiane Berardo</span><span>Site e anúncios por <a href="https://agenciasmartmidias.com.br" target="_blank" rel="noopener">Smart Mídias</a></span></div>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn m" href="#comece">Montar treino</a><a class="btn wa" href="#" data-msg="Oi, Regiane! Vim pelo site e quero saber como começar a treinar no RB Studio.">WhatsApp</a></div>
+
+<script>
+(function(){
+  var WA='5531973027033';
+  function link(m){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(m)}
+  document.querySelectorAll('.wa').forEach(function(a){a.href=link(a.getAttribute('data-msg')||'Oi, Regiane!');a.target='_blank';a.rel='noopener'});
+
+  var top=document.getElementById('top');
+  function sc(){top.classList.toggle('on',scrollY>20)}addEventListener('scroll',sc,{passive:true});sc();
+
+  var tr=document.getElementById('tr');tr.innerHTML+=tr.innerHTML;
+
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target)})},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){reduce?el.classList.add('in'):io.observe(el)});
+
+  var c=document.querySelector('[data-count]');
+  function run(){var t0=null,d=1300;function f(t){t0=t0||t;var p=Math.min((t-t0)/d,1);c.textContent=(5*(1-Math.pow(1-p,3))).toFixed(1).replace('.',',');if(p<1)requestAnimationFrame(f)}reduce?c.textContent='5,0':requestAnimationFrame(f)}
+  run();
+
+  var bio=new IntersectionObserver(function(es){if(es[0].isIntersecting){document.querySelectorAll('#bars i').forEach(function(i){i.style.width=i.getAttribute('data-w')+'%'});bio.disconnect()}});
+  bio.observe(document.getElementById('bars'));
+
+  var figs=document.querySelectorAll('#acc figure');
+  figs.forEach(function(f){function on(){figs.forEach(function(x){x.classList.toggle('on',x===f)})}f.addEventListener('mouseenter',on);f.addEventListener('click',on);f.addEventListener('focus',on)});
+
+  var st={obj:'',niv:'',tur:'',dia:''};
+  var nome=document.getElementById('nome'),send=document.getElementById('send'),al=document.getElementById('al'),alt=document.getElementById('alt');
+  document.querySelectorAll('.chips').forEach(function(g){
+    var k=g.getAttribute('data-k');
+    g.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){
+      g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});st[k]=b.textContent;upd()})})
+  });
+  nome.addEventListener('input',upd);
+  function setDd(id,v,ph){var d=document.getElementById(id);d.textContent=v||ph;d.classList.toggle('e',!v)}
+  function upd(){
+    setDd('s-obj',st.obj,'escolha ao lado');setDd('s-niv',st.niv,'—');setDd('s-tur',st.tur,'—');setDd('s-dia',st.dia?st.dia+' por semana':'','—');
+    var tip='';
+    if(st.tur==='Noite')tip='O studio atende até as 20h. Combine com a Regiane o melhor horário de chegada.';
+    else if(st.niv==='Nunca treinei')tip='Começar do zero é ótimo: o primeiro treino já é ajustado ao seu nível.';
+    else if(st.dia==='5x')tip='O studio funciona de segunda a sexta, então 5x é treino todo dia útil.';
+    alt.textContent=tip;al.classList.toggle('on',!!tip);
+    var n=nome.value.trim();
+    var m='Oi, Regiane! Vim pelo site do RB Studio.'+(n?' Meu nome é '+n+'.':'')+' Quero começar a treinar.';
+    if(st.obj)m+='\n• Objetivo: '+st.obj;if(st.niv)m+='\n• Momento: '+st.niv;if(st.tur)m+='\n• Melhor turno: '+st.tur;if(st.dia)m+='\n• Frequência: '+st.dia+' por semana';
+    send.href=link(m);
+  }
+  upd();
+
+  document.querySelectorAll('#chat .qb').forEach(function(q){q.addEventListener('click',function(){
+    var a=q.nextElementSibling;
+    if(q.getAttribute('aria-expanded')==='true'){q.setAttribute('aria-expanded','false');a.hidden=true;return}
+    q.setAttribute('aria-expanded','true');
+    if(!a.dataset.t)a.dataset.t=a.textContent;
+    if(reduce){a.textContent=a.dataset.t;a.hidden=false;return}
+    a.textContent='';var d=document.createElement('span');d.className='dots';d.setAttribute('aria-label','digitando');d.innerHTML='<i></i><i></i><i></i>';a.appendChild(d);a.hidden=false;
+    setTimeout(function(){a.textContent=a.dataset.t},850);
+  })});
+
+  var hg=document.getElementById('huge');
+  function fit(){hg.style.fontSize='';var w=hg.parentNode.clientWidth,s=parseFloat(getComputedStyle(hg).fontSize);hg.style.fontSize=Math.floor(s*w/hg.scrollWidth*.98)+'px'}
+  addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit);fit();
+})();
+</script>
+</body>
+</html>
