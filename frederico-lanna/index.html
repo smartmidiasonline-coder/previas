@@ -16,14 +16,14 @@
 <meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config={corePlugins:{preflight:false},theme:{extend:{colors:{ouro:{DEFAULT:'#d4b44a',claro:'#e8d48a'},verm:'#d0262f',noite:{DEFAULT:'#000',2:'#121214'}}}}};
 </script>
 <link href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" rel="stylesheet">
 <style>
-:root{--ouro:#d4b44a;--ouro-c:#e8d48a;--ouro-e:#d4b44a;--verm:#d0262f;--noite:#000;--noite2:#121214;--creme:#18181b;--fundo:#0a0a0b;--card:#121214;--texto:#f4f2ee;--suave:#a6a299;--linha:#26262b;--script:'Pinyon Script',cursive;--r:24px;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+:root{--ouro:#d4b44a;--ouro-c:#e8d48a;--ouro-e:#d4b44a;--verm:#d0262f;--noite:#000;--noite2:#121214;--creme:#18181b;--fundo:#0a0a0b;--card:#121214;--texto:#f4f2ee;--suave:#a6a299;--linha:#26262b;--marca:'Cinzel',Georgia,serif;--r:24px;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{font-family:var(--sans);background:var(--fundo);color:var(--texto);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -35,8 +35,9 @@ button,input,select,textarea{font:inherit;color:inherit}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--ouro-e);font-weight:600}
 .eyebrow::before{content:"";width:28px;height:2px;background:var(--verm)}
 h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.05;letter-spacing:-.01em}
-h2{font-size:clamp(36px,5.4vw,60px)}
-h2 em,h1 em{font-style:italic;color:var(--ouro)}
+h1,h2{font-family:var(--marca);font-weight:400;letter-spacing:.04em;line-height:1.15}
+h2{font-size:clamp(28px,4vw,46px)}
+h2 em,h1 em{font-style:normal;color:var(--ouro)}
 .lead{color:var(--suave);font-size:17px;max-width:560px}
 section{padding:96px 0}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid transparent;cursor:pointer;transition:.25s}
@@ -52,7 +53,7 @@ section{padding:96px 0}
 .topo .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
 .marca{display:flex;align-items:center;gap:12px}
 .mono{width:42px;height:42px;display:grid;place-items:center;color:#fff}.mono svg{width:40px;height:40px}
-.marca b{font-family:var(--script);font-weight:400;font-size:27px;display:block;line-height:1.1;color:var(--ouro)}
+.marca b{font-family:var(--marca);font-weight:400;font-size:19px;letter-spacing:.12em;display:block;line-height:1.2;color:#fff}
 .marca small{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--suave)}
 .menu{display:flex;gap:30px;font-size:14px;color:var(--suave)}
 .menu a:hover{color:var(--texto)}
@@ -63,17 +64,20 @@ section{padding:96px 0}
 /* hero */
 .hero{padding:56px 0 90px}
 .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
-.hero h1{font-size:clamp(44px,6.6vw,84px);margin:22px 0 24px}
+.hero h1{font-size:clamp(34px,5vw,62px);margin:22px 0 24px}
 .hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin:34px 0 40px}
 .credenciais{display:flex;flex-wrap:wrap;gap:34px;padding-top:28px;border-top:2px solid var(--verm)}
 .credenciais div{font-size:13px;color:var(--suave)}
 .credenciais strong{display:block;font-family:var(--serif);font-weight:400;font-size:34px;color:var(--texto);line-height:1.1}
 .arco-box{position:relative;justify-self:center;width:min(420px,100%)}
-.arco{aspect-ratio:4/5;border-radius:240px 240px var(--r) var(--r);background:radial-gradient(120% 80% at 50% 0%,#232326 0%,#000 62%);border:1px solid #222;position:relative;overflow:hidden;display:grid;place-items:center;box-shadow:0 40px 80px -30px rgba(14,14,16,.45)}
-.arco::before{content:"";position:absolute;inset:14px;border-radius:226px 226px 14px 14px;border:1px solid rgba(212,180,74,.35)}
-.arco::after{content:"";position:absolute;left:14%;right:14%;bottom:92px;height:2px;background:var(--verm)}
+.arco{aspect-ratio:3/4;border-radius:240px 240px var(--r) var(--r);background:#000;border:1px solid #222;position:relative;overflow:hidden;box-shadow:0 40px 80px -30px rgba(14,14,16,.45)}
+.arco img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.arco::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.92) 90%)}
+.arco::after{content:"";position:absolute;inset:14px;z-index:2;border-radius:226px 226px 14px 14px;border:1px solid rgba(212,180,74,.45);pointer-events:none}
+.arco .fio{position:absolute;z-index:2;left:18%;right:18%;bottom:78px;height:2px;background:var(--verm)}
 .arco .balanca{width:62%;margin-top:-40px}
-.arco .nome-arco{position:absolute;bottom:34px;left:0;right:0;text-align:center;color:var(--ouro);font-family:var(--script);font-size:30px;padding:0 16px}
+.arco .nome-arco{position:absolute;z-index:2;bottom:36px;left:0;right:0;text-align:center;color:#fff;font-family:var(--marca);font-size:15px;letter-spacing:.14em;padding:0 20px}
+.arco .nome-arco small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.3em;color:var(--ouro);margin-top:6px}
 .selo{position:absolute;background:rgba(20,20,22,.6);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:12px 16px;box-shadow:0 18px 40px -18px rgba(0,0,0,.8);font-size:12px;color:var(--suave);animation:flutua 6s ease-in-out infinite}
 .selo b{display:block;font-size:15px;color:var(--texto)}
 .selo.s1{left:-34px;top:22%}
@@ -109,6 +113,20 @@ section{padding:96px 0}
 .card.destaque li::before{content:"";width:16px;height:2px;background:var(--verm);margin-top:11px;flex:none}
 @media(max-width:900px){.bento{grid-template-columns:1fr 1fr}.card.destaque{grid-column:span 2;grid-row:auto;min-height:0}}
 @media(max-width:600px){.bento{grid-template-columns:1fr}.card.destaque{grid-column:auto}}
+
+
+/* sobre */
+.sobre .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.foto-sobre{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;border:1px solid var(--linha)}
+.foto-sobre img{width:100%;height:100%;object-fit:cover}
+.foto-sobre::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--verm)}
+.sobre h2{margin:16px 0 22px}
+.sobre p{color:var(--suave);font-size:16.5px;margin-bottom:16px;max-width:560px}
+.sobre .assin{display:flex;align-items:center;gap:16px;margin-top:30px;padding-top:24px;border-top:1px solid var(--linha)}
+.sobre .assin svg{width:46px;height:46px;color:#fff;flex:none}
+.sobre .assin b{font-family:var(--marca);font-weight:400;letter-spacing:.1em;display:block}
+.sobre .assin small{color:var(--ouro);font-size:12px;letter-spacing:.2em}
+@media(max-width:900px){.sobre .wrap{grid-template-columns:1fr;gap:40px}.foto-sobre{max-width:460px}}
 
 /* sanfona */
 .etapas{background:var(--creme)}
@@ -200,7 +218,7 @@ section{padding:96px 0}
 
 /* rodape */
 footer{background:#000;border-top:2px solid var(--verm);color:#a9a296;padding:80px 0 120px;margin-top:96px;overflow:hidden}
-.gigante{font-family:var(--script);font-weight:400;font-size:clamp(40px,11.2vw,150px);line-height:1.25;padding:0 .1em;background:linear-gradient(180deg,var(--ouro-c),rgba(212,180,74,.2));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;letter-spacing:-.02em}
+.gigante{font-family:var(--marca);font-weight:400;font-size:clamp(30px,8vw,120px);line-height:1.15;letter-spacing:.04em;background:linear-gradient(180deg,var(--ouro-c),rgba(212,180,74,.2));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;letter-spacing:-.02em}
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:56px 0 40px;font-size:14.5px}
 .cols h4{color:#fff;font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px;font-weight:600}
 .cols a{display:block;padding:5px 0}
@@ -231,9 +249,10 @@ footer{background:#000;border-top:2px solid var(--verm);color:#a9a296;padding:80
   <div class="wrap">
     <a href="#inicio" class="marca" aria-label="Início">
       <span class="mono"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M100 28v140M70 168h60M34 52h132M34 52 16 104M34 52l18 52M166 52l-18 52M166 52l18 52"/><path d="M12 104c0 12 10 20 22 20s22-8 22-20Z" fill="currentColor"/><path d="M144 104c0 12 10 20 22 20s22-8 22-20Z" fill="currentColor"/></svg></span>
-      <span><b>Dr. Frederico Lanna</b><small>Advocacia Trabalhista</small></span>
+      <span><b>Frederico Lanna</b><small>Advocacia Trabalhista</small></span>
     </a>
     <nav class="menu" aria-label="Menu principal">
+      <a href="#sobre">Sobre</a>
       <a href="#atuacao">Atuação</a>
       <a href="#como-funciona">Como funciona</a>
       <a href="#seu-caso">Seu caso</a>
@@ -266,15 +285,9 @@ footer{background:#000;border-top:2px solid var(--verm);color:#a9a296;padding:80
     </div>
     <div class="arco-box rv">
       <div class="arco">
-        <svg class="balanca" viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M100 28v140M70 168h60M82 176h36"/>
-          <circle cx="100" cy="24" r="4"/>
-          <path d="M34 52h132"/>
-          <path d="M34 52 16 104M34 52l18 52M166 52l-18 52M166 52l18 52"/>
-          <path d="M12 104c0 12 10 20 22 20s22-8 22-20Z" fill="#fff"/>
-          <path d="M144 104c0 12 10 20 22 20s22-8 22-20Z" fill="#fff"/>
-        </svg>
-        <div class="nome-arco">Dr. Frederico Lanna Magalhães</div>
+        <img src="img/frederico-escritorio.webp" alt="Dr. Frederico Lanna Magalhães em seu escritório" width="864" height="1152" fetchpriority="high">
+        <span class="fio" aria-hidden="true"></span>
+        <div class="nome-arco">Dr. Frederico Lanna Magalhães<small>ADVOCACIA TRABALHISTA</small></div>
       </div>
       <div class="selo s1"><b>OAB/MG 172.364</b>Advogado inscrito</div>
       <div class="selo s2"><b>Defesa do trabalhador</b>Foco em quem é empregado</div>
@@ -285,6 +298,20 @@ footer{background:#000;border-top:2px solid var(--verm);color:#a9a296;padding:80
 <div class="ticker" aria-hidden="true">
   <div class="trilho" id="trilho"></div>
 </div>
+
+<section class="sobre" id="sobre">
+  <div class="wrap">
+    <div class="foto-sobre rv"><img src="img/frederico-mesa.webp" alt="Dr. Frederico Lanna Magalhães analisando documentos em sua mesa" width="864" height="1152" loading="lazy"></div>
+    <div class="rv">
+      <span class="eyebrow">Sobre o advogado</span>
+      <h2>Dedicação integral <em>a quem trabalha.</em></h2>
+      <p>O Dr. Frederico Lanna Magalhães é advogado inscrito na OAB de Minas Gerais e dedica sua atuação à defesa do trabalhador na Justiça do Trabalho.</p>
+      <p>Acompanha cada caso de perto, da primeira conversa às audiências e recursos no TRT da 3ª Região e, quando necessário, no Tribunal Superior do Trabalho, em Brasília.</p>
+      <p>O atendimento é direto com o advogado, com linguagem clara e total sigilo sobre o que você contar.</p>
+      <div class="assin"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M100 28v140M70 168h60M34 52h132M34 52 16 104M34 52l18 52M166 52l-18 52M166 52l18 52"/><path d="M12 104c0 12 10 20 22 20s22-8 22-20Z" fill="currentColor"/><path d="M144 104c0 12 10 20 22 20s22-8 22-20Z" fill="currentColor"/></svg><span><b>Frederico Lanna Magalhães</b><small>OAB/MG 172.364</small></span></div>
+    </div>
+  </div>
+</section>
 
 <section id="atuacao">
   <div class="wrap">
@@ -498,7 +525,7 @@ footer{background:#000;border-top:2px solid var(--verm);color:#a9a296;padding:80
 
 <footer>
   <div class="wrap">
-    <div class="gigante" id="gigante">Frederico Lanna Magalhães</div>
+    <div class="gigante" id="gigante">FREDERICO LANNA</div>
     <div class="cols">
       <div><h4>Escritório</h4><p>Dr. Frederico Lanna Magalhães<br>Advogado · OAB/MG 172.364<br>Advocacia trabalhista em defesa do trabalhador</p></div>
       <div><h4>Contato</h4><a class="js-wa" data-msg="Olá, Dr. Frederico! Vim pelo site." href="#">(31) 99350-0500</a><a href="mailto:fredlanna@yahoo.com.br">fredlanna@yahoo.com.br</a><a href="https://www.instagram.com/fredericolanna.lanna/" target="_blank" rel="noopener">Instagram</a></div>
@@ -575,7 +602,7 @@ footer{background:#000;border-top:2px solid var(--verm);color:#a9a296;padding:80
   var chat=document.getElementById('chat'),html='';
   faq.forEach(function(f,i){
     html+='<button class="pergunta rv" type="button" aria-expanded="false" aria-controls="r'+i+'">'+esc(f[0])+'</button>'+
-      '<div class="resposta" id="r'+i+'"><span class="av" aria-hidden="true">FL</span><div class="txt" data-t="'+esc(f[1])+'"></div></div>';
+      '<div class="resposta" id="r'+i+'"><span class="av" aria-hidden="true" style="font-family:var(--marca)">FL</span><div class="txt" data-t="'+esc(f[1])+'"></div></div>';
   });
   chat.innerHTML=html;
   var reduz=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
