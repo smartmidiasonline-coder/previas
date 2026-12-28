@@ -60,6 +60,7 @@ h2{font-size:clamp(34px,4.9vw,72px);line-height:1.06;letter-spacing:-.02em;max-w
 .vel{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(14,26,36,.93) 0,rgba(14,34,49,.72) 34%,transparent 60%),linear-gradient(0deg,rgba(14,26,36,.72),transparent 32%),linear-gradient(180deg,rgba(14,26,36,.62),transparent 22%)}
 .alc{position:absolute;top:0;bottom:0;left:var(--x);width:56px;margin-left:-28px;z-index:4;cursor:ew-resize;touch-action:none;background:linear-gradient(var(--cobrec),var(--cobrec)) 50%/1.5px 100% no-repeat}
 .alc i{position:absolute;left:50%;top:66%;width:54px;height:54px;margin:-27px;border-radius:50%;background:var(--cobrec);display:grid;place-items:center}
+.alc:focus-visible{outline:0}.alc:focus-visible i{outline:2px solid #fff;outline-offset:4px}
 .alc svg{width:24px;height:24px;fill:none;stroke:#1c130c;stroke-width:1.8}
 .hero .w{position:relative;z-index:3;height:100%;display:flex;flex-direction:column;justify-content:center;padding-top:76px;pointer-events:none}
 .hero .w>*{pointer-events:auto}
@@ -242,7 +243,7 @@ document.documentElement.classList.add('js');
 /* do projeto à obra */
 var H=$('hero'),A=$('alc'),x=50,mex=false;
 function set(v){x=Math.max(8,Math.min(94,v));H.style.setProperty('--x',x+'%');A.setAttribute('aria-valuenow',Math.round(x))}
-A.addEventListener('pointerdown',function(e){mex=true;A.setPointerCapture(e.pointerId);e.preventDefault();A.focus({preventScroll:true})});
+A.addEventListener('pointerdown',function(e){mex=true;A.setPointerCapture(e.pointerId);e.preventDefault()});
 A.addEventListener('pointermove',function(e){if(!A.hasPointerCapture(e.pointerId))return;var r=A.parentNode.getBoundingClientRect();set((e.clientX-r.left)/r.width*100)});
 A.addEventListener('keydown',function(e){var d={ArrowLeft:-4,ArrowRight:4}[e.key];if(d){mex=true;e.preventDefault();set(x+d)}});
 var fim=innerWidth>820?46:42;
