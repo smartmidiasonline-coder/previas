@@ -27,7 +27,7 @@ h1{font-size:clamp(22px,5.4vw,30px);max-width:12em}
 .lab{margin-top:44px;font-weight:700;color:#cfe2ef}
 #saldo{font-weight:800;font-size:clamp(46px,14vw,92px);line-height:1.05;letter-spacing:-.03em}
 .bar{display:flex;gap:3px;height:22px;margin-top:22px;border-radius:6px;overflow:hidden}
-.bar i{display:block;background:var(--gold)}.bar i.s{background:#8dc4e6}
+.bar i{display:block;background:var(--gold)}.bar i.s{background:#8dc4e6}.bar i.r{background:repeating-linear-gradient(135deg,#8dc4e6 0 5px,#35719a 5px 10px)}
 .io{display:flex;flex-wrap:wrap;gap:10px 36px;margin-top:16px}
 .io div{color:#cfe2ef;font-size:15px}.io b{display:block;color:#fff;font-size:23px;font-weight:800;line-height:1.2}
 .io .out b{color:var(--gold)}
@@ -38,6 +38,7 @@ h2{font-size:26px;color:var(--blue)}
 article{border-top:2px solid var(--line);padding:22px 0;display:grid;grid-template-columns:minmax(0,1fr) 104px;gap:6px 20px}
 article:first-child{border:0}
 #list{margin-top:8px}
+#pg{background:var(--tint);border-radius:12px;padding:20px;margin-bottom:34px}#pg li{font-size:17px;font-weight:700}#pg li small{display:block;font-size:15px;font-weight:500;color:var(--soft)}#pg .up{color:var(--ink)}
 .hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;align-items:baseline}
 h3{font-size:21px}.hd .v{font-size:23px;font-weight:800;color:var(--blue)}
 .meta{color:var(--soft);font-size:15px;margin:2px 0 8px}
@@ -60,9 +61,10 @@ dialog img{display:block;width:100%;height:auto}
 <h1>Gastos do Réveillon Remar 2027</h1>
 <p class="lab">Dinheiro em caixa</p><p id="saldo" class="v">&nbsp;</p>
 <div class="bar" id="bar" aria-hidden="true"></div>
-<div class="io"><div>Entrou<b id="in" class="v"></b></div><div class="out">Já gastamos<b id="out" class="v"></b></div></div>
+<div class="io"><div>Entrou<b id="in" class="v"></b></div><div class="out">Já gastamos<b id="out" class="v"></b></div><div id="fw" hidden>Falta pagar<b id="falta" class="v"></b></div></div>
 </div></header>
 <main class="w">
+<section id="pg" hidden><h2>Falta pagar</h2><ul id="pl"></ul><p class="up" id="livre"></p></section>
 <h2>Prestação de contas</h2><p class="up" id="up">Carregando os gastos…</p>
 <div id="list"></div>
 <button id="copy" hidden>Copiar resumo pro WhatsApp</button><div id="txt" hidden></div>
@@ -83,7 +85,11 @@ const render=d=>{
  const g=[...d.gastos].sort((a,b)=>(b.data+b.hora).localeCompare(a.data+a.hora));
  const out=g.reduce((s,x)=>s+Math.round(x.valor*100),0)/100,saldo=(Math.round(d.arrecadado*100)-Math.round(out*100))/100;
  $('saldo').textContent=brl(saldo);$('in').textContent=brl(d.arrecadado);$('out').textContent=brl(out);
- const s=el('i','s');s.style.flex=Math.max(saldo,0);$('bar').replaceChildren(s,...g.map(x=>{const i=el('i');i.style.flex=x.valor;return i}));
+ const ap=d.aPagar||[],falta=ap.reduce((s,x)=>s+Math.round(x.valor*100),0)/100,livre=(Math.round(saldo*100)-Math.round(falta*100))/100;
+ $('fw').hidden=$('pg').hidden=!ap.length;$('falta').textContent=brl(falta);
+ $('pl').replaceChildren(...ap.map(x=>{const l=el('li'),n=el('span','',x.titulo);n.append(el('small','',x.quando));l.append(n,el('span','v',brl(x.valor)));return l}));
+ $('livre').textContent=`Pagando isso, sobram ${brl(livre)} em caixa.`;
+ const s=el('i','s'),q=el('i','r');s.style.flex=Math.max(livre,0);q.style.flex=Math.max(Math.min(falta,saldo),0);q.hidden=!falta;$('bar').replaceChildren(s,q,...g.map(x=>{const i=el('i');i.style.flex=x.valor;return i}));
  $('up').textContent=`${g.length} ${g.length===1?'gasto':'gastos'} até agora. Atualizado em ${dia(d.atualizado)}.`;
  $('list').replaceChildren(...g.map(x=>{
   const a=el('article'),b=el('div'),h=el('div','hd');h.append(el('h3','',x.titulo),el('span','v',brl(x.valor)));
@@ -93,7 +99,7 @@ const render=d=>{
   if(x.comprovante){const t=el('button','th'),m=el('img');m.src=x.comprovante;m.alt='';t.append(m,el('span','','Ver recibo'));t.setAttribute('aria-label','Ver comprovante: '+x.titulo);t.onclick=()=>open(x);a.append(t)}
   if(a.lista)a.append(a.lista);
   return a}));
- const text=`*GASTOS DO RÉVEILLON REMAR 2027*\nAtualizado em ${dia(d.atualizado)}\n\n${g.map(x=>`• ${dia(x.data)} ${x.titulo}: ${brl(x.valor)}`).join('\n')}\n\nEntrou: ${brl(d.arrecadado)}\nJá gastamos: ${brl(out)}\n*Em caixa: ${brl(saldo)}*\n\nComprovantes: ${location.href.split('#')[0]}`;
+ const text=`*GASTOS DO RÉVEILLON REMAR 2027*\nAtualizado em ${dia(d.atualizado)}\n\n${g.map(x=>`• ${dia(x.data)} ${x.titulo}: ${brl(x.valor)}`).join('\n')}\n\nEntrou: ${brl(d.arrecadado)}\nJá gastamos: ${brl(out)}\n*Em caixa: ${brl(saldo)}*\n${ap.length?`\nFalta pagar:\n${ap.map(x=>`• ${x.titulo} (${x.quando.toLowerCase()}): ${brl(x.valor)}`).join('\n')}\n`:''}\nComprovantes: ${location.href.split('#')[0]}`;
  $('copy').hidden=false;$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text);$('copy').textContent='Copiado! Agora é só colar no grupo'}catch{$('txt').textContent=text;$('txt').hidden=false}};
 };
 fetch('gastos.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(render).catch(()=>{$('up').textContent='Não deu pra carregar os gastos. Atualize a página pra tentar de novo.'});

@@ -1,13 +1,13 @@
 {
   "atualizado": "2026-12-28",
-  "arrecadado": 5300.00,
+  "arrecadado": 5400.0,
   "gastos": [
     {
       "data": "2026-12-26",
       "hora": "18:49",
       "titulo": "Busca das carnes",
       "categoria": "Transporte",
-      "valor": 200.00,
+      "valor": 200.0,
       "pagamento": "Pix",
       "descricao": "Pix pro Tio Wander ir buscar as carnes na Maravilhas.",
       "itens": [],
@@ -22,11 +22,38 @@
       "pagamento": "Débito",
       "descricao": "Compradas na Casa de Frios e Massas Ao Gosto, na Av. Silva Lobo. Eram 5 na lista: 2 vieram da Maravilhas e essas 3 completaram.",
       "itens": [
-        ["Picanha BBQ Grass Fed, 1,35 kg", 229.36],
-        ["Picanha Bassi, 0,93 kg", 157.15],
-        ["Picanha Ao Gosto, 0,86 kg", 94.51]
+        [
+          "Picanha BBQ Grass Fed, 1,35 kg",
+          229.36
+        ],
+        [
+          "Picanha Bassi, 0,93 kg",
+          157.15
+        ],
+        [
+          "Picanha Ao Gosto, 0,86 kg",
+          94.51
+        ]
       ],
       "comprovante": "comprovantes/2026-12-26-picanhas.jpg"
+    },
+    {
+      "data": "2026-12-07",
+      "hora": "16:47",
+      "titulo": "Sinal do cantor",
+      "categoria": "Show",
+      "valor": 100.0,
+      "pagamento": "Pix",
+      "descricao": "Sinal pra garantir o show. Os R$ 900,00 restantes serão pagos no dia do show.",
+      "itens": [],
+      "comprovante": "comprovantes/2026-12-07-sinal-cantor.jpg"
+    }
+  ],
+  "aPagar": [
+    {
+      "titulo": "Restante do cantor",
+      "quando": "No dia do show",
+      "valor": 900.0
     }
   ]
 }
