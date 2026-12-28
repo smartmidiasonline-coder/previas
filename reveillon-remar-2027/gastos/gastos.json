@@ -1,0 +1,32 @@
+{
+  "atualizado": "2026-12-28",
+  "arrecadado": 5300.00,
+  "gastos": [
+    {
+      "data": "2026-12-26",
+      "hora": "18:49",
+      "titulo": "Busca das carnes",
+      "categoria": "Transporte",
+      "valor": 200.00,
+      "pagamento": "Pix",
+      "descricao": "Pix pro Tio Wander ir buscar as carnes na Maravilhas.",
+      "itens": [],
+      "comprovante": "comprovantes/2026-12-26-pix-tio-wander.jpg"
+    },
+    {
+      "data": "2026-12-26",
+      "hora": "11:36",
+      "titulo": "3 picanhas",
+      "categoria": "Carnes",
+      "valor": 481.02,
+      "pagamento": "Débito",
+      "descricao": "Compradas na Casa de Frios e Massas Ao Gosto, na Av. Silva Lobo. Eram 5 na lista: 2 vieram da Maravilhas e essas 3 completaram.",
+      "itens": [
+        ["Picanha BBQ Grass Fed, 1,35 kg", 229.36],
+        ["Picanha Bassi, 0,93 kg", 157.15],
+        ["Picanha Ao Gosto, 0,86 kg", 94.51]
+      ],
+      "comprovante": "comprovantes/2026-12-26-picanhas.jpg"
+    }
+  ]
+}

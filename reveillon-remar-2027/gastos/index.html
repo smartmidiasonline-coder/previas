@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gastos do Réveillon Remar 2027</title>
+<meta name="description" content="Prestação de contas: quanto entrou, quanto saiu e o comprovante de cada gasto.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta property="og:title" content="Gastos do Réveillon Remar 2027">
+<meta property="og:description" content="Prestação de contas: quanto entrou, quanto saiu e o comprovante de cada gasto.">
+<meta property="og:image" content="https://smartmidiasonline-coder.github.io/previas/reveillon-remar-2027/gastos/og.png">
+<meta name="theme-color" content="#003a63">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:light;--blue:#005288;--deep:#003a63;--tint:#e3eef6;--line:#b9d3e5;--ink:#0b2a40;--soft:#44627a;--gold:#ffc94d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:500 17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.15;letter-spacing:-.01em;font-weight:800}
+.w{max-width:860px;margin:auto;padding-inline:max(5vw,16px)}
+button{font:inherit;font-weight:800;border:0;border-radius:8px;min-height:48px;padding:10px 20px;cursor:pointer}
+:focus-visible{outline:3px solid #4c9bd0;outline-offset:3px}[hidden]{display:none!important}
+.v{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.top{background:var(--deep);color:#fff;position:relative;overflow:hidden;padding:30px 0 34px}
+.top .w{position:relative}
+.top svg{position:absolute;right:-60px;top:-75px;width:min(62vw,400px);opacity:.85}
+h1{font-size:clamp(22px,5.4vw,30px);max-width:12em}
+.lab{margin-top:44px;font-weight:700;color:#cfe2ef}
+#saldo{font-weight:800;font-size:clamp(46px,14vw,92px);line-height:1.05;letter-spacing:-.03em}
+.bar{display:flex;gap:3px;height:22px;margin-top:22px;border-radius:6px;overflow:hidden}
+.bar i{display:block;background:var(--gold)}.bar i.s{background:#8dc4e6}
+.io{display:flex;flex-wrap:wrap;gap:10px 36px;margin-top:16px}
+.io div{color:#cfe2ef;font-size:15px}.io b{display:block;color:#fff;font-size:23px;font-weight:800;line-height:1.2}
+.io .out b{color:var(--gold)}
+
+main{padding-block:34px 48px}
+h2{font-size:26px;color:var(--blue)}
+.up{color:var(--soft);font-size:15px;margin-top:4px}
+article{border-top:2px solid var(--line);padding:22px 0;display:grid;grid-template-columns:minmax(0,1fr) 104px;gap:6px 20px}
+article:first-child{border:0}
+#list{margin-top:8px}
+.hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;align-items:baseline}
+h3{font-size:21px}.hd .v{font-size:23px;font-weight:800;color:var(--blue)}
+.meta{color:var(--soft);font-size:15px;margin:2px 0 8px}
+ul{grid-column:1/-1;list-style:none;margin:8px 0 0;padding:0;font-size:15px}
+li span:last-child{flex:none}li{display:flex;justify-content:space-between;gap:14px;padding:6px 0;border-top:1px solid var(--line)}
+.th{padding:0;background:var(--tint);color:var(--blue);font-size:13px;overflow:hidden;align-self:start;width:104px;border:1.5px solid var(--line)}
+.th img{display:block;width:100%;height:118px;object-fit:cover;object-position:top}.th span{display:block;padding:8px 2px}
+#copy{width:100%;background:var(--blue);color:#fff;font-size:18px;min-height:58px;margin-top:12px}#copy:hover{background:var(--deep)}
+#txt{white-space:pre-wrap;background:var(--tint);border-radius:10px;padding:16px;margin-top:14px;user-select:all}
+.foot{color:var(--soft);font-size:15px;margin-top:18px;text-align:center}
+@media(max-width:480px){article{grid-template-columns:minmax(0,1fr) 84px;column-gap:14px}.th{width:84px}.th img{height:96px}}
+dialog{border:0;border-radius:12px;padding:0;width:min(94vw,560px);max-height:92dvh;background:#fff;color:var(--ink);overflow:auto}
+dialog::backdrop{background:#001f36d9}
+dialog img{display:block;width:100%;height:auto}
+.dh{position:sticky;top:0;background:#fff;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 8px 8px 16px;font-weight:800}
+.dh button{background:var(--tint);color:var(--deep)}
+</style></head><body>
+<header class="top"><div class="w">
+<svg viewBox="0 0 400 400" fill="none" stroke-linecap="round" aria-hidden="true" id="fogos"></svg>
+<h1>Gastos do Réveillon Remar 2027</h1>
+<p class="lab">Dinheiro em caixa</p><p id="saldo" class="v">&nbsp;</p>
+<div class="bar" id="bar" aria-hidden="true"></div>
+<div class="io"><div>Entrou<b id="in" class="v"></b></div><div class="out">Já gastamos<b id="out" class="v"></b></div></div>
+</div></header>
+<main class="w">
+<h2>Prestação de contas</h2><p class="up" id="up">Carregando os gastos…</p>
+<div id="list"></div>
+<button id="copy" hidden>Copiar resumo pro WhatsApp</button><div id="txt" hidden></div>
+<p class="foot">Toque em "Ver recibo" pra abrir o comprovante em tamanho grande. Dúvidas, fale com o Matheus.</p>
+</main>
+<dialog id="dlg" aria-labelledby="dt"><div class="dh"><span id="dt"></span><button id="x">Fechar</button></div><img id="di" alt=""></dialog>
+<script>
+{
+const $=i=>document.getElementById(i),brl=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
+const dia=(d,o={day:'2-digit',month:'2-digit'})=>new Date(d+'T12:00').toLocaleDateString('pt-BR',o);
+// fogos do topo
+let f='';for(const [x,y,r,n,c] of[[245,190,125,20,'#ffc94d'],[245,190,70,12,'#fff']])for(let i=0;i<n;i++){const a=i/n*6.283,k=i%2?1:.78,p=q=>`${(x+Math.cos(a)*r*q*k).toFixed(1)} ${(y+Math.sin(a)*r*q*k).toFixed(1)}`;f+=`<path d="M${p(.42)}L${p(.88)}" stroke="${c}" stroke-width="4"/><path d="M${p(1)}h.1" stroke="${c}" stroke-width="8"/>`}
+$('fogos').innerHTML=f;
+const open=g=>{$('dt').textContent=g.titulo+' · '+brl(g.valor);$('di').src=g.comprovante;$('di').alt='Comprovante: '+g.titulo;$('dlg').showModal()};
+$('x').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+const render=d=>{
+ const g=[...d.gastos].sort((a,b)=>(b.data+b.hora).localeCompare(a.data+a.hora));
+ const out=g.reduce((s,x)=>s+Math.round(x.valor*100),0)/100,saldo=(Math.round(d.arrecadado*100)-Math.round(out*100))/100;
+ $('saldo').textContent=brl(saldo);$('in').textContent=brl(d.arrecadado);$('out').textContent=brl(out);
+ const s=el('i','s');s.style.flex=Math.max(saldo,0);$('bar').replaceChildren(s,...g.map(x=>{const i=el('i');i.style.flex=x.valor;return i}));
+ $('up').textContent=`${g.length} ${g.length===1?'gasto':'gastos'} até agora. Atualizado em ${dia(d.atualizado)}.`;
+ $('list').replaceChildren(...g.map(x=>{
+  const a=el('article'),b=el('div'),h=el('div','hd');h.append(el('h3','',x.titulo),el('span','v',brl(x.valor)));
+  b.append(h,el('p','meta',`${dia(x.data,{weekday:'long',day:'2-digit',month:'2-digit'})}, ${x.hora.replace(':','h')} · ${x.categoria} · ${x.pagamento}`),el('p','',x.descricao));
+  if(x.itens?.length){const u=el('ul');u.append(...x.itens.map(([n,v])=>{const l=el('li');l.append(el('span','',n),el('span','v',brl(v)));return l}));a.lista=u}
+  a.append(b);
+  if(x.comprovante){const t=el('button','th'),m=el('img');m.src=x.comprovante;m.alt='';t.append(m,el('span','','Ver recibo'));t.setAttribute('aria-label','Ver comprovante: '+x.titulo);t.onclick=()=>open(x);a.append(t)}
+  if(a.lista)a.append(a.lista);
+  return a}));
+ const text=`*GASTOS DO RÉVEILLON REMAR 2027*\nAtualizado em ${dia(d.atualizado)}\n\n${g.map(x=>`• ${dia(x.data)} ${x.titulo}: ${brl(x.valor)}`).join('\n')}\n\nEntrou: ${brl(d.arrecadado)}\nJá gastamos: ${brl(out)}\n*Em caixa: ${brl(saldo)}*\n\nComprovantes: ${location.href.split('#')[0]}`;
+ $('copy').hidden=false;$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text);$('copy').textContent='Copiado! Agora é só colar no grupo'}catch{$('txt').textContent=text;$('txt').hidden=false}};
+};
+fetch('gastos.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(render).catch(()=>{$('up').textContent='Não deu pra carregar os gastos. Atualize a página pra tentar de novo.'});
+}
+</script></body></html>
