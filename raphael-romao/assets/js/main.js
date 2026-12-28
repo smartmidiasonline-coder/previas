@@ -181,8 +181,10 @@
 
       registrarConversao('formulario', { tipo_caso: tipo.value });
 
-      var janela = window.open(url, '_blank', 'noopener');
+      // sem 'noopener' aqui: com ele o navegador devolve null mesmo quando a aba abre
+      var janela = window.open(url, '_blank');
       if (!janela) { location.href = url; return; }        // pop-up bloqueado: abre na mesma aba
+      try { janela.opener = null; } catch (err) {}
       if (C.redirecionarParaObrigado) setTimeout(function () { location.href = 'obrigado.html'; }, 400);
     });
   }
