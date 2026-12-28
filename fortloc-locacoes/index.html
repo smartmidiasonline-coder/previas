@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FortLoc: locação de máquinas e ferramentas em Maravilhas/MG</title>
+<meta name="description" content="Betoneira, andaime, martelete, escora, gerador e mais. Monte sua lista de locação e envie pronta no WhatsApp da FortLoc.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FortLoc Locações · prévia do novo site">
+<meta property="og:description" content="Escolha as máquinas, monte a lista e peça o orçamento no WhatsApp.">
+<meta property="og:image" content="https://smartmidiasonline-coder.github.io/previas/fortloc-locacoes/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0c0c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='330 230 250 250'%3E%3Crect x='330' y='230' width='250' height='250' rx='40' fill='%230b0c0c'/%3E%3Cpath fill='%23ff8f4a' d='M390 245H556L522 299H406L355 353ZM421 343H545L510 398H421V469L366 398Z'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" href="fontes/saira.woff2" crossorigin>
+<style>
+@font-face{font-family:Saira;src:url(fontes/saira.woff2) format("woff2");font-weight:100 900;font-stretch:50% 125%;font-display:swap}
+:root{color-scheme:light;--pt:#0b0c0c;--pt2:#191b1b;--lj:#ff8a3d;--co:#ef5f5c;--am:#ffc857;--tx:#17191a;--mu:#565c5e;--ch:#eceeee;--li:#d3d8d8;--wa:#117a40;--gr:linear-gradient(100deg,var(--co),var(--lj) 45%,var(--am))}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:140px}
+body{margin:0;background:#fff;color:var(--tx);font:400 17px/1.55 Saira,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure,fieldset{margin:0;padding:0;border:0}ul{list-style:none}
+h1,h2{font-weight:700;font-stretch:118%;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(28px,3.7vw,44px)}
+a{color:inherit}img{display:block;max-width:100%}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--lj);outline-offset:3px}
+[hidden]{display:none!important}
+.w{max-width:1320px;margin:0 auto;padding:0 max(3vw,18px)}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:0;border-radius:6px;background:var(--lj);color:#17100a;font-weight:700;font-size:17px;text-decoration:none;text-align:center;line-height:1.2;transition:background .2s}
+.bt:hover{background:var(--am)}
+.bt.wa{background:var(--wa);color:#fff}.bt.wa:hover{background:#0c6233}
+.bt.ln{background:none;color:#fff;box-shadow:inset 0 0 0 2px #6b7070}.bt.ln:hover{box-shadow:inset 0 0 0 2px #fff}
+.bt svg{width:22px;height:22px;flex:none}
+
+/* faixa da prévia */
+.pv{background:#2a2d2e;color:#f0f2f2;font-size:15px;line-height:1.4;text-align:center;padding:9px 50px 9px 14px;position:relative}.pv a{color:var(--am);font-weight:700;white-space:nowrap}.pv button{position:absolute;right:4px;top:50%;transform:translateY(-50%);background:none;border:0;color:#fff;font-size:24px;width:44px;height:44px}
+
+/* topo de loja */
+.tp{position:sticky;top:0;z-index:20;background:var(--pt);color:#fff}
+.tp .w{display:grid;grid-template-columns:auto minmax(200px,560px) auto;justify-content:space-between;align-items:center;gap:30px;height:80px}
+.lg{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:48px}.lg svg{width:38px;height:42px}.lg img{width:158px;height:auto}
+.bs{position:relative}.bs input{width:100%;height:50px;border:0;border-radius:6px;background:#fff;color:var(--tx);padding:0 16px 0 50px;font-size:17px}.bs input::placeholder{color:#5f6567;opacity:1}
+.bs svg{position:absolute;left:15px;top:13px;width:24px;height:24px;color:#4a5052;pointer-events:none}
+.cr{display:flex;align-items:center;gap:10px;min-height:50px;padding:0 8px;font-weight:650;text-decoration:none;white-space:nowrap}.cr svg{width:26px;height:26px}
+.cr b,.bf b{min-width:28px;height:28px;padding:0 7px;border-radius:14px;background:var(--lj);color:#17100a;display:inline-grid;place-items:center;font-size:16px;font-variant-numeric:tabular-nums}
+
+/* abertura */
+.he{background:var(--pt);color:#fff;position:relative;overflow:hidden}
+.he .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:center;min-height:min(600px,calc(100vh - 190px))}
+.he .t{padding:56px 30px 64px 0;position:relative;z-index:1}
+.he h1{font-size:clamp(36px,4.7vw,66px);line-height:1.02}
+.he h1 em{font-style:normal;background:var(--gr);-webkit-background-clip:text;background-clip:text;color:transparent}
+.he p{font-size:20px;line-height:1.5;color:#d6dada;margin:22px 0 30px;max-width:44ch}
+.ac{display:flex;flex-wrap:wrap;gap:12px}
+.he figure{position:absolute;right:0;top:0;bottom:0;width:53%;clip-path:polygon(24% 0,100% 0,100% 100%,0 100%)}
+.he figure img{width:100%;height:100%;object-fit:cover;object-position:28% 60%}
+.he .fx{position:absolute;left:47%;top:0;bottom:0;width:53%;background:var(--gr);clip-path:polygon(24% 0,25.6% 0,1.6% 100%,0 100%);z-index:1}
+
+/* categorias em bloquete sextavado, igual ao pátio */
+.ct{background:var(--ch);padding:30px 0 26px}
+.ct h2{font-size:22px;font-stretch:110%;margin-bottom:20px}
+.cs{display:grid;grid-template-columns:repeat(9,1fr);gap:10px}
+.cs button{background:none;border:0;padding:6px 2px;display:flex;flex-direction:column;align-items:center;gap:10px;font-weight:600;font-size:16px;line-height:1.2;border-radius:6px}
+.cs i{font-style:normal}.hx{width:100%;max-width:104px;aspect-ratio:1/.92;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);background:var(--li);display:grid;place-items:center;transition:background .2s}
+.hx img,.hx span{width:calc(100% - 8px);height:calc(100% - 8px);object-fit:cover;clip-path:inherit;display:grid;place-items:center;background:var(--pt);color:#fff;font-weight:750;font-size:24px;font-stretch:115%}
+.cs button:hover .hx{background:#98a0a0}
+.cs [aria-pressed=true] .hx{background:var(--lj)}.cs [aria-pressed=true] i{text-decoration:underline;text-decoration-color:var(--lj);text-decoration-thickness:3px;text-underline-offset:6px}
+
+/* catálogo + ficha */
+.lo{padding:54px 0 90px}
+.lo .w{display:grid;grid-template-columns:minmax(0,1fr) 372px;gap:36px;align-items:start}
+.lh{display:flex;justify-content:space-between;align-items:baseline;gap:8px 20px;flex-wrap:wrap;margin-bottom:22px}.lh p{color:var(--mu)}
+.gd{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cd{border:1px solid var(--li);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;background:#fff;transition:border-color .2s}
+.cd:hover{border-color:#8d9595}
+.cd figure{aspect-ratio:4/3;overflow:hidden;background:var(--ch)}.cd figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.cd:hover figure img{transform:scale(1.04)}
+.cd .c{padding:16px 16px 18px;display:flex;flex-direction:column;flex:1;gap:7px}
+.cd h3{font-size:19px;font-weight:700;line-height:1.22}
+.cd p{font-size:16px;line-height:1.42;color:var(--mu);flex:1}
+.cd select{height:46px;width:100%;border:1px solid #aab1b1;border-radius:6px;background:#fff;padding:0 10px;font-size:16px;font-weight:600}
+.cd .bt{width:100%;min-height:48px;font-size:16.5px;margin-top:5px}
+.cd .bt.in{background:var(--pt);color:#fff}
+.pq{background:var(--pt);color:#fff;border-radius:8px;padding:24px 22px;grid-column:span 2;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px}.pq h3{font-size:26px;font-stretch:112%;line-height:1.12}.pq p{color:#d6dada;max-width:38ch}
+.nr{border:2px dashed #98a0a0;border-radius:8px;padding:30px;font-size:18px}.nr .bt{margin-top:16px}
+
+.fi{position:sticky;top:92px;background:var(--pt);color:#fff;border-radius:8px;padding:24px 22px;max-height:calc(100vh - 100px);overflow:auto;scrollbar-width:thin;scrollbar-color:#555 transparent}
+.fi::before{content:"";display:block;height:5px;background:var(--gr);margin:-24px -22px 20px}
+.fi h2{font-size:23px;margin-bottom:8px}
+.fi .vz{color:#c5caca;font-size:16.5px}
+.fi li{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;border-bottom:1px solid #3a3e3e;padding:8px 0;font-weight:600;font-size:16.5px;line-height:1.25}
+.qt{display:flex;align-items:center}.qt button{width:44px;height:44px;border:0;border-radius:6px;background:#2a2d2e;color:#fff;font-size:22px;line-height:1}.qt button:hover{background:#44494a}.qt b{min-width:34px;text-align:center;font-variant-numeric:tabular-nums}
+.fi form{margin-top:18px;display:grid;gap:15px}
+.fi legend,.fi .lb{font-weight:600;font-size:16px;margin-bottom:7px;display:block;padding:0}
+.sg{display:flex;background:#2a2d2e;border-radius:6px;padding:4px}.sg label{flex:1;position:relative;cursor:pointer}.sg input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.sg span{display:grid;place-items:center;min-height:44px;border-radius:4px;font-weight:600;font-size:16px;text-align:center;line-height:1.1}.sg :checked+span{background:var(--lj);color:#17100a}.sg :focus-visible+span{outline:3px solid #fff;outline-offset:1px}
+.fi .tx{width:100%;height:48px;border:0;border-radius:6px;background:#fff;color:var(--tx);padding:0 13px;font-size:16.5px}
+.fi .bt{width:100%}.fi small{font-size:15px;color:#c5caca;line-height:1.4}
+.er{color:var(--am);font-weight:600;font-size:16px}
+
+/* martelete */
+.mt{background:var(--pt2);color:#fff;overflow:hidden}
+.mt .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center;padding-top:84px;padding-bottom:84px}
+.mt img{width:100%;height:540px;object-fit:cover;object-position:50% 45%;clip-path:polygon(14% 0,100% 0,86% 100%,0 100%)}
+.mt .in{color:#c9cece;font-size:18px;margin:14px 0 28px;max-width:46ch}
+.kg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.kg button{min-height:84px;border:0;border-radius:6px;background:#2e3233;color:#fff;font-size:clamp(24px,2.7vw,36px);font-weight:750;font-stretch:112%;line-height:1}.kg small{font-size:.55em;margin-left:3px}
+.kg button:hover{background:#43494a}.kg [aria-pressed=true]{background:var(--lj);color:#17100a}
+.kr{margin:26px 0 24px;min-height:92px}.kr h3{font-size:24px;line-height:1.2}.kr p{color:#d6dada;margin-top:6px;font-size:18px}
+
+/* altura */
+.al{padding:96px 0}
+.al .w{display:grid;grid-template-columns:.85fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.al figure img{width:100%;height:640px;object-fit:cover;object-position:50% 40%;border-radius:8px}
+.al h2+p{font-size:19px;margin:18px 0 30px;color:var(--mu);max-width:50ch}
+.al dl{border-top:1px solid var(--li);margin-bottom:30px}.al dl div{border-bottom:1px solid var(--li);padding:17px 0;display:grid;grid-template-columns:200px 1fr;gap:4px 20px}.al dt{font-weight:700;font-size:19px}.al dd{color:var(--mu)}
+
+/* pátio */
+.pt{background:var(--ch);padding:88px 0}
+.pt h2{max-width:20ch}.pt .ld{font-size:19px;color:var(--mu);margin:14px 0 32px;max-width:56ch}
+.ga{display:grid;grid-template-columns:1.5fr 1fr 1fr;grid-template-rows:270px 270px;gap:12px}
+.ga figure{position:relative;overflow:hidden;border-radius:8px}.ga img{width:100%;height:100%;object-fit:cover}
+.ga figure:first-child{grid-row:span 2}.ga figure:nth-child(4){grid-column:span 2}
+.ga figcaption{position:absolute;left:0;bottom:0;background:var(--pt);color:#fff;font-size:16px;font-weight:600;padding:8px 26px 8px 14px;clip-path:polygon(0 0,100% 0,calc(100% - 16px) 100%,0 100%)}
+
+/* dúvidas */
+.du{padding:88px 0}.du .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,6vw,90px);align-items:start}
+.du .z{display:grid;gap:12px}
+.du .z button{justify-self:end;max-width:88%;min-height:50px;border:0;border-radius:16px 16px 4px 16px;background:var(--pt);color:#fff;padding:12px 18px;font-weight:600;font-size:17px;line-height:1.35;text-align:left}.du .z button:hover{background:#34393a}
+.rs{justify-self:start;max-width:88%;background:var(--ch);border-radius:16px 16px 16px 4px;padding:13px 18px}
+.dg{display:inline-flex;gap:5px;padding:8px 0}.dg i{width:8px;height:8px;border-radius:50%;background:#7a8183;animation:dg 1s infinite}.dg i:nth-child(2){animation-delay:.15s}.dg i:nth-child(3){animation-delay:.3s}@keyframes dg{50%{transform:translateY(-5px)}}
+
+/* onde fica */
+.on{background:var(--pt);color:#fff}
+.on .w{display:grid;grid-template-columns:1fr 1.15fr;padding-right:0;max-width:none;padding-left:max(18px,3vw,calc((100vw - 1320px)/2 + 3vw))}
+.on .i{padding:84px 50px 84px 0}.on dl{margin:28px 0 32px;display:grid;gap:20px}.on dt{color:#b9bfbf;font-size:16px}.on dd{font-size:19px;font-weight:600;line-height:1.4}.on dd a{display:inline-block;padding:5px 0}
+.on iframe{width:100%;height:100%;min-height:440px;border:0;display:block;background:#2a2d2e}
+
+footer{background:var(--pt);color:#c9cece;border-top:1px solid #2e3233;padding:46px 0 40px;font-size:16px}
+footer .g{width:100%;height:auto;opacity:.95;margin-bottom:26px}
+footer .l{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 30px}footer a{display:inline-block;padding:4px 0}
+.bf{display:none}
+
+@media(max-width:1180px){.lo .w{grid-template-columns:minmax(0,1fr) 340px;gap:24px}.gd{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:1180px){.pq{grid-column:auto}.pq h3{font-size:22px}}
+@media(max-width:960px){
+html{scroll-padding-top:150px}
+.tp .w{grid-template-columns:1fr auto;height:auto;gap:8px 14px;padding-top:8px;padding-bottom:12px}.bs{grid-row:2;grid-column:1/-1}.lg svg{width:32px;height:36px}.lg img{width:134px}
+.he .w{display:block;min-height:0}.he .t{padding:34px 0 34px}.he p{font-size:18px;margin:16px 0 24px}
+.he figure,.he .fx{position:relative;left:auto;width:100%;height:clamp(230px,56vw,440px)}.he figure{clip-path:polygon(0 13%,100% 0,100% 100%,0 100%)}
+.he .fx{position:absolute;top:auto;bottom:0;clip-path:polygon(0 11%,100% -2%,100% 0,0 13%)}
+.cs{display:flex;overflow-x:auto;margin:0 -18px;padding:0 18px 6px;scrollbar-width:none}.cs button{flex:0 0 98px}
+.lo .w,.mt .w,.al .w,.du .w,.on .w{grid-template-columns:minmax(0,1fr)}
+.fi{position:static;max-height:none}
+.mt img{height:380px;order:-1}.mt .w{padding-top:56px;padding-bottom:60px}.al{padding:64px 0}.al figure img{height:440px}
+.ga{grid-template-columns:1fr 1fr;grid-template-rows:auto}.ga figure{height:210px}.ga figure:first-child{grid-column:1/-1;grid-row:auto;height:280px}.ga figure:nth-child(4){grid-column:1/-1}
+.pt,.du{padding:62px 0}
+.on .w{padding:0}.on .i{padding:60px max(3vw,18px) 44px}
+footer{padding-bottom:110px}
+.bf{display:grid;grid-template-columns:1fr auto;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--pt);padding:10px 12px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -1px 0 #3a3e3e}.bf .bt{padding:0 16px}.bf .bt b{background:#17100a;color:#fff}
+}
+@media(max-width:560px){
+.cr span{display:none}
+.lo{padding:40px 0 60px}
+.gd{gap:12px}.cd .c{padding:12px 11px 13px}.cd h3{font-size:17px;font-stretch:94%}.cd p{font-size:15.5px;font-stretch:92%;line-height:1.36}.cd .bt{padding:0 6px;font-size:16px}.cd select{padding:0 4px;font-size:16px;font-stretch:88%}
+.ac .bt{width:100%}.pq{padding:16px 13px}.pq h3{font-size:19px;font-stretch:100%}.pq p{font-size:15.5px;line-height:1.36}.pq .bt{width:100%;padding:0 6px;font-size:16px}.al dl div{grid-template-columns:1fr}.ga{grid-template-columns:1fr}.kg button{min-height:72px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="pv">Prévia do novo site da FortLoc, feita pela <b>Smart Mídias</b>. Ainda não é o site oficial. <a href="https://wa.me/5531983638538?text=Oi%20Matheus!%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20FortLoc%20e%20quero%20saber%20mais.">Quero este site →</a><button type="button" aria-label="Fechar aviso" onclick="this.parentNode.hidden=true">×</button></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ef5f5c"/><stop offset=".5" stop-color="#ff9a55"/><stop offset="1" stop-color="#ffc857"/></linearGradient>
+<symbol id="f" viewBox="350 240 212 234"><path fill="url(#g)" d="M390 245H556L522 299H406L355 353ZM421 343H545L510 398H366Z"/><path fill="#fa8a5c" d="M366 398 421 412V469Z"/><path fill="#c24a4b" d="M366 398H421V412Z"/></symbol>
+<symbol id="w" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15L2 22l5.200-1.400A10 10 0 1 0 12 2Zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3.100.8.8-3-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.600-6.100c-.3-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.200-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300c-.8.800-1 1.800-.7 2.800.6 1.900 2 3.600 3.800 4.700 2.300 1.300 3.200 1.300 4.200 1.100.6-.1 1.500-.6 1.700-1.200.2-.6.200-1.100.1-1.200 0-.1-.200-.1-.3-.2Z"/></symbol>
+<symbol id="l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H6a1 1 0 0 0-1 1v15a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1h-3M9 3h6v4H9zM9 12h6M9 16h4"/></symbol>
+</defs></svg>
+
+<header class="tp" id="topo"><div class="w">
+<a class="lg" href="#topo" aria-label="FortLoc, início"><svg aria-hidden="true"><use href="#f"/></svg><img src="img/fortloc.png" alt="FortLoc" width="838" height="110"></a>
+<div class="bs" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Procure: betoneira, andaime, gerador…" aria-label="Procurar máquina ou ferramenta" autocomplete="off"></div>
+<a class="cr" href="#ficha"><svg aria-hidden="true"><use href="#l"/></svg><span>Minha lista</span><b class="n" aria-label="itens na lista">0</b></a>
+</div></header>
+
+<main>
+<section class="he"><div class="w"><div class="t">
+<h1>Sua obra não para por <em>falta de máquina.</em></h1>
+<p>Locação de máquinas e ferramentas em Maravilhas e região. Escolha o que precisa, monte a lista e receba o orçamento no WhatsApp.</p>
+<div class="ac"><a class="bt" href="#maquinas">Ver máquinas</a><a class="bt ln" data-wa="Oi! Vim pelo site da FortLoc e quero um orçamento de locação."><svg aria-hidden="true"><use href="#w"/></svg>Falar no WhatsApp</a></div>
+</div></div>
+<figure><img src="img/patio.webp" alt="Pátio da FortLoc com mais de dez betoneiras amarelas enfileiradas" fetchpriority="high"></figure><div class="fx" aria-hidden="true"></div></section>
+
+<section class="ct"><div class="w"><h2>O que você vai fazer na obra?</h2><div class="cs" id="cs"></div></div></section>
+
+<section class="lo" id="maquinas"><div class="w">
+<div><div class="lh"><h2 id="tt">Todas as máquinas</h2><p id="qn" aria-live="polite"></p></div>
+<div class="gd" id="gd"></div>
+<div class="nr" id="nr" hidden><p>Não achamos <b id="nq"></b> no catálogo. Pergunte direto pra loja, pode ser que tenha no pátio.</p><a class="bt wa" id="nw"><svg aria-hidden="true"><use href="#w"/></svg>Perguntar no WhatsApp</a></div></div>
+<aside class="fi" id="ficha"><h2>Minha lista de locação</h2>
+<p class="vz" id="vz">Toque em “Adicionar à lista” nas máquinas que você precisa. Elas aparecem aqui.</p><ul id="li"></ul>
+<form id="fo" novalidate>
+<fieldset><legend>Alugar por</legend><div class="sg"><label><input type="radio" name="p" value="Diária" checked><span>Diária</span></label><label><input type="radio" name="p" value="Quinzena"><span>Quinzena</span></label><label><input type="radio" name="p" value="Mês"><span>Mês</span></label></div></fieldset>
+<fieldset><legend>Como prefere receber</legend><div class="sg"><label><input type="radio" name="r" value="Entrega na obra" checked><span>Entrega na obra</span></label><label><input type="radio" name="r" value="Retiro na loja"><span>Retiro na loja</span></label></div></fieldset>
+<div id="cl"><label class="lb" for="ci">Cidade e bairro da obra</label><input class="tx" id="ci" maxlength="80" autocomplete="off"></div>
+<div><label class="lb" for="da">Preciso a partir de</label><input class="tx" id="da" type="date"></div>
+<div><label class="lb" for="no">Seu nome</label><input class="tx" id="no" maxlength="60" autocomplete="name"></div>
+<p class="er" id="er" role="alert" hidden>Adicione pelo menos uma máquina à lista.</p>
+<button class="bt wa"><svg aria-hidden="true"><use href="#w"/></svg>Enviar lista no WhatsApp</button>
+<small>A FortLoc confirma valor e disponibilidade por lá.</small></form></aside>
+</div></section>
+
+<section class="mt"><div class="w"><div>
+<h2>Qual martelete dá conta do serviço?</h2>
+<p class="in">Toque no peso e veja pra que ele serve. Pegar o tamanho certo rende mais e cansa menos.</p>
+<div class="kg" id="kg"></div><div class="kr" id="kr" aria-live="polite"></div>
+<button class="bt" id="ka" type="button">Adicionar à lista</button></div>
+<img src="img/rompedor-alto.webp" alt="Rompedor Makita encostado na parede do pátio da FortLoc" loading="lazy"></div></section>
+
+<section class="al"><div class="w"><figure><img src="img/fachadeiro.webp" alt="Torre revestida com andaime fachadeiro e tela de proteção" loading="lazy"></figure><div>
+<h2>Trabalho em altura pede estrutura de confiança</h2>
+<p>Andaime e escora saem revisados do pátio, na quantidade que a sua obra precisa.</p>
+<dl><div><dt>Andaime tubular</dt><dd>Montagem prática para reboco, pintura e reparo.</dd></div><div><dt>Andaime fachadeiro</dt><dd>Para trabalhar na fachada inteira com estabilidade.</dd></div><div><dt>Escora metálica</dt><dd>Escoramento de laje e viga durante a concretagem.</dd></div></dl>
+<a class="bt wa" data-wa="Oi! Vim pelo site da FortLoc. Preciso de andaime/escora para a minha obra. Podem me ajudar a calcular a quantidade?"><svg aria-hidden="true"><use href="#w"/></svg>Calcular quantidade no WhatsApp</a></div></div></section>
+
+<section class="pt"><div class="w"><h2>É do nosso pátio para a sua obra</h2><p class="ld">Betoneira, escora, martelete e ferramenta guardados na loja da Av. Sete de Setembro, prontos para sair.</p>
+<div class="ga"><figure><img src="img/fachada.webp" alt="Fachada da FortLoc em Maravilhas, com betoneiras na porta" loading="lazy"><figcaption>Nossa loja em Maravilhas</figcaption></figure><figure><img src="img/loja.webp" alt="Interior da loja com ferramentas na parede do fundo" loading="lazy"><figcaption>Ferramentas</figcaption></figure><figure><img src="img/escora.webp" alt="Escoras metálicas empilhadas" loading="lazy"><figcaption>Escoras</figcaption></figure><figure><img src="img/marteletes.webp" alt="Marteletes e rompedores com o adesivo da FortLoc" loading="lazy"><figcaption>Marteletes</figcaption></figure></div></div></section>
+
+<section class="du"><div class="w"><h2>Dúvidas de quem vai alugar</h2><div class="z" id="z"></div></div></section>
+
+<section class="on" id="onde"><div class="w"><div class="i"><h2>Passe na loja ou chame no zap</h2>
+<dl><div><dt>Endereço</dt><dd>Av. Sete de Setembro, 1201<br>Bairro Estiva, Maravilhas/MG</dd></div><div><dt>Horário</dt><dd>Segunda a sexta, das 7h às 17h<br>Sábado, das 7h às 11h</dd></div><div><dt>WhatsApp</dt><dd><a data-wa="Oi! Vim pelo site da FortLoc.">(37) 99908-7732</a></dd></div><div><dt>Instagram</dt><dd><a href="https://www.instagram.com/fortloclocacoes/" target="_blank" rel="noopener">@fortloclocacoes</a></dd></div></dl>
+<div class="ac"><a class="bt" href="https://www.google.com/maps/dir/?api=1&destination=Fortloc%2C%20Av.%20Sete%20de%20Setembro%2C%201201%2C%20Maravilhas%20-%20MG" target="_blank" rel="noopener">Traçar rota</a></div></div>
+<iframe title="Mapa da FortLoc em Maravilhas" loading="lazy" src="https://www.google.com/maps?output=embed&z=16&q=Fortloc%2C%20Av.%20Sete%20de%20Setembro%2C%201201%2C%20Maravilhas%20-%20MG"></iframe></div></section>
+</main>
+
+<footer><div class="w"><img class="g" src="img/fortloc.png" alt="" width="838" height="110" loading="lazy"><div class="l"><span>FortLoc Locações de Máquinas e Ferramentas</span><span>Site e anúncios por Smart Mídias</span></div></div></footer>
+<div class="bf"><a class="bt" href="#ficha">Ver minha lista <b class="n">0</b></a><a class="bt wa" data-wa="Oi! Vim pelo site da FortLoc e quero um orçamento de locação." aria-label="WhatsApp da FortLoc"><svg aria-hidden="true"><use href="#w"/></svg></a></div>
+
+<script>
+const ZAP='5537999087732',$=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s),
+wa=t=>'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t),
+esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),
+nm=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+$$('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+// categorias: id, nome curto, título, foto
+const C=[['t','Ver tudo','Todas as máquinas',''],['c','Concreto e massa','Concreto e massa','betoneira'],['d','Quebrar','Quebrar e demolir','martelete'],['a','Altura e escora','Andaime, escora e elevação','andaime'],['s','Solo','Compactar e perfurar solo','placa'],['p','Piso e corte','Piso e corte','clipper'],['e','Energia e ar','Energia, ar e solda','gerador'],['f','Furar e parafusar','Ferramentas elétricas','parafusadeira'],['l','Limpeza e terreno','Limpeza e terreno','rocadeira']];
+// máquinas: foto, nome, descrição, categorias, opções, palavras de busca
+const M=[
+['betoneira','Betoneira 400 L','Mistura concreto e argamassa em obra pequena, média ou grande.','c',0,'menegotti cimento'],
+['andaime','Andaime','Tubular ou fachadeiro, para reboco, pintura e fachada.','a',['Tubular','Fachadeiro'],'torre'],
+['martelete','Martelete','Para quebrar piso, parede e concreto. Escolha o peso.','d',['5 kg','10 kg','12 kg'],'rompedor demolir quebrar'],
+['escora','Escora metálica','Escoramento de laje e viga durante a concretagem.','a',0,'escoramento'],
+['rompedor','Rompedor 30 kg','Força máxima para demolição pesada.','d',0,'martelete makita demolir quebrar'],
+['placa','Placa vibratória','Compacta base, bloquete, paver e reparo de asfalto.','s',0,'compactador menegotti'],
+['misturador','Misturador de argamassa','Cortag HM-140, 220 V. Massa sem grumo e sem esforço.','c p',0,'batedor'],
+['gerador','Gerador 9 kVA','Menegotti a gasolina, com saídas 110 V e 220 V.','e',0,'energia luz'],
+['clipper','Cortadora de piso','Serra clipper para corte reto em piso e concreto.','p',0,'junta asfalto'],
+['compressor','Compressor de ar','Chiaperini 220 V, para pintura, limpeza e pneumáticos.','e',0,'pistola'],
+['guincho','Guincho elétrico','Menegotti 300/600 kg, para subir material.','a',0,'talha içar'],
+['perfurador','Perfurador de solo','Broca a gasolina para cerca, poste e fundação.','s l',0,'branco buraco trado'],
+['parafusadeira','Furadeira e parafusadeira','Makita a bateria, com maleta.','f',['Furadeira','Chave de impacto'],'parafusar'],
+['eletricas','Ferramentas elétricas','Corte, furo e acabamento. Escolha a ferramenta.','f p',['Serra mármore','Serra circular','Furadeira de impacto','Lixadeira'],'makita dewalt bosch makitao'],
+['nivelador','Assentador de piso','A bateria. Nivela porcelanato e tira as bolhas de ar.','p',0,'nivelador vonder ceramica'],
+['solda','Inversora de solda','Vonder, leve para levar até a obra.','e',0,'maquina de solda'],
+['lavadora','Lavadora de alta pressão','Jacto, para limpar piso, fachada e máquina.','l',0,'lava jato vap'],
+['rocadeira','Roçadeira','Corte rápido de mato em lote, sítio e beira de cerca.','l',0,'grama capim'],
+['soprador','Soprador costal','A gasolina. Limpa folha, poeira e resto de obra.','l',0,'vento']];
+let cat='t',L=new Map();
+$('#cs').innerHTML=C.map(c=>`<button type="button" data-c="${c[0]}" aria-pressed="${c[0]=='t'}"><span class="hx">${c[3]?`<img src="img/${c[3]}.webp" alt="" loading="lazy">`:`<span>${M.length}</span>`}</span><i>${c[1]}</i></button>`).join('');
+$('#gd').innerHTML=M.map((m,i)=>`<article class="cd" data-i="${i}"><figure><img src="img/${m[0]}.webp" alt="${m[1]}" width="720" height="540" ${i>5?'loading="lazy"':''}></figure><div class="c"><h3>${m[1]}</h3><p>${m[2]}</p>${m[4]?`<select aria-label="Opção de ${m[1]}">${m[4].map(o=>`<option>${o}</option>`).join('')}</select>`:''}<button class="bt" type="button">Adicionar à lista</button></div></article>`).join('')+`<div class="pq"><h3>Não achou o que precisa?</h3><p>Conte o serviço no WhatsApp e a gente indica a máquina.</p><a class="bt" target="_blank" rel="noopener" href="${wa('Oi! Vim pelo site da FortLoc. Preciso de ajuda para escolher uma máquina.')}">Pedir ajuda</a></div>`;
+const card=i=>$(`.cd[data-i="${i}"]`),nome=i=>{const s=card(i).querySelector('select');return M[i][1]+(s?' · '+s.value:'')};
+function filtra(){const q=nm($('#q').value.trim());let n=0;
+ M.forEach((m,i)=>{const ok=q?q.split(/\s+/).every(p=>nm(m[1]+m[2]+' '+(m[4]||[]).join(' ')+' '+m[5]).includes(p)):cat=='t'||m[3].split(' ').includes(cat);card(i).hidden=!ok;n+=ok});
+ $$('#cs button').forEach(b=>b.setAttribute('aria-pressed',!q&&b.dataset.c==cat));
+ $('#tt').textContent=q?'Resultado da busca':C.find(c=>c[0]==cat)[2];$('#qn').textContent=n==1?'1 opção':n+' opções';
+ $('.pq').hidden=!!q||cat!='t';$('#nr').hidden=n>0;$('#nq').textContent='“'+$('#q').value.trim()+'”';$('#nw').href=wa('Oi! Vim pelo site da FortLoc. Vocês têm '+$('#q').value.trim()+' para alugar?')}
+function pinta(){let t=0;L.forEach(v=>t+=v);$$('.n').forEach(e=>e.textContent=t);$('#vz').hidden=t>0;if(t)$('#er').hidden=true;
+ $('#li').innerHTML=[...L].map(([k,v])=>`<li><span>${esc(k)}</span><div class="qt" data-k="${esc(k)}"><button type="button" data-d="-1" aria-label="Tirar um: ${esc(k)}">−</button><b>${v}</b><button type="button" data-d="1" aria-label="Mais um: ${esc(k)}">+</button></div></li>`).join('');
+ M.forEach((m,i)=>{const b=card(i).querySelector('.bt'),v=L.get(nome(i));b.classList.toggle('in',!!v);b.textContent=v?'Na lista ('+v+')':'Adicionar à lista'});kbt()}
+const soma=(k,d)=>{const v=(L.get(k)||0)+d;v>0?L.set(k,v):L.delete(k);pinta()};
+$('#cs').onclick=e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;$('#q').value='';filtra();$('#maquinas').scrollIntoView()};
+$('#q').oninput=()=>{filtra();const r=$('#maquinas').getBoundingClientRect();if($('#q').value&&(r.top>innerHeight*.6||r.bottom<200))$('#maquinas').scrollIntoView()};
+$('#gd').onclick=e=>{const b=e.target.closest('.bt');if(b)soma(nome(+b.closest('.cd').dataset.i),1)};
+$('#gd').onchange=pinta;
+$('#li').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.parentNode.dataset.k,d=b.dataset.d;soma(k,+d);const p=[...$$('.qt')].find(x=>x.dataset.k==k);p?p.querySelector(`[data-d="${d}"]`).focus({preventScroll:true}):$('#ficha h2').scrollIntoView({block:'nearest'})};
+$$('[name=r]').forEach(r=>r.onchange=()=>$('#cl').hidden=$('[name=r]:checked').value!='Entrega na obra');
+$('#fo').onsubmit=e=>{e.preventDefault();if(!L.size){$('#er').hidden=false;return}
+ const r=$('[name=r]:checked').value,c=$('#ci').value.trim(),d=$('#da').value,n=$('#no').value.trim();
+ const u=wa(['Oi! Montei minha lista pelo site da FortLoc'+(n?'. Meu nome é '+n:'')+'.','',...[...L].map(([k,v])=>'• '+v+'x '+k),'','Período: '+$('[name=p]:checked').value,r+(r=='Entrega na obra'&&c?': '+c:''),...(d?['A partir de: '+d.split('-').reverse().join('/')]:[]),'','Pode me passar o valor e a disponibilidade?'].join('\n'));
+ window.open(u,'_blank','noopener')};
+// martelete
+const K=[['5','Leve e ágil','Para serviço pequeno: tirar azulejo, abrir rasgo e furar.','Martelete · 5 kg'],['10','Versátil para o dia a dia','Dá conta de contrapiso, parede e reforma em geral.','Martelete · 10 kg'],['12','Mais potência','Para quebra exigente, com concreto mais duro.','Martelete · 12 kg'],['30','Potência máxima','Para demolição pesada: piso grosso, laje e fundação.','Rompedor 30 kg']];let k=1;
+function kbt(){const v=L.get(K[k][3]);$('#ka').textContent=v?'Na lista ('+v+'), adicionar mais um':'Adicionar o de '+K[k][0]+' kg à lista'}
+function kp(){$('#kg').innerHTML=K.map((x,i)=>`<button type="button" aria-pressed="${i==k}">${x[0]}<small>kg</small></button>`).join('');$('#kr').innerHTML=`<h3>${K[k][1]}</h3><p>${K[k][2]}</p>`;kbt()}
+$('#kg').onclick=e=>{const b=e.target.closest('button');if(!b)return;k=[...$('#kg').children].indexOf(b);kp();$('#kg').children[k].focus()};
+$('#ka').onclick=()=>soma(K[k][3],1);
+// dúvidas
+const F=[['Posso alugar por quanto tempo?','Tem diária, quinzena e mês. Diga o período na lista e a gente passa o valor certo.'],['Vocês entregam na obra?','Entregamos em Maravilhas e região. Informe a cidade e o bairro para confirmarmos o frete e o horário.'],['O equipamento vem revisado?','Sim. As máquinas saem revisadas e prontas para trabalhar.'],['Não sei qual máquina preciso. E agora?','Conte o serviço no WhatsApp, com foto se tiver. A gente indica o equipamento certo.']];
+$('#z').innerHTML=F.map((f,i)=>`<button type="button" aria-expanded="false" aria-controls="r${i}">${f[0]}</button><div class="rs" id="r${i}" aria-live="polite" hidden></div>`).join('');
+$('#z').onclick=e=>{const b=e.target.closest('button');if(!b)return;const r=b.nextElementSibling,a=r.hidden,i=+r.id[1];r.hidden=!a;b.setAttribute('aria-expanded',a);if(a&&!r.dataset.ok){r.dataset.ok=1;r.innerHTML='<span class="dg"><i></i><i></i><i></i></span>';setTimeout(()=>r.textContent=F[i][1],650)}};
+kp();filtra();pinta();
+</script>
+</body>
+</html>
