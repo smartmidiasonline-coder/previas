@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-29",
+  "atualizado": "2026-12-30",
   "arrecadado": 5400.0,
   "gastos": [
     {
@@ -227,6 +227,42 @@
       "descricao": "Valor enviado para Matheus fazer a compra.",
       "itens": [],
       "comprovante": ""
+    },
+    {
+      "data": "2026-12-30",
+      "hora": "17:21",
+      "titulo": "Compras no Supermercados BH",
+      "categoria": "Mercado",
+      "valor": 163.94,
+      "pagamento": "Pix",
+      "descricao": "Leite condensado, creme de leite, maracujá e biscoitos, na loja do Gutierrez.",
+      "itens": [
+        [
+          "Leite condensado Itambé 395 g (6)",
+          39.48
+        ],
+        [
+          "Creme de leite Itambé 200 g (8)",
+          31.84
+        ],
+        [
+          "Wafer Lacta (2)",
+          17.16
+        ],
+        [
+          "Biscoito Piraquê maltado (2)",
+          6.56
+        ],
+        [
+          "Biscoito Aymoré 170 g (3)",
+          8.94
+        ],
+        [
+          "Maracujá azedo, 2 kg",
+          59.96
+        ]
+      ],
+      "comprovante": "comprovantes/2026-12-30-supermercados-bh.jpg"
     }
   ],
   "aPagar": [
