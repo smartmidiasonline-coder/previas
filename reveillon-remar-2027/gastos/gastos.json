@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-28",
+  "atualizado": "2026-12-29",
   "arrecadado": 5400.0,
   "gastos": [
     {
@@ -47,6 +47,164 @@
       "descricao": "Sinal pra garantir o show. Os R$ 900,00 restantes serão pagos no dia do show.",
       "itens": [],
       "comprovante": "comprovantes/2026-12-07-sinal-cantor.jpg"
+    },
+    {
+      "data": "2026-12-29",
+      "hora": "19:12",
+      "titulo": "Sucos",
+      "categoria": "Bebidas",
+      "valor": 246.0,
+      "pagamento": "Cartão",
+      "descricao": "O Alemão comprou no Supermercados BH, no Glória.",
+      "itens": [
+        [
+          "Suco Aurora 1,5 L (12)",
+          246.0
+        ]
+      ],
+      "comprovante": "comprovantes/2026-12-29-sucos.jpg"
+    },
+    {
+      "data": "2026-12-29",
+      "hora": "16:25",
+      "titulo": "Lanche da equipe de compras",
+      "categoria": "Alimentação",
+      "valor": 100.0,
+      "pagamento": "Dinheiro",
+      "descricao": "Lanche de quem foi fazer as compras.",
+      "itens": [],
+      "comprovante": "comprovantes/2026-12-29-lanche.jpg"
+    },
+    {
+      "data": "2026-12-29",
+      "hora": "13:57",
+      "titulo": "Compras no Economart",
+      "categoria": "Mercado",
+      "valor": 776.48,
+      "pagamento": "Crédito em 2x",
+      "descricao": "Carvão, bacon, pão de forma, sucos, temperos e outros itens.",
+      "itens": [
+        [
+          "Macarrão Galo 500 g (4)",
+          13.96
+        ],
+        [
+          "Molho de tomate Pomarola 1,02 kg (2)",
+          19.96
+        ],
+        [
+          "Bacon em manta, 3,04 kg",
+          100.01
+        ],
+        [
+          "Suco Del Valle 1 L (9)",
+          80.91
+        ],
+        [
+          "Suco misto Panizzon 1,35 L (2)",
+          27.98
+        ],
+        [
+          "Guaraná Antarctica (2)",
+          18.46
+        ],
+        [
+          "Vinagre Castelo 750 ml (4)",
+          11.96
+        ],
+        [
+          "Palmito pupunha",
+          12.99
+        ],
+        [
+          "Biscoito cream cracker Aymoré (2)",
+          5.98
+        ],
+        [
+          "Adoçante Adocyl",
+          8.98
+        ],
+        [
+          "Molho de alho",
+          3.49
+        ],
+        [
+          "Farofa Yoki (4)",
+          33.96
+        ],
+        [
+          "Carvão Ecofort 3 kg (8)",
+          127.84
+        ],
+        [
+          "Pimenta-do-reino",
+          13.99
+        ],
+        [
+          "Maionese Hellmann's 1 kg (2)",
+          27.96
+        ],
+        [
+          "Sal parrilla Lebre (2)",
+          25.97
+        ],
+        [
+          "Chocolate em pó Nestlé 1,01 kg",
+          62.98
+        ],
+        [
+          "Cookies Bauducco (2)",
+          10.58
+        ],
+        [
+          "Club Social",
+          10.99
+        ],
+        [
+          "Chocolate Garoto 80 g (2)",
+          13.98
+        ],
+        [
+          "Chocobiscuit Bauducco (2)",
+          15.58
+        ],
+        [
+          "Wafer Bauducco (4)",
+          13.16
+        ],
+        [
+          "Biscoito recheado Piraquê (5)",
+          9.45
+        ],
+        [
+          "Bala de goma Dori",
+          2.99
+        ],
+        [
+          "Pão de forma Pullman (10)",
+          79.9
+        ],
+        [
+          "Sabão em barra Ypê",
+          9.98
+        ],
+        [
+          "Limpador perfumado 1,8 L",
+          12.49
+        ]
+      ],
+      "comprovante": "comprovantes/2026-12-29-economart.jpg"
+    },
+    {
+      "data": "2026-12-29",
+      "hora": "12:38",
+      "titulo": "Compras no Mart Minas",
+      "categoria": "Mercado",
+      "valor": 2015.3,
+      "pagamento": "Débito",
+      "descricao": "137 itens. A imagem mostra o final da nota, com produtos de limpeza, papel higiênico, guardanapo, requeijão e sucos, além do total pago.",
+      "itens": [],
+      "comprovante": "comprovantes/2026-12-29-mart-minas.jpg"
     }
   ],
   "aPagar": [

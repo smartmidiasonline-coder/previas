@@ -42,7 +42,7 @@ article:first-child{border:0}
 .hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;align-items:baseline}
 h3{font-size:21px}.hd .v{font-size:23px;font-weight:800;color:var(--blue)}
 .meta{color:var(--soft);font-size:15px;margin:2px 0 8px}
-ul{grid-column:1/-1;list-style:none;margin:8px 0 0;padding:0;font-size:15px}
+details{grid-column:1/-1}summary{cursor:pointer;color:var(--blue);font-weight:700;padding:10px 0;min-height:44px}ul{grid-column:1/-1;list-style:none;margin:8px 0 0;padding:0;font-size:15px}
 li span:last-child{flex:none}li{display:flex;justify-content:space-between;gap:14px;padding:6px 0;border-top:1px solid var(--line)}
 .th{padding:0;background:var(--tint);color:var(--blue);font-size:13px;overflow:hidden;align-self:start;width:104px;border:1.5px solid var(--line)}
 .th img{display:block;width:100%;height:118px;object-fit:cover;object-position:top}.th span{display:block;padding:8px 2px}
@@ -94,7 +94,7 @@ const render=d=>{
  $('list').replaceChildren(...g.map(x=>{
   const a=el('article'),b=el('div'),h=el('div','hd');h.append(el('h3','',x.titulo),el('span','v',brl(x.valor)));
   b.append(h,el('p','meta',`${dia(x.data,{weekday:'long',day:'2-digit',month:'2-digit'})}, ${x.hora.replace(':','h')} · ${x.categoria} · ${x.pagamento}`),el('p','',x.descricao));
-  if(x.itens?.length){const u=el('ul');u.append(...x.itens.map(([n,v])=>{const l=el('li');l.append(el('span','',n),el('span','v',brl(v)));return l}));a.lista=u}
+  if(x.itens?.length){const u=el('ul');u.append(...x.itens.map(([n,v])=>{const l=el('li');l.append(el('span','',n),el('span','v',brl(v)));return l}));if(x.itens.length>5){const q=el('details');q.append(el('summary','',`Ver os ${x.itens.length} produtos`),u);a.lista=q}else a.lista=u}
   a.append(b);
   if(x.comprovante){const t=el('button','th'),m=el('img');m.src=x.comprovante;m.alt='';t.append(m,el('span','','Ver recibo'));t.setAttribute('aria-label','Ver comprovante: '+x.titulo);t.onclick=()=>open(x);a.append(t)}
   if(a.lista)a.append(a.lista);
