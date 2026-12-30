@@ -205,6 +205,28 @@
       "descricao": "137 itens. A imagem mostra o final da nota, com produtos de limpeza, papel higiênico, guardanapo, requeijão e sucos, além do total pago.",
       "itens": [],
       "comprovante": "comprovantes/2026-12-29-mart-minas.jpg"
+    },
+    {
+      "data": "2026-12-29",
+      "hora": "",
+      "titulo": "Enviado para Orlando",
+      "categoria": "Compras",
+      "valor": 100.0,
+      "pagamento": "",
+      "descricao": "Valor enviado para Orlando fazer a compra.",
+      "itens": [],
+      "comprovante": ""
+    },
+    {
+      "data": "2026-12-29",
+      "hora": "",
+      "titulo": "Enviado para Matheus",
+      "categoria": "Compras",
+      "valor": 100.0,
+      "pagamento": "",
+      "descricao": "Valor enviado para Matheus fazer a compra.",
+      "itens": [],
+      "comprovante": ""
     }
   ],
   "aPagar": [

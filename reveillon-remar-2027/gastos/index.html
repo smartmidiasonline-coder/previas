@@ -22,10 +22,10 @@ button{font:inherit;font-weight:800;border:0;border-radius:8px;min-height:48px;p
 
 .top{background:var(--deep);color:#fff;position:relative;overflow:hidden;padding:30px 0 34px}
 .top .w{position:relative}
-.top svg{position:absolute;right:-60px;top:-75px;width:min(62vw,400px);opacity:.85}
+.top svg{position:absolute;right:-60px;top:-75px;width:min(52vw,400px);opacity:.85}
 h1{font-size:clamp(22px,5.4vw,30px);max-width:12em}
 .lab{margin-top:44px;font-weight:700;color:#cfe2ef}
-#saldo{font-weight:800;font-size:clamp(46px,14vw,92px);line-height:1.05;letter-spacing:-.03em}
+#saldo{position:relative;font-weight:800;font-size:clamp(46px,14vw,92px);line-height:1.05;letter-spacing:-.03em}
 .bar{display:flex;gap:3px;height:22px;margin-top:22px;border-radius:6px;overflow:hidden}
 .bar i{display:block;background:var(--gold)}.bar i.s{background:#8dc4e6}.bar i.r{background:repeating-linear-gradient(135deg,#8dc4e6 0 5px,#35719a 5px 10px)}
 .io{display:flex;flex-wrap:wrap;gap:10px 36px;margin-top:16px}
@@ -93,7 +93,7 @@ const render=d=>{
  $('up').textContent=`${g.length} ${g.length===1?'gasto':'gastos'} até agora. Atualizado em ${dia(d.atualizado)}.`;
  $('list').replaceChildren(...g.map(x=>{
   const a=el('article'),b=el('div'),h=el('div','hd');h.append(el('h3','',x.titulo),el('span','v',brl(x.valor)));
-  b.append(h,el('p','meta',`${dia(x.data,{weekday:'long',day:'2-digit',month:'2-digit'})}, ${x.hora.replace(':','h')} · ${x.categoria} · ${x.pagamento}`),el('p','',x.descricao));
+  b.append(h,el('p','meta',[dia(x.data,{weekday:'long',day:'2-digit',month:'2-digit'})+(x.hora?', '+x.hora.replace(':','h'):''),x.categoria,x.pagamento].filter(Boolean).join(' · ')),el('p','',x.descricao));
   if(x.itens?.length){const u=el('ul');u.append(...x.itens.map(([n,v])=>{const l=el('li');l.append(el('span','',n),el('span','v',brl(v)));return l}));if(x.itens.length>5){const q=el('details');q.append(el('summary','',`Ver os ${x.itens.length} produtos`),u);a.lista=q}else a.lista=u}
   a.append(b);
   if(x.comprovante){const t=el('button','th'),m=el('img');m.src=x.comprovante;m.alt='';t.append(m,el('span','','Ver recibo'));t.setAttribute('aria-label','Ver comprovante: '+x.titulo);t.onclick=()=>open(x);a.append(t)}
