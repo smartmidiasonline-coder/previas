@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bruno Di Souza · Cantor sertanejo</title>
+<meta name="description" content="Ouça Bruno Di Souza, veja os vídeos e peça o show para o seu evento.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#120c08">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bruno Di Souza · prévia do novo site">
+<meta property="og:description" content="Sertanejo ao vivo. Ouça, assista e peça o show.">
+<meta property="og:image" content="https://smartmidiasonline-coder.github.io/previas/bruno-di-souza/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%23e58a26'/><circle cx='16' cy='16' r='10' fill='%23120c08'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#120c08;--palco:#1d140e;--osso:#f3e8d6;--areia:#bfae98;--ambar:#ee9630;--linha:#3b2b1f;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--noite);color:var(--osso);font:400 17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.17;text-wrap:balance}
+h2{font-size:clamp(44px,7vw,96px)}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ambar);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border:2px solid var(--noite);border-radius:4px;background:var(--noite);color:var(--osso);font-weight:700;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.btn:active{transform:scale(.98)}
+.btn.vazado{background:transparent;color:var(--noite)}
+.btn.ambar{background:var(--ambar);border-color:var(--ambar);color:var(--noite)}
+.btn.claro{background:transparent;border-color:var(--osso);color:var(--osso)}
+@media(hover:hover){.btn:hover{background:#3a2413}.btn.vazado:hover{background:var(--noite);color:var(--osso)}.btn.ambar:hover{background:#ffb257}.btn.claro:hover{background:var(--osso);color:var(--noite)}}
+
+/* faixa de prévia */
+.pv{background:#0f1530;color:#e3e8fb;font:14px/1.4 system-ui,sans-serif;text-align:center;padding:10px 48px 10px 14px;position:relative;z-index:30}
+.pv a{color:#fda710;font-weight:700;white-space:nowrap}
+.pv button{position:absolute;right:2px;top:50%;transform:translateY(-50%);background:none;border:0;color:#e3e8fb;font-size:22px;width:44px;height:44px;cursor:pointer}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:20;height:64px;margin-bottom:-64px;padding:0 var(--pad);display:flex;align-items:center;justify-content:space-between;color:var(--noite);transition:background .3s,color .3s}
+.topo.desceu{background:rgba(18,12,8,.9);backdrop-filter:blur(12px);color:var(--osso)}
+.topo b{font:400 21px/1 Anton,sans-serif;text-transform:uppercase}
+.topo b a{text-decoration:none;display:flex;align-items:center;min-height:44px}
+.topo nav{display:flex;gap:30px}
+.topo nav a{font-weight:600;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.topo nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+@media(max-width:760px){.topo,.topo.desceu{background:var(--noite);color:var(--osso)}.topo nav a:not(:last-child){display:none}}
+
+/* hero: a boca do violão */
+.hero{--d:min(106vw,560px);position:relative;min-height:min(calc(100svh - 79px),860px);background:#c9782a url(img/madeira.webp) center/cover;color:var(--noite);display:flex;flex-direction:column;overflow:hidden;padding:64px 0 28px}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 38%,transparent 40%,rgba(50,20,0,.42));pointer-events:none}
+.boca{position:relative;flex:1;min-height:calc(var(--d) + 76px);display:grid;place-items:center;z-index:1;cursor:pointer;touch-action:pan-y;-webkit-user-select:none;user-select:none}
+.furo{position:absolute;left:50%;top:50%;width:var(--d);height:var(--d);transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 50% 30%,#2b1a0f,#0c0705 66%);box-shadow:0 0 0 7px #2a1408,0 0 0 11px #e9c07c,0 0 0 14px #2a1408,0 0 0 24px #b25d1b,0 0 0 27px #2a1408,0 0 0 31px #e9c07c,0 0 0 34px #2a1408,inset 0 18px 50px #000}
+.boca h1{position:relative;color:var(--osso);font-size:min(29vw,156px);line-height:1;text-align:center;letter-spacing:-.005em}
+.boca h1 span{display:block}
+.boca h1 i{font-style:normal;font-size:.3em;color:var(--ambar);display:inline-block;transform:translateY(-1.35em);margin-right:.18em}
+#cordas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.pe{position:relative;z-index:2;padding:22px var(--pad) 0;display:grid;gap:18px}
+.pe p{font-size:clamp(20px,2.1vw,26px);line-height:1.3;font-weight:600;max-width:21em;text-wrap:balance}
+.acoes{display:flex;flex-wrap:wrap;gap:10px}
+.acoes .btn{flex:1 1 auto}
+.acorde{background:none;border:0;padding:0;min-height:44px;font-weight:700;text-decoration:underline;text-underline-offset:5px;cursor:pointer;justify-self:start}
+@media(min-width:900px){
+ .hero{--d:min(70vh,49vw,720px);min-height:min(calc(100svh - 40px),960px);padding-bottom:36px}
+ .boca h1{font-size:min(23vh,16vw,226px)}
+ .pe{grid-template-columns:1fr auto;align-items:end;gap:6px 40px;margin-top:-132px;pointer-events:none}
+ .pe>*{pointer-events:auto}
+ .pe p{max-width:13em}
+ .acoes{flex-direction:column;width:220px;grid-area:1/2/3/3}
+}
+
+/* faixa correndo */
+.corre{background:var(--ambar);color:var(--noite);overflow:hidden;white-space:nowrap;border-block:6px solid var(--noite)}
+.corre div{display:inline-block;animation:vai 48s linear infinite;font:400 26px/1 Anton,sans-serif;text-transform:uppercase;padding:15px 0}
+.corre span{margin:0 22px}
+@keyframes vai{to{transform:translateX(-50%)}}
+
+section{overflow-x:clip;padding:clamp(76px,10vw,140px) var(--pad)}
+.dentro{max-width:1240px;margin:auto}
+.sub{color:var(--areia);font-size:19px;max-width:32em;margin-top:16px}
+
+/* ouvir: o setlist colado no palco */
+.ouvir{display:grid;gap:44px}
+.toca{min-width:0}
+.toca iframe{display:block;width:100%;height:175px;border:0;border-radius:10px;margin-top:28px;background:var(--palco)}
+.toca small{display:block;color:var(--areia);margin-top:10px;font-size:15px}
+.papel{position:relative;background:#f2e9d8;color:#211a14;padding:44px clamp(18px,4vw,44px) 34px;transform:rotate(-1.1deg);box-shadow:0 30px 60px -20px #000;min-width:0}
+.papel::before,.papel::after{content:"";position:absolute;width:112px;height:32px;background:rgba(238,150,48,.9);top:-15px}
+.papel::before{left:-22px;transform:rotate(-24deg)}
+.papel::after{right:-22px;transform:rotate(21deg)}
+.papel h3{font:400 30px/1 "Permanent Marker",cursive;border-bottom:3px solid;padding-bottom:12px;display:flex;justify-content:space-between;align-items:end;gap:12px}
+.papel h3 em{font:600 15px/1.2 Barlow,sans-serif;text-transform:none;text-align:right}
+.papel ol{list-style:none;padding:0;margin-top:8px;counter-reset:n}
+.papel button{width:100%;min-height:46px;padding:7px 4px;background:none;border:0;border-radius:3px;text-align:left;cursor:pointer;font:400 clamp(16px,1.5vw,19px)/1.25 "Permanent Marker",cursive;display:flex;gap:12px;align-items:center}
+.papel button::before{counter-increment:n;content:counter(n);min-width:1.5em;color:#9c4f0c}
+.papel button:hover{background:#e5d6bb}
+.papel button[aria-pressed=true]{background:var(--ambar)}
+.papel button[aria-pressed=true]::before{content:"▶";color:inherit}
+.papel button:focus-visible{outline-color:#211a14}
+@media(min-width:960px){.ouvir{grid-template-columns:1fr 1.1fr;gap:84px}.toca{position:sticky;top:104px;align-self:start}}
+
+/* vídeos */
+.videos{background:var(--palco)}
+.tela{display:grid;gap:30px;margin-top:44px}
+figure{margin:0;min-width:0}
+.tela iframe{width:100%;aspect-ratio:16/9;border:0;display:block;background:#000;border-radius:6px}
+figcaption{margin-top:12px;font-weight:600;font-size:18px;line-height:1.35}
+figcaption span{display:block;font-weight:400;font-size:16px;color:var(--areia)}
+@media(min-width:800px){.tela{grid-template-columns:repeat(3,1fr)}.tela figure:first-child{grid-column:1/-1}.tela figure:first-child figcaption{font-size:22px}}
+
+/* história */
+.feitos{list-style:none;padding:0;margin-top:52px}
+.feitos li{display:grid;gap:6px 48px;padding:30px 0;border-top:1px solid var(--linha)}
+.feitos h3{font-size:clamp(28px,3.4vw,44px);color:var(--ambar)}
+.feitos p{max-width:36em;color:#dccdb8}
+@media(min-width:800px){.feitos li{grid-template-columns:1fr 1.2fr;align-items:baseline}}
+
+/* contratar: o ingresso */
+.contratar{background:#c9782a url(img/madeira.webp) center/cover;color:var(--noite)}
+.contratar .sub{color:var(--noite);font-weight:500}
+.duas{display:grid;gap:40px;margin-top:44px}
+form{display:grid;gap:18px;min-width:0}
+label,legend{font-weight:700;display:block;margin-bottom:7px;padding:0}
+input,select{width:100%;min-width:0;height:54px;padding:0 14px;border:2px solid var(--noite);border-radius:4px;background:#fbf3e4;color:var(--noite);font-size:17px;appearance:none;-webkit-appearance:none}
+.contratar :focus-visible{outline-color:var(--noite)}
+fieldset{border:0;padding:0;min-width:0}
+.fichas{display:flex;flex-wrap:wrap;gap:8px}
+.fichas label{margin:0;position:relative}
+.fichas input{position:absolute;inset:0;height:100%;opacity:0;cursor:pointer}
+.fichas span{display:flex;align-items:center;min-height:46px;padding:0 16px;border:2px solid var(--noite);border-radius:4px;font-weight:600}
+.fichas input:checked+span{background:var(--noite);color:var(--osso)}
+.fichas input:focus-visible+span{outline:3px solid var(--noite);outline-offset:3px}
+.par{display:grid;gap:18px}
+@media(min-width:520px){.par{grid-template-columns:1fr 1fr}}
+.ingresso{align-self:start;min-width:0;background:var(--noite);color:var(--osso);border-radius:10px;filter:drop-shadow(0 24px 30px rgba(40,16,0,.45));-webkit-mask:radial-gradient(circle 15px at 0 calc(100% - 104px),#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 15px at 100% calc(100% - 104px),#0000 98%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 15px at 0 calc(100% - 104px),#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 15px at 100% calc(100% - 104px),#0000 98%,#000) right/51% 100% no-repeat}
+.ingresso .cima{padding:30px 30px 26px}
+.ingresso .cima>b{font:400 clamp(46px,5.4vw,74px)/1.02 Anton,sans-serif;text-transform:uppercase;display:block;color:var(--ambar)}
+.ingresso dl{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
+.ingresso dt{color:var(--areia);font-size:15px}
+.ingresso dd{margin:0;font-weight:700;font-size:19px;line-height:1.25;overflow-wrap:anywhere}
+.ingresso .baixo{height:104px;border-top:2px dashed #6b5340;padding:0 30px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.barras{width:116px;height:48px;flex:none;background:repeating-linear-gradient(90deg,var(--osso) 0 2px,transparent 2px 5px,var(--osso) 5px 9px,transparent 9px 11px,var(--osso) 11px 12px,transparent 12px 16px)}
+.aviso{font-weight:600;min-height:1.6em}
+@media(min-width:900px){.duas{grid-template-columns:1.1fr 1fr;gap:72px}}
+
+/* agenda + rodapé */
+.agenda .dentro{display:grid;gap:28px;align-items:end}
+@media(min-width:800px){.agenda .dentro{grid-template-columns:1fr auto}}
+footer{padding:0 var(--pad) 40px;overflow:hidden}
+.links{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;gap:4px 30px;border-top:1px solid var(--linha);padding-top:22px}
+.links a{min-height:44px;display:flex;align-items:center;font-weight:600;text-underline-offset:5px}
+.nomao{font:400 16.3vw/1.15 Anton,sans-serif;text-transform:uppercase;text-align:center;white-space:nowrap;margin:26px calc(var(--pad)*-1) 14px;background:linear-gradient(var(--ambar),#6d370d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cred{text-align:center;color:var(--areia);font-size:15px}
+.barra{display:none}
+@media(max-width:760px){
+ .barra{position:fixed;inset:auto 0 0;z-index:19;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(18,12,8,.95);transform:translateY(110%);transition:transform .3s;visibility:hidden}
+ .barra.on{transform:none;visibility:visible}
+ .barra .btn{padding:0 10px}
+ footer{padding-bottom:104px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.corre div{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="pv">Prévia do novo site de Bruno Di Souza, feita pela <b>Smart Mídias</b>. Ainda não é o site oficial. <a href="https://wa.me/5531983638538?text=Oi%20Matheus!%20Vi%20a%20pr%C3%A9via%20do%20site%20do%20Bruno%20Di%20Souza%20e%20quero%20saber%20mais.">Quero este site →</a><button type="button" aria-label="Fechar aviso" onclick="this.parentNode.hidden=true;this.parentNode.style.display='none'">×</button></div>
+
+<header class="topo" id="topo"><b><a href="#inicio">Bruno Di Souza</a></b>
+<nav aria-label="Principal"><a href="#ouvir">Músicas</a><a href="#videos">Vídeos</a><a href="#historia">História</a><a href="#agenda">Agenda</a><a href="#contratar">Contratar</a></nav></header>
+
+<main>
+<div class="hero" id="inicio">
+  <div class="boca" id="boca">
+    <div class="furo"></div>
+    <h1 aria-label="Bruno Di Souza"><span aria-hidden="true">Bruno</span><span aria-hidden="true"><i>Di</i>Souza</span></h1>
+    <canvas id="cordas" aria-hidden="true"></canvas>
+  </div>
+  <div class="pe">
+    <p>Sertanejo ao vivo, daquele que a mesa inteira canta junto.</p>
+    <div class="acoes"><a class="btn" href="#contratar">Contratar show</a><a class="btn vazado" href="#ouvir">Ouvir agora</a></div>
+    <button class="acorde" id="acorde" type="button">Toque nas cordas</button>
+  </div>
+</div>
+
+<div class="corre" aria-hidden="true"><div id="corre"></div></div>
+
+<section id="ouvir"><div class="dentro ouvir">
+  <div class="toca">
+    <h2>Aperta o play</h2>
+    <p class="sub">O álbum Acústico (Ao Vivo) tem modão, viola e clássico de boteco. Escolha uma música da lista e ouça aqui mesmo.</p>
+    <iframe id="player" title="Player do Apple Music" loading="lazy" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="https://embed.music.apple.com/br/album/acustico-ao-vivo/1650665978?i=1650666357&theme=dark"></iframe>
+    <small>Sem assinatura do Apple Music, toca um trecho de cada faixa.</small>
+  </div>
+  <div class="papel"><h3>Setlist <em>Acústico<br>Ao Vivo, 2022</em></h3><ol id="lista"></ol></div>
+</div></section>
+
+<section class="videos" id="videos"><div class="dentro">
+  <h2>Assista ao vivo</h2>
+  <div class="tela">
+    <figure><iframe loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" title="Live completa de Bruno Di Souza" src="https://www.youtube-nocookie.com/embed/2y3ILNrQ__4"></iframe><figcaption>Live completa<span>Uma hora e meia de show</span></figcaption></figure>
+    <figure><iframe loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" title="Tocando em Frente" src="https://www.youtube-nocookie.com/embed/K6rt3Sb4Gx4"></iframe><figcaption>Tocando em Frente</figcaption></figure>
+    <figure><iframe loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" title="Alguém, versão Bruno Di Souza" src="https://www.youtube-nocookie.com/embed/W7BMufYbI8k"></iframe><figcaption>Alguém<span>Sucesso de João Paulo e Daniel</span></figcaption></figure>
+    <figure><iframe loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" title="Projeto Cabaré com João Lucas" src="https://www.youtube-nocookie.com/embed/FHjFiVTNfoE"></iframe><figcaption>Projeto Cabaré<span>Medley com João Lucas</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section id="historia"><div class="dentro">
+  <h2>Mineiro, cantor e&nbsp;bom de modão</h2>
+  <ul class="feitos">
+    <li><h3>Acústico (Ao Vivo)</h3><p>Álbum de 2022 com 15 faixas. Vai de Telefone Mudo e Fuscão Preto até Vazei na Braquiara.</p></li>
+    <li><h3>A live de Betim</h3><p>Show transmitido na internet com incentivo cultural da Prefeitura Municipal de Betim, pelo projeto 023/21.</p></li>
+    <li><h3>Projeto Cabaré</h3><p>Parceria com João Lucas, com medleys de sertanejo romântico para cantar de copo na mão.</p></li>
+  </ul>
+</div></section>
+
+<section class="contratar" id="contratar"><div class="dentro">
+  <h2>Leve o show pra sua festa</h2>
+  <p class="sub">Conte como vai ser o evento. O pedido sai pronto para você mandar direto ao Bruno.</p>
+  <div class="duas">
+    <form id="form">
+      <fieldset><legend>Qual é o evento?</legend><div class="fichas" id="tipos"></div></fieldset>
+      <div class="par"><div><label for="data">Data</label><input id="data" type="date"></div><div><label for="cidade">Cidade</label><input id="cidade" type="text" maxlength="40" placeholder="Ex.: Betim" autocomplete="address-level2"></div></div>
+      <div class="par"><div><label for="gente">Quantas pessoas?</label><select id="gente"><option>Até 50</option><option selected>50 a 150</option><option>150 a 400</option><option>Mais de 400</option></select></div><div><label for="nome">Seu nome</label><input id="nome" type="text" maxlength="40" autocomplete="name"></div></div>
+      <button class="btn" type="submit">Pedir orçamento</button>
+      <p class="aviso" id="aviso" role="status"></p>
+    </form>
+    <div class="ingresso" aria-live="off">
+      <div class="cima"><b id="iTipo">Casamento</b><dl><div><dt>Data</dt><dd id="iData">A combinar</dd></div><div><dt>Cidade</dt><dd id="iCidade">A combinar</dd></div><div><dt>Público</dt><dd id="iGente">50 a 150</dd></div><div><dt>Pedido por</dt><dd id="iNome">Você</dd></div></dl></div>
+      <div class="baixo"><strong>Show ao vivo com<br>Bruno Di Souza</strong><div class="barras"></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="agenda" id="agenda"><div class="dentro">
+  <div><h2>Onde é o próximo?</h2><p class="sub">Siga o Bruno no Instagram e acompanhe as próximas datas.</p></div>
+  <a class="btn ambar" href="https://www.instagram.com/brunodisouzacantor" target="_blank" rel="noopener">Ver agenda no Instagram</a>
+</div></section>
+</main>
+
+<footer>
+  <div class="links"><a href="https://www.instagram.com/brunodisouzacantor" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@BrunoDiSouzaOficial" target="_blank" rel="noopener">YouTube</a><a href="https://music.apple.com/br/artist/bruno-di-souza/1536506527" target="_blank" rel="noopener">Apple Music</a></div>
+  <div class="nomao" aria-hidden="true">Bruno Di Souza</div>
+  <p class="cred">Site e anúncios por Smart Mídias</p>
+</footer>
+<div class="barra" id="barra"><a class="btn claro" href="#ouvir">Ouvir</a><a class="btn ambar" href="#contratar">Contratar show</a></div>
+
+<script>
+// Coloque aqui o WhatsApp do Bruno (só números, com 55 e DDD). Vazio = o pedido vai pelo direct do Instagram.
+const WHATSAPP = '';
+const INSTA = 'brunodisouzacantor';
+const $ = id => document.getElementById(id);
+
+/* setlist */
+const faixas = [['Jogado na Rua / Casa Amarela',1650666356],['Página de Amigos / Agenda Rabiscada',1650665985],['Garanhão da Madrugada / Pinga Ni Mim / É Disso Que o Velho Gosta',1650666351],['Nóis Enverga Mas Não Quebra / Vazei na Braquiara',1650666350],['Ainda Ontem Chorei de Saudade',1650665983],['Loira do Carro Branco / Fazenda São Francisco',1650665981],['Telefone Mudo',1650666355],['Tentei Te Esquecer',1650665984],['Viva a Vida',1650666357],['Amargurado',1650665982],['Decida',1650666354],['Fuscão Preto',1650666353],['Vestido de Seda / Passe Livre',1650666348],['Saudade da Minha Terra',1650665980],['Pagode de Brasília / Vou Tomar um Pingão / Bebo Pa Carai',1650666352]];
+faixas.forEach(([nome,id])=>{
+  const li=document.createElement('li'),b=document.createElement('button');
+  b.type='button';b.textContent=nome;b.setAttribute('aria-pressed',id===1650666357);
+  b.onclick=()=>{
+    $('lista').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    $('player').src='https://embed.music.apple.com/br/album/acustico-ao-vivo/1650665978?i='+id+'&theme=dark';
+    if(innerWidth<960)$('player').scrollIntoView({block:'center'});
+  };
+  li.append(b);$('lista').append(li);
+});
+const nomes=['Telefone Mudo','Fuscão Preto','Saudade da Minha Terra','Vazei na Braquiara','Pagode de Brasília','Ainda Ontem Chorei de Saudade','Tocando em Frente','Amargurado'];
+for(let i=0;i<2;i++)nomes.forEach(n=>{const s=document.createElement('span');s.textContent=n;$('corre').append(s,'●')});
+
+/* cordas do violão: desenho + som (Karplus-Strong) */
+const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const cv=$('cordas'),cx=cv.getContext('2d'),boca=$('boca');
+const notas=[98,123.47,146.83,196,246.94,392]; // sol maior
+const grossura=[5,4.2,3.4,2.6,2,1.6];
+const amp=[0,0,0,0,0,0];let W=0,H=0,rodando=false,ac=null,bufs=[];
+const yc=i=>{const faixa=Math.min(H*.7,boca.querySelector('.furo').offsetWidth*.7);return H/2-faixa/2+faixa*i/5};
+function medir(){const r=boca.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);desenhar(0)}
+function desenhar(t){
+  cx.clearRect(0,0,W,H);
+  for(let i=0;i<6;i++){
+    const y=yc(i),a=amp[i]*Math.cos(t*(.07+i*.012)),g=grossura[i];
+    const linha=(dy,cor,w)=>{cx.beginPath();cx.moveTo(-5,y+dy);cx.quadraticCurveTo(W/2,y+dy+a*2,W+5,y+dy);cx.strokeStyle=cor;cx.lineWidth=w;cx.stroke()};
+    linha(g+5,'rgba(0,0,0,.32)',g);
+    linha(0,i<4?'#a8713a':'#b9b3a8',g);
+    linha(-g*.22,i<4?'#f0c98d':'#fffaf0',g*.36);
+    if(i<4){cx.setLineDash([1,2]);linha(0,'rgba(60,28,6,.5)',g);cx.setLineDash([])}
+  }
+}
+function quadro(t){
+  let vivo=false;
+  for(let i=0;i<6;i++){amp[i]*=.968;if(amp[i]>.15)vivo=true;else amp[i]=0}
+  desenhar(t);if(vivo)requestAnimationFrame(quadro);else rodando=false;
+}
+function som(i,quando=0){
+  if(!ac){const A=window.AudioContext||window.webkitAudioContext;if(!A)return;ac=new A()}
+  ac.resume();
+  if(!bufs[i]){
+    const sr=ac.sampleRate,n=Math.floor(sr*2.4),b=ac.createBuffer(1,n,sr),d=b.getChannelData(0),p=Math.round(sr/notas[i]);
+    const anel=new Float32Array(p);let ult=0;
+    for(let k=0;k<p;k++){ult=ult*.45+(Math.random()*2-1)*.55;anel[k]=ult}
+    for(let k=0,j=0;k<n;k++){const prox=(j+1)%p;d[k]=anel[j];anel[j]=(anel[j]+anel[prox])*.4985;j=prox}
+    for(let k=0;k<2000;k++)d[n-1-k]*=k/2000;
+    bufs[i]=b;
+  }
+  const s=ac.createBufferSource(),g=ac.createGain();s.buffer=bufs[i];g.gain.value=.42;s.connect(g).connect(ac.destination);s.start(ac.currentTime+quando);
+}
+function vibrar(i,f=13){if(calmo)return;amp[i]=f;if(!rodando){rodando=true;requestAnimationFrame(quadro)}}
+function tocar(i){som(i);vibrar(i)}
+function rasgueado(comSom){for(let i=0;i<6;i++){if(comSom)som(i,i*.055);setTimeout(()=>vibrar(i),i*55)}}
+let yAnt=null,apertado=false;
+const perto=y=>{let m=0;for(let i=1;i<6;i++)if(Math.abs(yc(i)-y)<Math.abs(yc(m)-y))m=i;return m};
+const yRel=e=>e.clientY-boca.getBoundingClientRect().top;
+boca.addEventListener('pointerdown',e=>{if(e.button)return;apertado=true;yAnt=yRel(e);if(e.pointerType==='mouse')tocar(perto(yAnt))});
+boca.addEventListener('click',e=>{if(e.pointerType!=='mouse')tocar(perto(yRel(e)))});
+boca.addEventListener('pointermove',e=>{const y=yRel(e);if(yAnt!==null&&e.pointerType==='mouse')for(let i=0;i<6;i++){const c=yc(i);if((yAnt-c)*(y-c)<0)apertado?tocar(i):vibrar(i,8)}yAnt=y});
+addEventListener('pointerup',()=>apertado=false);
+boca.addEventListener('pointerleave',()=>yAnt=null);
+$('acorde').onclick=()=>rasgueado(true);
+new ResizeObserver(medir).observe(boca);
+setTimeout(()=>rasgueado(false),700);
+
+/* ingresso */
+['Casamento','Aniversário','Bar ou restaurante','Empresa','Festa na cidade','Outro'].forEach((t,i)=>{
+  const l=document.createElement('label'),r=document.createElement('input'),s=document.createElement('span');
+  r.type='radio';r.name='tipo';r.value=t;r.checked=!i;s.textContent=t;l.append(r,s);$('tipos').append(l)});
+const hoje=new Date();$('data').min=new Date(hoje-hoje.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const dados=()=>({tipo:document.querySelector('[name=tipo]:checked').value,data:$('data').value?$('data').value.split('-').reverse().join('/'):'A combinar',cidade:$('cidade').value.trim()||'A combinar',gente:$('gente').value,nome:$('nome').value.trim()});
+$('form').addEventListener('input',()=>{const d=dados();$('iTipo').textContent=d.tipo==='Outro'?'Seu evento':d.tipo;$('iData').textContent=d.data;$('iCidade').textContent=d.cidade;$('iGente').textContent=d.gente;$('iNome').textContent=d.nome||'Você'});
+$('form').addEventListener('submit',async e=>{
+  e.preventDefault();const d=dados();
+  const msg=`Oi, Bruno! ${d.nome?'Aqui é '+d.nome+'. ':''}Quero um orçamento de show.\nEvento: ${d.tipo}\nData: ${d.data}\nCidade: ${d.cidade}\nPúblico: ${d.gente}`;
+  if(WHATSAPP){open('https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(msg),'_blank','noopener');return}
+  const copia=navigator.clipboard?navigator.clipboard.writeText(msg).then(()=>true,()=>false):Promise.resolve(false);
+  const ok=await copia;
+  $('aviso').textContent=ok?'Pedido copiado. Cole no direct do Bruno, que já vai abrir.':'Abrindo o direct do Bruno. Conte por lá a data, a cidade e o tipo de evento.';
+  setTimeout(()=>{location.href='https://ig.me/m/'+INSTA},1600);
+});
+
+/* topo e barra do celular */
+const rolou=()=>{$('topo').classList.toggle('desceu',$('boca').getBoundingClientRect().bottom<140);
+  const c=$('contratar').getBoundingClientRect();$('barra').classList.toggle('on',scrollY>innerHeight*.9&&!(c.top<innerHeight*.7&&c.bottom>120))};
+addEventListener('scroll',rolou,{passive:true});rolou();
+</script>
+</body>
+</html>
