@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-30",
+  "atualizado": "2027-01-01",
   "arrecadado": 5400.0,
   "gastos": [
     {
@@ -44,7 +44,7 @@
       "categoria": "Show",
       "valor": 100.0,
       "pagamento": "Pix",
-      "descricao": "Sinal pra garantir o show. Os R$ 900,00 restantes serão pagos no dia do show.",
+      "descricao": "Sinal pra garantir o show. Os R$ 900,00 restantes foram pagos em 01/01.",
       "itens": [],
       "comprovante": "comprovantes/2026-12-07-sinal-cantor.jpg"
     },
@@ -263,13 +263,18 @@
         ]
       ],
       "comprovante": "comprovantes/2026-12-30-supermercados-bh.jpg"
+    },
+    {
+      "data": "2027-01-01",
+      "hora": "18:34",
+      "titulo": "Restante do cantor",
+      "categoria": "Show",
+      "valor": 900.0,
+      "pagamento": "Pix",
+      "descricao": "Pagamento final do show. Com o sinal de R$ 100,00, o total foi de R$ 1.000,00.",
+      "itens": [],
+      "comprovante": "comprovantes/2027-01-01-restante-cantor.jpg"
     }
   ],
-  "aPagar": [
-    {
-      "titulo": "Restante do cantor",
-      "quando": "No dia do show",
-      "valor": 900.0
-    }
-  ]
+  "aPagar": []
 }
