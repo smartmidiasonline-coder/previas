@@ -274,6 +274,158 @@
       "descricao": "Pagamento final do show. Com o sinal de R$ 100,00, o total foi de R$ 1.000,00.",
       "itens": [],
       "comprovante": "comprovantes/2027-01-01-restante-cantor.jpg"
+    },
+    {
+      "data": "2026-12-28",
+      "hora": "19:11",
+      "titulo": "Frios e queijos no Supermercados BH",
+      "categoria": "Mercado",
+      "valor": 385.26,
+      "pagamento": "Débito",
+      "descricao": "Loja do Buritis. Pago pela Natália e abatido da parte dela.",
+      "itens": [
+        [
+          "Batata Pringles 104 g",
+          11.98
+        ],
+        [
+          "Azeitona verde 120 g (3)",
+          17.94
+        ],
+        [
+          "Leite condensado Piracanjuba 395 g (2)",
+          12.96
+        ],
+        [
+          "Salame Seara pepperoni 100 g (3)",
+          41.94
+        ],
+        [
+          "Palmito 300 g (2)",
+          35.96
+        ],
+        [
+          "Creme de leite 200 g (3)",
+          9.84
+        ],
+        [
+          "Bacon Seara, 0,67 kg",
+          15.95
+        ],
+        [
+          "Cream cheese Danubio 300 g (2)",
+          41.96
+        ],
+        [
+          "Geleia de pimenta 320 g",
+          24.98
+        ],
+        [
+          "Queijo provolone, 0,36 kg",
+          26.84
+        ],
+        [
+          "Queijo muçarela, 0,36 kg",
+          30.57
+        ],
+        [
+          "Queijo gouda 200 g",
+          28.98
+        ],
+        [
+          "Queijo parmesão Itambé 180 g (2)",
+          31.96
+        ],
+        [
+          "Queijo tipo grana, 0,17 kg",
+          30.44
+        ],
+        [
+          "Queijo minas padrão, 0,43 kg",
+          22.96
+        ]
+      ],
+      "comprovante": "comprovantes/2026-12-28-supermercados-bh.jpg",
+      "abatido": "Natália"
+    },
+    {
+      "data": "2026-12-30",
+      "hora": "16:00",
+      "titulo": "Castanhas e damasco",
+      "categoria": "Mercado",
+      "valor": 75.8,
+      "pagamento": "Débito",
+      "descricao": "Comprados no Sr. a Granel, no Buritis. Pago pela Natália e abatido da parte dela.",
+      "itens": [
+        [
+          "Castanha-do-pará, 0,21 kg",
+          28.62
+        ],
+        [
+          "Nozes, 0,10 kg",
+          11.43
+        ],
+        [
+          "Damasco, 0,15 kg",
+          20.71
+        ],
+        [
+          "Castanha de caju, 0,13 kg",
+          15.04
+        ]
+      ],
+      "comprovante": "comprovantes/2026-12-30-sr-a-granel.jpg",
+      "abatido": "Natália"
+    },
+    {
+      "data": "2026-12-30",
+      "hora": "15:26",
+      "titulo": "Amendoim e salame",
+      "categoria": "Mercado",
+      "valor": 56.97,
+      "pagamento": "Débito",
+      "descricao": "Comprados no Supernosso do Buritis. Pago pela Natália e abatido da parte dela.",
+      "itens": [
+        [
+          "Amendoim Crokíssimo 400 g (2)",
+          43.98
+        ],
+        [
+          "Salame italiano Perdigão 100 g (3), com desconto",
+          12.99
+        ]
+      ],
+      "comprovante": "comprovantes/2026-12-30-supernosso-buritis.jpg",
+      "abatido": "Natália"
+    },
+    {
+      "data": "2026-12-30",
+      "hora": "14:42",
+      "titulo": "Frutas no ABC Gigante",
+      "categoria": "Frutas",
+      "valor": 73.88,
+      "pagamento": "Débito",
+      "descricao": "Loja do Palmeiras. Pago pela Natália e abatido da parte dela.",
+      "itens": [
+        [
+          "Morango",
+          14.98
+        ],
+        [
+          "Uva verde sem semente (3)",
+          38.94
+        ],
+        [
+          "Tomate grape",
+          9.98
+        ],
+        [
+          "Uva vitória sem semente",
+          9.98
+        ]
+      ],
+      "comprovante": "comprovantes/2026-12-30-abc-gigante.jpg",
+      "abatido": "Natália"
     }
   ],
   "aPagar": [

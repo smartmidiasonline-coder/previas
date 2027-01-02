@@ -44,6 +44,7 @@ article{border-top:2px solid var(--line);padding:22px 0;display:grid;grid-templa
 .ph h3{font-size:24px}#pg .ph .v{color:#fff;font-size:24px;font-weight:800}.ph p{flex-basis:100%;font-size:15px}
 #pg article,#pg li{border-color:var(--rl)}#pg .th{background:#fff;border-color:var(--rl)}#pg .meta{color:#6b4a4c}
 #livre{color:var(--red)!important;font-weight:700;font-size:17px;margin-top:14px}
+#ab{color:#cfe2ef;font-size:15px;margin-top:16px;max-width:34em}
 #fw{background:var(--red);color:#fff;border-radius:8px;padding:6px 14px}
 .hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;align-items:baseline}
 h3{font-size:21px}.hd .v{font-size:23px;font-weight:800;color:var(--blue)}
@@ -67,7 +68,7 @@ dialog img{display:block;width:100%;height:auto}
 <h1>Gastos do Réveillon Remar 2027</h1>
 <p class="lab">Dinheiro em caixa</p><p id="saldo" class="v">&nbsp;</p>
 <div class="bar" id="bar" aria-hidden="true"></div>
-<div class="io"><div>Entrou<b id="in" class="v"></b></div><div class="out">Já gastamos<b id="out" class="v"></b></div><div id="fw" hidden>Falta pagar<b id="falta" class="v"></b></div></div>
+<div class="io"><div>Entrou<b id="in" class="v"></b></div><div class="out">Já gastamos<b id="out" class="v"></b></div><div id="fw" hidden>Falta pagar<b id="falta" class="v"></b></div></div><p id="ab" hidden></p>
 </div></header>
 <main class="w">
 <section id="pg" hidden><h2>Falta pagar</h2><div id="pl"></div><p class="up" id="livre"></p></section>
@@ -89,8 +90,8 @@ const open=g=>{$('dt').textContent=g.titulo+' · '+brl(g.valor);$('di').src=g.co
 $('x').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
 const render=d=>{
  const g=[...d.gastos].sort((a,b)=>(b.data+b.hora).localeCompare(a.data+a.hora));
- const out=g.reduce((s,x)=>s+Math.round(x.valor*100),0)/100,saldo=(Math.round(d.arrecadado*100)-Math.round(out*100))/100;
- $('saldo').textContent=brl(saldo);$('in').textContent=brl(d.arrecadado);$('out').textContent=brl(out);
+ const out=g.reduce((s,x)=>s+Math.round(x.valor*100),0)/100,ab=g.filter(x=>x.abatido),abt=ab.reduce((s,x)=>s+Math.round(x.valor*100),0)/100,quem=[...new Set(ab.map(x=>x.abatido))].join(', '),entrou=(Math.round(d.arrecadado*100)+Math.round(abt*100))/100,saldo=(Math.round(entrou*100)-Math.round(out*100))/100;
+ $('saldo').textContent=brl(saldo);$('in').textContent=brl(entrou);$('ab').hidden=!abt;$('ab').textContent=`Do que entrou, ${brl(d.arrecadado)} foi em dinheiro e ${brl(abt)} em compras abatidas da parte de quem comprou (${quem}).`;$('out').textContent=brl(out);
  const ap=d.aPagar||[],falta=ap.reduce((s,x)=>s+Math.round(x.valor*100),0)/100,livre=(Math.round(saldo*100)-Math.round(falta*100))/100;
  $('fw').hidden=$('pg').hidden=!ap.length;$('falta').textContent=brl(falta);
  const pessoas=[...new Set(ap.map(x=>x.pessoa))].map(p=>{const n=ap.filter(x=>x.pessoa===p);return{p,n,t:n.reduce((s,x)=>s+Math.round(x.valor*100),0)/100}});
@@ -106,7 +107,7 @@ const render=d=>{
   if(a.lista)a.append(a.lista);
   return a};
  $('list').replaceChildren(...g.map(card));$('pl').replaceChildren(...pessoas.map(({p,n,t})=>{const s=el('section','ps'),c=el('div','ph');c.append(el('h3','',p),el('span','v',brl(t)),el('p','',(k=>'Precisa receber'+(k?` · ${k} ${k===1?'nota':'notas'}`:''))(n.filter(x=>x.comprovante).length)));s.append(c,...n.map(card));return s}));
- const text=`*GASTOS DO RÉVEILLON REMAR 2027*\nAtualizado em ${dia(d.atualizado)}\n\n${g.map(x=>`• ${dia(x.data)} ${x.titulo}: ${brl(x.valor)}`).join('\n')}\n\nEntrou: ${brl(d.arrecadado)}\nJá gastamos: ${brl(out)}\n*Em caixa: ${brl(saldo)}*\n${ap.length?`\nFalta pagar:\n${pessoas.map(({p,n,t})=>`*${p}: ${brl(t)}*\n${n.map(x=>`• ${x.titulo}: ${brl(x.valor)}`).join('\n')}`).join('\n\n')}\n${livre<0?`Total a pagar: ${brl(falta)} (ainda precisam entrar ${brl(-livre)})\n`:''}`:''}\nComprovantes: ${location.href.split('#')[0]}`;
+ const text=`*GASTOS DO RÉVEILLON REMAR 2027*\nAtualizado em ${dia(d.atualizado)}\n\n${g.map(x=>`• ${dia(x.data)} ${x.titulo}: ${brl(x.valor)}`).join('\n')}\n\nEntrou: ${brl(entrou)}${abt?` (${brl(d.arrecadado)} em dinheiro + ${brl(abt)} em compras abatidas: ${quem})`:''}\nJá gastamos: ${brl(out)}\n*Em caixa: ${brl(saldo)}*\n${ap.length?`\nFalta pagar:\n${pessoas.map(({p,n,t})=>`*${p}: ${brl(t)}*\n${n.map(x=>`• ${x.titulo}: ${brl(x.valor)}`).join('\n')}`).join('\n\n')}\n${livre<0?`Total a pagar: ${brl(falta)} (ainda precisam entrar ${brl(-livre)})\n`:''}`:''}\nComprovantes: ${location.href.split('#')[0]}`;
  $('copy').hidden=false;$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text);$('copy').textContent='Copiado! Agora é só colar no grupo'}catch{$('txt').textContent=text;$('txt').hidden=false}};
 };
 fetch('gastos.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(render).catch(()=>{$('up').textContent='Não deu pra carregar os gastos. Atualize a página pra tentar de novo.'});
