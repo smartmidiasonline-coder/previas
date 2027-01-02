@@ -431,6 +431,23 @@
   "aPagar": [
     {
       "pessoa": "Ângela",
+      "data": "2027-01-02",
+      "hora": "10:36",
+      "titulo": "Laranja",
+      "categoria": "Frutas",
+      "valor": 14.35,
+      "pagamento": "Dinheiro",
+      "descricao": "Comprada no Sacolão Dois Irmãos, em Justinópolis.",
+      "itens": [
+        [
+          "Laranja pera, 2,88 kg",
+          14.35
+        ]
+      ],
+      "comprovante": "comprovantes/2027-01-02-laranja.jpg"
+    },
+    {
+      "pessoa": "Ângela",
       "data": "2026-12-31",
       "hora": "10:17",
       "titulo": "Compras no Mart Minas",
