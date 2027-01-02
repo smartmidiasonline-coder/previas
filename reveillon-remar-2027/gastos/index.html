@@ -43,6 +43,9 @@ article{border-top:2px solid var(--line);padding:22px 0;display:grid;grid-templa
 .ph{background:var(--red);color:#fff;margin:0 -18px;padding:14px 18px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 16px}
 .ph h3{font-size:24px}#pg .ph .v{color:#fff;font-size:24px;font-weight:800}.ph p{flex-basis:100%;font-size:15px}
 #pg article,#pg li{border-color:var(--rl)}#pg .th{background:#fff;border-color:var(--rl)}#pg .meta{color:#6b4a4c}
+#qm{margin-bottom:40px}#qm h3{display:flex;justify-content:space-between;gap:12px;margin-top:22px;color:var(--blue)}#qm h3.r,#nl .v{color:var(--red)}
+#nl li{font-size:17px;font-weight:700;padding:9px 0;border-color:var(--rl)}#nl small{display:block;font-size:15px;font-weight:500;color:var(--soft)}
+.ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.ch span{background:var(--tint);color:var(--deep);border-radius:8px;padding:5px 12px;font-weight:700;font-size:16px}#sb{margin-top:18px;color:var(--ink)}
 #livre{color:var(--red)!important;font-weight:700;font-size:17px;margin-top:14px}
 #ab{color:#cfe2ef;font-size:15px;margin-top:16px;max-width:34em}
 #fw{background:var(--red);color:#fff;border-radius:8px;padding:6px 14px}
@@ -72,6 +75,9 @@ dialog img{display:block;width:100%;height:auto}
 </div></header>
 <main class="w">
 <section id="pg" hidden><h2>Falta pagar</h2><div id="pl"></div><p class="up" id="livre"></p></section>
+<section id="qm" hidden><h2>Quem pagou e quem falta</h2><p class="up" id="qs"></p>
+<h3 class="r">Ainda falta acertar <span class="v" id="fr"></span></h3><ul id="nl"></ul>
+<h3>Já pagaram <span class="v" id="pr"></span></h3><p class="ch" id="sl"></p><p class="up" id="sb"></p></section>
 <h2>Prestação de contas</h2><p class="up" id="up">Carregando os gastos…</p>
 <div id="list"></div>
 <button id="copy" hidden>Copiar resumo pro WhatsApp</button><div id="txt" hidden></div>
@@ -107,7 +113,15 @@ const render=d=>{
   if(a.lista)a.append(a.lista);
   return a};
  $('list').replaceChildren(...g.map(card));$('pl').replaceChildren(...pessoas.map(({p,n,t})=>{const s=el('section','ps'),c=el('div','ph');c.append(el('h3','',p),el('span','v',brl(t)),el('p','',(k=>'Precisa receber'+(k?` · ${k} ${k===1?'nota':'notas'}`:''))(n.filter(x=>x.comprovante).length)));s.append(c,...n.map(card));return s}));
- const text=`*GASTOS DO RÉVEILLON REMAR 2027*\nAtualizado em ${dia(d.atualizado)}\n\n${g.map(x=>`• ${dia(x.data)} ${x.titulo}: ${brl(x.valor)}`).join('\n')}\n\nEntrou: ${brl(entrou)}${abt?` (${brl(d.arrecadado)} em dinheiro + ${brl(abt)} em compras abatidas: ${quem})`:''}\nJá gastamos: ${brl(out)}\n*Em caixa: ${brl(saldo)}*\n${ap.length?`\nFalta pagar:\n${pessoas.map(({p,n,t})=>`*${p}: ${brl(t)}*\n${n.map(x=>`• ${x.titulo}: ${brl(x.valor)}`).join('\n')}`).join('\n\n')}\n${livre<0?`Total a pagar: ${brl(falta)} (ainda precisam entrar ${brl(-livre)})\n`:''}`:''}\nComprovantes: ${location.href.split('#')[0]}`;
+ const P=d.pessoas,rec=P?P.faltam.reduce((s,x)=>s+Math.round(x[1]*100),0)/100:0,fim=(Math.round(livre*100)+Math.round(rec*100))/100;
+ $('qm').hidden=!P;if(P){
+  $('qs').textContent=`${brl(P.valor)} por adulto. Criança não paga (${P.criancas} crianças).`;
+  $('fr').textContent=brl(rec);$('pr').textContent=`${P.pagaram.length} pessoas`;
+  $('nl').replaceChildren(...P.faltam.map(([n,v,o])=>{const l=el('li'),a=el('span','',n);if(o)a.append(el('small','',o));l.append(a,el('span','v',brl(v)));return l}));
+  $('sl').replaceChildren(...P.pagaram.map(n=>el('span','',n)));
+  $('sb').textContent=fim<0?`Mesmo com todo mundo pagando, ainda faltam ${brl(-fim)}.`:`Quando todo mundo pagar e as contas em aberto forem quitadas, sobram ${brl(fim)}.`;
+ }
+ const text=`*GASTOS DO RÉVEILLON REMAR 2027*\nAtualizado em ${dia(d.atualizado)}\n\n${g.map(x=>`• ${dia(x.data)} ${x.titulo}: ${brl(x.valor)}`).join('\n')}\n\nEntrou: ${brl(entrou)}${abt?` (${brl(d.arrecadado)} em dinheiro + ${brl(abt)} em compras abatidas: ${quem})`:''}\nJá gastamos: ${brl(out)}\n*Em caixa: ${brl(saldo)}*\n${rec?`Falta receber: ${brl(rec)}\n`:''}${ap.length?`\nFalta pagar:\n${pessoas.map(({p,n,t})=>`*${p}: ${brl(t)}*\n${n.map(x=>`• ${x.titulo}: ${brl(x.valor)}`).join('\n')}`).join('\n\n')}\n${livre<0?`Total a pagar: ${brl(falta)} (ainda precisam entrar ${brl(-livre)})\n`:''}`:''}\nComprovantes: ${location.href.split('#')[0]}`;
  $('copy').hidden=false;$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text);$('copy').textContent='Copiado! Agora é só colar no grupo'}catch{$('txt').textContent=text;$('txt').hidden=false}};
 };
 fetch('gastos.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(render).catch(()=>{$('up').textContent='Não deu pra carregar os gastos. Atualize a página pra tentar de novo.'});

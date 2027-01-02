@@ -697,5 +697,68 @@
       "itens": [],
       "comprovante": ""
     }
-  ]
+  ],
+  "pessoas": {
+    "valor": 300.0,
+    "pagaram": [
+      "Bel",
+      "Alemão",
+      "Dani",
+      "Arthur",
+      "Wander",
+      "Maria José",
+      "Tatiane",
+      "Iomar",
+      "Ângela",
+      "Orlando",
+      "Geralda",
+      "Priscilla",
+      "Márcio",
+      "Rita",
+      "Robson",
+      "Princia",
+      "Guilherme",
+      "Lena"
+    ],
+    "faltam": [
+      [
+        "Matheus",
+        300.0
+      ],
+      [
+        "George",
+        300.0
+      ],
+      [
+        "Lucas",
+        300.0
+      ],
+      [
+        "Shayene",
+        300.0
+      ],
+      [
+        "Raquel",
+        300.0
+      ],
+      [
+        "Yara",
+        300.0
+      ],
+      [
+        "Pedro",
+        300.0
+      ],
+      [
+        "Sami",
+        300.0
+      ],
+      [
+        "Natália e Reinaldo",
+        8.09,
+        "R$ 600,00 menos R$ 591,91 em compras"
+      ]
+    ],
+    "criancas": 8
+  }
 }
