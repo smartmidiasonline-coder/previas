@@ -278,13 +278,13 @@
   ],
   "aPagar": [
     {
+      "pessoa": "Ângela",
       "data": "2026-12-31",
       "hora": "10:17",
-      "titulo": "Compras no Mart Minas (Ângela)",
+      "titulo": "Compras no Mart Minas",
       "categoria": "Mercado",
       "valor": 107.82,
       "pagamento": "Débito",
-      "quando": "Reembolso pra Ângela",
       "descricao": "Linguiça calabresa, verduras e limão.",
       "itens": [
         [
@@ -319,25 +319,25 @@
       "comprovante": "comprovantes/2026-12-31-mart-minas.jpg"
     },
     {
+      "pessoa": "Ângela",
       "data": "2026-12-30",
       "hora": "18:27",
       "titulo": "Compra no Frigobeto",
       "categoria": "Mercado",
       "valor": 111.0,
       "pagamento": "Débito",
-      "quando": "Reembolso pra Ângela",
       "descricao": "Compra no Frigobeto, no Tirol. A nota não detalha os itens.",
       "itens": [],
       "comprovante": "comprovantes/2026-12-30-frigobeto.jpg"
     },
     {
+      "pessoa": "Ângela",
       "data": "2026-12-30",
       "hora": "18:12",
       "titulo": "Pão de queijo e bacon",
       "categoria": "Mercado",
       "valor": 147.75,
       "pagamento": "Débito",
-      "quando": "Reembolso pra Ângela",
       "descricao": "Comprados no Vergílio Filhos Supermercado, no Tirol.",
       "itens": [
         [
@@ -352,13 +352,13 @@
       "comprovante": "comprovantes/2026-12-30-vergilio.jpg"
     },
     {
+      "pessoa": "Ângela",
       "data": "",
       "hora": "",
       "titulo": "Alface americana",
       "categoria": "Mercado",
       "valor": 14.0,
       "pagamento": "",
-      "quando": "Reembolso pra Ângela",
       "descricao": "Valor anotado à mão, sem nota fiscal.",
       "itens": [],
       "comprovante": "comprovantes/angela-alface.jpg"
