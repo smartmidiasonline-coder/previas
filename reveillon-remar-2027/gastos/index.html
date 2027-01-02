@@ -105,7 +105,7 @@ const render=d=>{
   if(x.comprovante){const t=el('button','th'),m=el('img');m.src=x.comprovante;m.alt='';t.append(m,el('span','','Ver recibo'));t.setAttribute('aria-label','Ver comprovante: '+x.titulo);t.onclick=()=>open(x);a.append(t)}
   if(a.lista)a.append(a.lista);
   return a};
- $('list').replaceChildren(...g.map(card));$('pl').replaceChildren(...pessoas.map(({p,n,t})=>{const s=el('section','ps'),c=el('div','ph');c.append(el('h3','',p),el('span','v',brl(t)),el('p','',`Precisa receber · ${n.length} ${n.length===1?'nota':'notas'}`));s.append(c,...n.map(card));return s}));
+ $('list').replaceChildren(...g.map(card));$('pl').replaceChildren(...pessoas.map(({p,n,t})=>{const s=el('section','ps'),c=el('div','ph');c.append(el('h3','',p),el('span','v',brl(t)),el('p','',(k=>'Precisa receber'+(k?` · ${k} ${k===1?'nota':'notas'}`:''))(n.filter(x=>x.comprovante).length)));s.append(c,...n.map(card));return s}));
  const text=`*GASTOS DO RÉVEILLON REMAR 2027*\nAtualizado em ${dia(d.atualizado)}\n\n${g.map(x=>`• ${dia(x.data)} ${x.titulo}: ${brl(x.valor)}`).join('\n')}\n\nEntrou: ${brl(d.arrecadado)}\nJá gastamos: ${brl(out)}\n*Em caixa: ${brl(saldo)}*\n${ap.length?`\nFalta pagar:\n${pessoas.map(({p,n,t})=>`*${p}: ${brl(t)}*\n${n.map(x=>`• ${x.titulo}: ${brl(x.valor)}`).join('\n')}`).join('\n\n')}\n${livre<0?`Total a pagar: ${brl(falta)} (ainda precisam entrar ${brl(-livre)})\n`:''}`:''}\nComprovantes: ${location.href.split('#')[0]}`;
  $('copy').hidden=false;$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text);$('copy').textContent='Copiado! Agora é só colar no grupo'}catch{$('txt').textContent=text;$('txt').hidden=false}};
 };

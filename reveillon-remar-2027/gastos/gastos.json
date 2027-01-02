@@ -532,6 +532,18 @@
         ]
       ],
       "comprovante": "comprovantes/2026-12-28-jujuba.jpg"
+    },
+    {
+      "pessoa": "Zica",
+      "data": "",
+      "hora": "",
+      "titulo": "Aluguel do local",
+      "categoria": "Aluguel",
+      "valor": 800.0,
+      "pagamento": "",
+      "descricao": "Aluguel do local do réveillon.",
+      "itens": [],
+      "comprovante": ""
     }
   ]
 }
