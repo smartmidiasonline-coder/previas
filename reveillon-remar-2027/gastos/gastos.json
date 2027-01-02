@@ -362,6 +362,176 @@
       "descricao": "Valor anotado à mão, sem nota fiscal.",
       "itens": [],
       "comprovante": "comprovantes/angela-alface.jpg"
+    },
+    {
+      "pessoa": "Alemão",
+      "data": "2026-12-31",
+      "hora": "09:36",
+      "titulo": "Abacaxi",
+      "categoria": "Frutas",
+      "valor": 35.96,
+      "pagamento": "Débito",
+      "descricao": "Comprado no Comércio de Alimentos Ipanema, no Glória.",
+      "itens": [
+        [
+          "Abacaxi graúdo (4)",
+          35.96
+        ]
+      ],
+      "comprovante": "comprovantes/2026-12-31-abacaxi.jpg"
+    },
+    {
+      "pessoa": "Alemão",
+      "data": "2026-12-30",
+      "hora": "13:23",
+      "titulo": "Frutas no Hortifruti Fartura",
+      "categoria": "Frutas",
+      "valor": 118.31,
+      "pagamento": "Débito",
+      "descricao": "Loja da Av. Abílio Machado.",
+      "itens": [
+        [
+          "Melancia baby, 5,66 kg",
+          56.54
+        ],
+        [
+          "Melão amarelo, 1,69 kg",
+          16.68
+        ],
+        [
+          "Pêssego nacional, 0,55 kg",
+          10.94
+        ],
+        [
+          "Kiwi importado, 0,76 kg",
+          22.72
+        ],
+        [
+          "Maçã fuji, 1,16 kg",
+          11.43
+        ]
+      ],
+      "comprovante": "comprovantes/2026-12-30-hortifruti.jpg"
+    },
+    {
+      "pessoa": "Alemão",
+      "data": "2026-12-30",
+      "hora": "08:44",
+      "titulo": "Morango",
+      "categoria": "Frutas",
+      "valor": 47.94,
+      "pagamento": "Débito",
+      "descricao": "Comprado no Sacolão Castelo.",
+      "itens": [
+        [
+          "Morango 250 g (6)",
+          47.94
+        ]
+      ],
+      "comprovante": "comprovantes/2026-12-30-morango.jpg"
+    },
+    {
+      "pessoa": "Alemão",
+      "data": "2026-12-30",
+      "hora": "08:23",
+      "titulo": "Frutas no Supernosso",
+      "categoria": "Frutas",
+      "valor": 290.51,
+      "pagamento": "Crédito e débito",
+      "descricao": "Loja do Castelo. Foram R$ 280,00 no crédito e R$ 10,51 no débito.",
+      "itens": [
+        [
+          "Ameixa 500 g (2)",
+          35.98
+        ],
+        [
+          "Pera, 1,10 kg",
+          14.29
+        ],
+        [
+          "Manga tommy, 1,11 kg",
+          8.83
+        ],
+        [
+          "Uva branca 400 g (3)",
+          50.97
+        ],
+        [
+          "Mamão havaí, 2,43 kg",
+          33.93
+        ],
+        [
+          "Banana prata, 1,74 kg",
+          15.6
+        ],
+        [
+          "Laranja pera, 2,22 kg",
+          11.08
+        ],
+        [
+          "Uva niágara 500 g (3)",
+          44.97
+        ],
+        [
+          "Limão taiti, 1,65 kg",
+          13.14
+        ],
+        [
+          "Coco seco, 2,34 kg",
+          56.14
+        ],
+        [
+          "Drops Halls (2)",
+          5.58
+        ]
+      ],
+      "comprovante": "comprovantes/2026-12-30-supernosso.jpg"
+    },
+    {
+      "pessoa": "Alemão",
+      "data": "2026-12-29",
+      "hora": "",
+      "titulo": "Balões na Revoar",
+      "categoria": "Decoração",
+      "valor": 51.3,
+      "pagamento": "",
+      "descricao": "Pedido 14119, no nome do Alemão.",
+      "itens": [
+        [
+          "Balão nº 9 branco, 50 un. (2)",
+          22.8
+        ],
+        [
+          "Balão nº 5 branco, 50 un.",
+          8.1
+        ],
+        [
+          "Balão nº 5 cromado dourado, 25 un.",
+          13.9
+        ],
+        [
+          "Balão 260 branco, 25 un.",
+          6.5
+        ]
+      ],
+      "comprovante": "comprovantes/2026-12-29-revoar.jpg"
+    },
+    {
+      "pessoa": "Alemão",
+      "data": "2026-12-28",
+      "hora": "17:40",
+      "titulo": "Balão metalizado 2027",
+      "categoria": "Decoração",
+      "valor": 15.99,
+      "pagamento": "Crédito",
+      "descricao": "Comprado na Jujuba, no Glória.",
+      "itens": [
+        [
+          "Kit balão metalizado 2027",
+          15.99
+        ]
+      ],
+      "comprovante": "comprovantes/2026-12-28-jujuba.jpg"
     }
   ]
 }
